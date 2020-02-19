@@ -1,5 +1,3 @@
-# Fresno
-
 Fresno is a town in California. It is the first town to be made in the server.
 
 It has won awards including:
