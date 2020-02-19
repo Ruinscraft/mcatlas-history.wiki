@@ -2,18 +2,18 @@
 ### [Main Wiki](https://github.com/Ruinscraft/mcatlas-wiki/wiki)
 ### Timeline
 
-  [How to Get Gold](How-to-Get-Gold)
-
-  [Dynmap](Dynmap)
+  [Main Timeline](Main-Timeline)
 
 ### Towns
 
-  [Town](Town)
+  [Fresno](Fresno)
+
+  [Berlin](Berlin)
 
 ## Nations
 
-  [Nation](Nation)
+  [Korea](Korea)
 
 ## Conflicts
 
-  [Conflict](Conflict)
+  [MrGalaxy](MrGalaxy)
