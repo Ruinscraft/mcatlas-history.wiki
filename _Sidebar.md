@@ -5,21 +5,17 @@
   [Main Timeline](Main-Timeline)
 
 ### Towns
-
-  [Fresno](Fresno)
-
-  [Berlin](Berlin)
+ * [Fresno](Fresno)
+ * [Berlin](Berlin)
 
 ### Nations
-
-  [Korea](Korea)
+ * [Korea](Korea)
 
 ### Players
 
-  [MrGalaxy](MrGalaxy)
-
-  [Loxures](Loxures)
+ * [MrGalaxy](MrGalaxy)
+ * [Loxures](Loxures)
 
 ### Conflicts
 
-  
+ * 
