@@ -4,7 +4,7 @@ The server was started on July 1st, 2019.
 
 The 
 
-## August
+## August 2019
 
 ....
 
