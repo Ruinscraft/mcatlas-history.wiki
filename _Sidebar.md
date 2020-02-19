@@ -12,7 +12,7 @@
  * [Korea](Korea)
 
 ### Players
- * [MrGalaxy](MrGalaxy)
+ * [MrGalaxy_](MrGalaxy_)
  * [Loxures](Loxures)
 
 ### Conflicts
