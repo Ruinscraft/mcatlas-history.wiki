@@ -1,4 +1,4 @@
-# History
+# MCAtlas
 ### Timeline
 
   [How to Get Gold](How-to-Get-Gold)
