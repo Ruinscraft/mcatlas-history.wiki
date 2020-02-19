@@ -1,5 +1,5 @@
 # MCAtlas
-# [Main Wiki](https://github.com/Ruinscraft/mcatlas-wiki/wiki)
+### [Main Wiki](https://github.com/Ruinscraft/mcatlas-wiki/wiki)
 ### Timeline
 
   [How to Get Gold](How-to-Get-Gold)
