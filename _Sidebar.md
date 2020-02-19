@@ -16,4 +16,4 @@
  * [Loxures](Loxures)
 
 ### Conflicts
- * 
+ * [German and Eurasian conflict](German-and-Eurasian-conflict)
