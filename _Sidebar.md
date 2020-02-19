@@ -1,4 +1,4 @@
-# MCAtlas
+# [MCAtlas](Home)
 ### [Main Wiki](https://github.com/Ruinscraft/mcatlas-wiki/wiki)
 ### Timeline
 
