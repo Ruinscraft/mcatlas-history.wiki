@@ -18,6 +18,8 @@
 
   [MrGalaxy](MrGalaxy)
 
+  [Loxures](Loxures)
+
 ## Conflicts
 
   
