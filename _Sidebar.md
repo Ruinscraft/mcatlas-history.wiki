@@ -15,6 +15,7 @@
  * [MrGalaxy_](MrGalaxy_)
  * [Loxures](Loxures)
  * [ZavidLife](ZavidLife)
+ * [Malyesa](Malyesa)
 
 ### Events
  * [German and Eurasian conflict](German-and-Eurasian-conflict)
