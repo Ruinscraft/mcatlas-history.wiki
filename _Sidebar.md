@@ -10,6 +10,7 @@
 
 ### Nations
  * [Korea](Korea)
+ * [German_Empire](German_Empire)
 
 ### Players
  * [MrGalaxy_](MrGalaxy_)
