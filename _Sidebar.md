@@ -14,7 +14,7 @@
 ### Players
  * [MrGalaxy_](MrGalaxy_)
  * [Loxures](Loxures)
- * [ZavidLife] (ZavidLife)
+ * [ZavidLife](ZavidLife)
 
 ### Conflicts
  * [German and Eurasian conflict](German-and-Eurasian-conflict)
