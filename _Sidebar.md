@@ -16,5 +16,5 @@
  * [Loxures](Loxures)
  * [ZavidLife](ZavidLife)
 
-### Conflicts
+### Events
  * [German and Eurasian conflict](German-and-Eurasian-conflict)
