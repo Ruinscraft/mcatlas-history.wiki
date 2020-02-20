@@ -1,0 +1,1 @@
+The German_Empire was made in ___ and created by moust4che2. It quickly became the #1 nation, a streak it maintained for 3 months, reaching a high of over 600 people. Its spot in #1 was taken by Canada. The capital of Germany was Berlin. Notable towns in Germany besides Berlin include Saxony, Prussia, Rome, and more.
