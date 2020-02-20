@@ -1,0 +1,1 @@
+A ruinscraft staff member and original creator of the Roman Empire, now known as Eurasia. ZavidLife’s first town to join was Fresno, then moved to Dunedin in New Zealand, then created Lutetia as the heart of the Roman Empire. He now resides in another town he’s created Atropatene, and a King of Eurasia.
