@@ -1,0 +1,1 @@
+The German and Eurasian conflict was a conflict between the German Empire and Eurasia, mainly involving moust4che2 and kamiheartlemon, the leaders of the respective nations. It didn't last very long.
