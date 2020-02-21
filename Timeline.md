@@ -44,7 +44,7 @@
 
 **Mid Sep:** [Eureka](Eureka), part of California, becomes the largest town.
 
-**Sep 14th:** [Berlin](Berlin) is founded by [moust4che2], and with it, the [German Empire](German_Empire).
+**Sep 14th:** [Berlin](Berlin) is founded by [moust4che2](moust4che2), and with it, the [German Empire](German_Empire).
 
 **Sep 18th:** NAU becomes the largest nation, taking away towns from United States, and hits its peak at 236 players.
 
