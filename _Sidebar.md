@@ -30,6 +30,7 @@
  * [dukesmart](dukesmart)
  * [MrGalaxy_](MrGalaxy_)
  * [moust4che2](moust4che2)
+ * [goyya](goyya)
  * [Loxures](Loxures)
  * [ZavidLife](ZavidLife)
  * [kamiheartlemon](kamiheartlemon)
