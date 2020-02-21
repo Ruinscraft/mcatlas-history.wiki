@@ -1,13 +1,90 @@
 ## July 2019
 
-The server was started on July 1st, 2019.
+**July 1st:** The server is opened! The first couple towns are made ([Fresno](Fresno), [Jeju_Island](Jeju_Island), Draeyae).
 
+**July 2nd:** The first nation is made: JGodinez009, leader of Sacramento, creates California! [Korea](Korea) is founded. Japan is founded. [Eldia](Eldia), and its nation Ivoire, are founded by Dubnium. Cairo is founded by [MrGalaxy_](MrGalaxy_).
+
+**July 3rd:** [China](China) is founded by CaptainOfTheSeas.
+
+**July 4th:** Ivoire emerges as the top nation, with Eldia also growing in population.
+
+**July 8th:** [Antioch](Antioch) is founded.
+
+**July 9th:** Eldia hits its peak population, with 37 players.
+
+**Mid July:** The first nation of Europa is founded by Abraxis_97 and grows rapidly, passing Eldia. The capital of California is moved to Fresno.# 
+
+**July 19th:** Europa hits its peak population of 191 players.
+
+**Late July:** The first nation of [United States](United_States) is founded by Dastronaut. UgandianCity is founded.
+
+**July 24th:** [Ur](Ur) is founded.
+
+**July 25th:** United States quickly rises to overtake the decreasing in population Europa.
 
 ## August 2019
 
-....
+**Early Aug:** The first nation of [Canada](Canada) is founded by Hightech_Caveman.
+
+**Aug 2nd:** China overtakes United States as the largest nation.
+
+**Aug 6th:** Canada quickly takes towns from United States to become the largest nation, overtaking China.
+
+## September 2019
+
+**Sep 1st:** Canada hits its peak of 352 players.
+
+**Sep 2nd:** UgandianCity becomes the first town to hit 100 players.
+
+**Sep 2nd:** Many towns suddenly leave Canada, creating the new nation of Cascadia.
+
+**Sep 6th:** Canada falls! Many former Canadian towns create the NAU, taking away towns from Cascadia.
+
+**Sep 7th:** United States, still led by Dastronaut, grows again to become #1.
+
+**Mid Sep:** Eureka, part of California, becomes the largest town.
+
+**Sep 14th:** [Berlin](Berlin) is founded. The [German Empire](German_Empire) is founded.
+
+**Sep 18th:** NAU becomes the largest nation, taking away towns from United States, and hits its peak at 236 players.
+
+## October 2019
+
+**Oct 1st:** California becomes the largest nation due to Eureka growth.
+
+**Oct 5th:** Eureka is sabotaged and crumbles, leading to NAU being the top nation again. Forks becomes the largest town.
+
+**Oct 9th:** Europa emerges again, led again by Abraxis_97, becoming the top nation.
+
+**Oct 14th:** Europa hits its peak of 156 players.
+
+**Oct 22nd:** The [German Empire](German Empire) quickly grows as Europa falls again, becoming the top nation. They will maintain this position until February 2020.
+
+## November 2019
+
+**Early Nov:** New_Eureka is founded where Eureka was by a different leader, becoming one of the top towns.
+
+**Late Nov:** Adige is founded.
+
+## December 2019
+
+**Early Dec:** Graecia is founded by Kittyt. Floz, leader of Tampa, becomes leader of the United States.
+
+**Dec 1st:** Hightech_Caveman comes back from inactivity to recreate Canada. Adige becomes the largest town.
+
+**Dec 6th:** Graecia becomes the largest town.
+
+**Late Dec:** Graecia becomes the largest town ever, with over 160 players. The Roman Empire is founded by Kittyt, renamed to Europa, and takes away some German towns.
+
+## January 2020
+
+**Early Jan:** United States renames itself to United America, and nearly surpasses the German Empire in size.
+
+**Jan 6th:** Graecia falls! Kittyt takes all the gold out of the bank, causing the town to fall. Abraxis_97 becomes the leader of Europa for the 3rd time.
 
 ## February 2020
 
-Germany fell on February 20th.
+**Feb 18th:** Hightech_Caveman merges Canada into the nation of United_States, and United_States is renamed to Canada.
+
+**Feb 20th:** Germany falls! The nation with the longest time spent as the top nation slowly loses towns until [moust4che2](moust4che2) decides to pull the plug.
 
