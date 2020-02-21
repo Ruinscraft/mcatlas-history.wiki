@@ -14,7 +14,7 @@
  * [Korea](Korea)
  * [German_Empire](German_Empire)
  * [Roman_Empire](Roman_Empire)
- * [Canada](Canada)
+ * [Canada(New)](Canada(New))
 
 ### Players
  * [MrGalaxy_](MrGalaxy_)
