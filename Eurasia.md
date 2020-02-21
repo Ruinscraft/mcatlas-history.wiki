@@ -1,0 +1,1 @@
+Eurasia is the product of hard work and stubbornness. Eurasia was truly born when the Roman Empire merged with Poland. Two relatively large nations, who both wanted to spite Germany. Eurasia is the largest nation in terms of players, a huge feat for a nation who consistently refuses to merge or invite nations/towns outside of the 6k blocks.
