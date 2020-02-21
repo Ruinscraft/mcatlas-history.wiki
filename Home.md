@@ -7,4 +7,4 @@ This is where you can read or write articles about the history of MCAtlas.
 
 ***
 
-### [Timeline](Main-Timeline)
+### [Timeline](Timeline)
