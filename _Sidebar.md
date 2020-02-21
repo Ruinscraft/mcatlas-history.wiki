@@ -10,8 +10,10 @@
  * [Warszawa](Warszawa)
  * [Atropatene](Atropatene)
  * [Rome](Rome)
+ * [Cairo](Cairo)
  * [Antioch](Antioch)
  * [Ur](Ur)
+ * [Auschwitz](Auschwitz)
 
 ### Nations
  * [Eurasia](Eurasia)
@@ -19,6 +21,10 @@
  * [German_Empire](German_Empire)
  * [Roman_Empire](Roman_Empire)
  * [Canada(New)](Canada(New))
+ * [Terra-Australis](Terra-Australis)
+ * [Atlantic](Atlantic)
+ * [Turkish-Republic](Turkish-Republic)
+ * [Nordica](Nordica)
 
 ### Players
  * [dukesmart](dukesmart)
