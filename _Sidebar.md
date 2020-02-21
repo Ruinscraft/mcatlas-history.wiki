@@ -14,6 +14,7 @@
  * [Korea](Korea)
  * [German_Empire](German_Empire)
  * [Roman_Empire](Roman_Empire)
+ * [Canada](Canada)
 
 ### Players
  * [MrGalaxy_](MrGalaxy_)
@@ -23,4 +24,3 @@
 
 ### Events
  * [German and Eurasian conflict](German-and-Eurasian-conflict)
- * [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event)
