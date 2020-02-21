@@ -10,6 +10,7 @@
  * [Warszawa](Warszawa)
 
 ### Nations
+ * [Eurasia](Eurasia)
  * [Korea](Korea)
  * [German_Empire](German_Empire)
  * [Roman_Empire](Roman_Empire)
