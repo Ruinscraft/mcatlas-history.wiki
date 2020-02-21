@@ -1,1 +1,1 @@
-Loxures is the leader of Krete, and a previous leader of the German Empire. Loxures is known for liking Ariana Grande
+Loxures is the leader of Krete, and a previous leader of the German Empire. Loxures is known for liking Ariana Grande.
