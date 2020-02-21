@@ -23,3 +23,4 @@
 
 ### Events
  * [German and Eurasian conflict](German-and-Eurasian-conflict)
+ * [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event)
