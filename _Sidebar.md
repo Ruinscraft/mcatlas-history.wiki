@@ -10,6 +10,7 @@
  * [Warszawa](Warszawa)
  * [Atropatene](Atropatene)
  * [Rome](Rome)
+ * [Mecca](Mecca)
  * [Cairo](Cairo)
  * [Antioch](Antioch)
  * [Ur](Ur)
