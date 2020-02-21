@@ -1,0 +1,1 @@
+Warszawa is the largest town on McAtlas. It’s town population consistently 100+. It’s mayor, kamiheartlemon, has been running the town since the beginning of the server on July 1st, 2019.
