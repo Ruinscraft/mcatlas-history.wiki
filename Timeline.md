@@ -12,7 +12,7 @@
 
 **July 9th:** Eldia hits its peak population, with 37 players.
 
-**Mid July:** The first nation of Europa is founded by Abraxis_97 and grows rapidly, passing Eldia. The capital of California is moved to Fresno.# 
+**Mid July:** The first nation of [Europa](Europa) is founded by Abraxis_97 and grows rapidly, passing Eldia. The capital of California is moved to Fresno.# 
 
 **July 19th:** Europa hits its peak population of 191 players.
 
@@ -42,7 +42,7 @@
 
 **Sep 7th:** United States, still led by Dastronaut, grows again to become #1.
 
-**Mid Sep:** Eureka, part of California, becomes the largest town.
+**Mid Sep:** [Eureka](Eureka), part of California, becomes the largest town.
 
 **Sep 14th:** [Berlin](Berlin) is founded. The [German Empire](German_Empire) is founded.
 
@@ -54,7 +54,7 @@
 
 **Oct 5th:** Eureka is sabotaged and crumbles, leading to NAU being the top nation again. Forks becomes the largest town.
 
-**Oct 9th:** Europa emerges again, led again by Abraxis_97, becoming the top nation.
+**Oct 9th:** [Europa](Europa) emerges again, led again by Abraxis_97, becoming the top nation.
 
 **Oct 14th:** Europa hits its peak of 156 players.
 
@@ -62,13 +62,13 @@
 
 ## November 2019
 
-**Early Nov:** New_Eureka is founded where Eureka was by a different leader, becoming one of the top towns.
+**Early Nov:** New_Eureka is founded where Eureka was by GameGuy2008, becoming one of the top towns.
 
-**Late Nov:** Adige is founded.
+**Late Nov:** [Adige](Adige) is founded.
 
 ## December 2019
 
-**Early Dec:** Graecia is founded by Kittyt. Floz, leader of Tampa, becomes leader of the United States.
+**Early Dec:** [Graecia](Graecia) is founded by Kittyt. [Floz](Floz), leader of Tampa, becomes leader of the United States.
 
 **Dec 1st:** Hightech_Caveman comes back from inactivity to recreate Canada. Adige becomes the largest town.
 
