@@ -1,0 +1,1 @@
+The all mighty ruler and LORD of McAtlas. Dukesmart is the Ruinscraft owner and creator. He is obviously on the staff team.
