@@ -58,7 +58,7 @@
 
 **Oct 14th:** Europa hits its peak of 156 players.
 
-**Oct 22nd:** The [German Empire](German Empire) quickly grows as Europa falls again, becoming the top nation. They will maintain this position until February 2020.
+**Oct 22nd:** The [German Empire](German_Empire) quickly grows as Europa falls again, becoming the top nation. They will maintain this position until February 2020.
 
 ## November 2019
 
