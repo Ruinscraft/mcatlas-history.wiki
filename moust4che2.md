@@ -1,1 +1,1 @@
-moust4che2 is the former leader of the German Empire, and owner of Berlin.
+moust4che2 is the former leader of the German Empire, and is the current owner of [Berlin](Berlin). He initially created a large town in South America, but moved to Berlin in September.
