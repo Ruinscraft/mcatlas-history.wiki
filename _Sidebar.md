@@ -21,12 +21,14 @@
  * [Canada(New)](Canada(New))
 
 ### Players
+ * [dukesmart](dukesmart)
  * [MrGalaxy_](MrGalaxy_)
  * [Loxures](Loxures)
  * [ZavidLife](ZavidLife)
  * [kamiheartlemon](kamiheartlemon)
  * [Malyesa](Malyesa)
  * [\_\_Jesuss__](__Jesuss__)
+
 
 ### Events
  * [German and Eurasian conflict](German-and-Eurasian-conflict)
