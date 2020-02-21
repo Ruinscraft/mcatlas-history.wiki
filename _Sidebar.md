@@ -7,6 +7,7 @@
 ### Towns
  * [Fresno](Fresno)
  * [Berlin](Berlin)
+ * [Warszawa](Warszawa)
 
 ### Nations
  * [Korea](Korea)
