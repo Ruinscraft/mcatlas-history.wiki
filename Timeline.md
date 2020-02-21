@@ -12,11 +12,11 @@
 
 **July 9th:** Eldia hits its peak population, with 37 players.
 
-**Mid July:** The first nation of [Europa](Europa) is founded by Abraxis_97 and grows rapidly, passing Eldia. The capital of California is moved to Fresno.# 
+**Mid July:** The first nation of [Europa](Europa) is founded by Abraxis_97 and grows rapidly, passing Eldia. The capital of California is moved to Fresno.
 
 **July 19th:** Europa hits its peak population of 191 players.
 
-**Late July:** The first nation of [United States](United_States) is founded by Dastronaut. UgandianCity is founded.
+**Late July:** The first nation of [United States](United_States) is founded by Dastronaut. UgandianCity is founded and slowly gains players.
 
 **July 24th:** [Ur](Ur) is founded.
 
