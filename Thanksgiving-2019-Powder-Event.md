@@ -1,0 +1,1 @@
+A powder event on McAtlas during Thanksgiving and a couple days further. Players would search for powder totems around the world, finding clues, and claiming prizes. The biggest prize was a shulker box.
