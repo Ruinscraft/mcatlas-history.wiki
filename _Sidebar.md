@@ -1,8 +1,8 @@
 # [MCAtlas History](Home)
 ### [Main Wiki](https://github.com/Ruinscraft/mcatlas-wiki/wiki)
-### Timeline
+### [Timeline](Timelines)
 
-  [Main Timeline](Main-Timeline)
+  [Main Timeline](Timeline)
 
 ### Towns
  * [Fresno](Fresno)
