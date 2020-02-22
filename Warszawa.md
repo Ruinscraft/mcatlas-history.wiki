@@ -1,1 +1,1 @@
-Warszawa is the largest town on MCAtlas. Its town population is consistently 100+. Its mayor, [kamiheartlemon](kamiheartlemon), has been running the town since December of 2019.
+Warszawa is the largest town on MCAtlas. Its town population is consistently 100+. Its mayor, [kamiheartlemon](kamiheartlemon), has been running the town since December of 2019. The town is massive, and is therefore the capital of Eurasia as well as one of the largest towns in Europe.
