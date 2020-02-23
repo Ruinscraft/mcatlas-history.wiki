@@ -22,6 +22,8 @@
 
 **July 25th:** United States quickly rises to overtake the decreasing in population Europa.
 
+**July 31st:** The first company (Rapture) is founded by Mobcontroll and Henrygord.
+
 ## August 2019
 
 **Early Aug:** The first nation of [Canada](Canada) is founded by Hightech_Caveman.
