@@ -1,1 +1,0 @@
-windows_virus is a player who has played an important role in the founding of Eurasia. Around February 15 2020 he left Warszawa, where he had been helping create the political system of Eurasia. He soon after started a few shortlived towns, eventually settling in the Canary Islands. He remains Co-King of Eurasia.
