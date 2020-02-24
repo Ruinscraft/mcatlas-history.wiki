@@ -23,6 +23,7 @@
  * [German_Empire](German_Empire)
  * [Roman_Empire](Roman_Empire)
  * [Canada(New)](Canada(New))
+ * [Aotearoa](Aotearoa)
  * [Terra-Australis](Terra-Australis)
  * [Atlantic](Atlantic)
  * [Turkish-Republic](Turkish-Republic)
