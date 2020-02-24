@@ -8,7 +8,7 @@
 
 **July 4th:** Ivoire emerges as the top nation, with Eldia also growing in population.
 
-**July 5th:** Osterreich is founded and becomes the top nation, also becoming the first multi-continental nation.
+**July 5th:** Osterreich is founded and becomes the top nation, holding that position for two days.
 
 **July 8th:** [Antioch](Antioch) is founded.
 
