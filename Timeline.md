@@ -8,6 +8,8 @@
 
 **July 4th:** Ivoire emerges as the top nation, with Eldia also growing in population.
 
+**July 5th:** Osterreich is founded and becomes the top nation, also becoming the first multi-continental nation.
+
 **July 8th:** [Antioch](Antioch) is founded.
 
 **July 9th:** Eldia hits its peak population, with 37 players.
