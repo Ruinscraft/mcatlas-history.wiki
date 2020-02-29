@@ -90,5 +90,7 @@
 
 **Feb 18th:** Hightech_Caveman merges Canada into the nation of United_States, and United_States is renamed to Canada.
 
+**Feb 19th:** [Malyesa](Malyesa) creates the [Italian_Republic](Italian_Republic).
+
 **Feb 20th:** Germany falls! The nation with the longest time spent as the top nation slowly loses towns until [moust4che2](moust4che2) decides to pull the plug.
 
