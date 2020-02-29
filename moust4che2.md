@@ -1,1 +1,1 @@
-moust4che2 is the former leader of the [German Empire](German_Empire), and is the former owner of [Berlin](Berlin). He initially created a large town in South America, but created Berlin in September of 2019.
+moust4che2 is the former leader of the [German Empire](German_Empire), and is the former owner of [Berlin](Berlin). He initially created a large town in South America, but created Berlin in September of 2019. He won "most active on the server" in the 2019 contest.
