@@ -1,0 +1,1 @@
+Auschwitz is a town owned by Arthursao21. It was a capital of the [German_Empire](German_Empire) and features some incredible builds.
