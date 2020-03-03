@@ -42,7 +42,7 @@
  * [Malyesa](Malyesa)
  * [\_\_Jesuss__](__Jesuss__)
  * [SpektrSoyuz](SpektrSoyuz)
- * [PVP_Builder]([PVP_Builder)
+
 ### Events
  * [German and Eurasian conflict](German-and-Eurasian-conflict)
  * [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event)
