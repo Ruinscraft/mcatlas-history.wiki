@@ -1,1 +1,1 @@
-Auschwitz is a town owned by Arthursao21. It was a previous capital of the [German_Empire](German_Empire) and features some incredible builds.
+Auschwitz is a town owned by Arthursao21. It was a previous capital of the [German_Empire](German_Empire) and features some incredible builds, as well as a flex wall right at the spawn.
