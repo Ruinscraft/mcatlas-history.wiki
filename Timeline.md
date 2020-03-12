@@ -100,6 +100,6 @@
 
 ## March 2020
 
-**March 10th:** HRE is created after the unconventional merge of Germania and Franco-Nordica.
+**March 10th:** HRE is created after the unconventional merge of Germania and Franco-Nordica and immediately becomes one of the top nations.
 
 
