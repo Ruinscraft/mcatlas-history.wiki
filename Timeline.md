@@ -34,6 +34,8 @@
 
 **Aug 6th:** Canada quickly takes towns from United States to become the largest nation, overtaking China.
 
+**Aug 11th:** [Rome](Rome) is founded by bottlecqp.
+
 ## September 2019
 
 **Sep 1st:** Canada hits its peak of 352 players.
