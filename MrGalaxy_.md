@@ -1,1 +1,1 @@
-MrGalaxy_ is the former leader of Egypt.
+MrGalaxy_ is the former leader of Egypt and Cairo.
