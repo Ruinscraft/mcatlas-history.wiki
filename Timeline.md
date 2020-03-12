@@ -98,3 +98,8 @@
 
 **Feb 20th:** Germany falls! The nation with the longest time spent as the top nation slowly loses towns until [moust4che2](moust4che2) decides to pull the plug.
 
+## March 2020
+
+**March 10th:** HRE is created after the unconventional merge of Germania and Franco-Nordica.
+
+
