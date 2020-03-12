@@ -24,7 +24,7 @@
  * [Korea](Korea)
  * [German_Empire](German_Empire)
  * [Roman_Empire](Roman_Empire)
- * [Canada(New)](Canada(New))
+ * [United States](United-States)
  * [Aotearoa](Aotearoa)
  * [Terra-Australis](Terra-Australis)
  * [Atlantic](Atlantic)
