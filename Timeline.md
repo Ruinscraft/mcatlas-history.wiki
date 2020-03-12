@@ -90,6 +90,8 @@
 
 ## February 2020
 
+**Early Feb:** Germany begins to lose towns and people as the United_States gains population.
+
 **Feb 18th:** Hightech_Caveman merges Canada into the nation of United_States, and United_States is renamed to Canada.
 
 **Feb 19th:** [Malyesa](Malyesa) leaves Germany and creates the [Italian_Republic](Italian_Republic) in an act of treason!
