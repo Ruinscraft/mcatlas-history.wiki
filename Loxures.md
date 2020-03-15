@@ -1,1 +1,1 @@
-Loxures is the leader of Cyrenaica , and a previous leader of the German Empire. Loxures is known for liking Ariana Grande and won the title of “Most likely to become a celebrity”
+Loxures is the leader of Cyrenaica , and a previous leader of the German Empire. Loxures is known for liking Ariana Grande and won the title of “Most likely to become famous” in the 2019 Mcatlas Awards. 
