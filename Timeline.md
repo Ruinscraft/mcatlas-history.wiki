@@ -96,10 +96,12 @@
 
 **Feb 19th:** [Malyesa](Malyesa) leaves Germany and creates the [Italian_Republic](Italian_Republic) in an act of treason!
 
-**Feb 20th:** Germany falls! The nation with the longest time spent as the top nation slowly loses towns until [moust4che2](moust4che2) decides to pull the plug.
+**Feb 20th:** Germany falls! The nation with the longest time spent as the top nation slowly loses towns until [moust4che2](moust4che2) decides to pull the plug. Eurasia becomes the largest nation, with Canada close behind.
 
 ## March 2020
 
+**Early Mar:** Canada renames back to the United States.
+
 **March 10th:** HRE is created after the unconventional merge of Germania and [Franco-Nordica](Nordica) and immediately becomes one of the top nations.
 
-
+**Mid Mar:** The [Italian Republic](Italian-Republic) surpasses the United States to become the 2nd largest nation, with Eurasia still maintaining its size of nearly 500 people. [Warszawa](Warszawa) continues to grow, becoming as large as the former Graecia.
