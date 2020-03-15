@@ -1,0 +1,1 @@
+Atlantic is a nation created by dogbat. It has existed since within the first few months of the server, and has had a steady population of over 100 players, staying on the top 10 nation list. Its capital is "spawn".
