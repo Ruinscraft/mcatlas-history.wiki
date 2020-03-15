@@ -66,7 +66,7 @@
 
 **Oct 22nd:** The [German Empire](German_Empire) quickly grows as Europa falls again, becoming the top nation. They will maintain this position until February 2020.
 
-**Oct 29th:** Cyrenaica is founded.
+**Oct 29th:** Crete (Cyrenaica) is found by, [Loxures](Loxures) as a colony from the German Empire.
 
 ## November 2019
 
