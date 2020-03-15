@@ -104,4 +104,4 @@
 
 **March 10th:** HRE is created after the unconventional merge of Germania and [Franco-Nordica](Nordica) and immediately becomes one of the top nations.
 
-**Mid Mar:** The [Italian Republic](Italian-Republic) surpasses the United States to become the 2nd largest nation, with Eurasia still maintaining its size of nearly 500 people. [Warszawa](Warszawa) continues to grow, becoming as large as the former Graecia.
+**Mid Mar:** The Italian Republic surpasses the United States to become the 2nd largest nation, with Eurasia still maintaining its size of nearly 500 people. [Warszawa](Warszawa) continues to grow, becoming as large as the former Graecia.
