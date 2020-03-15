@@ -66,6 +66,8 @@
 
 **Oct 22nd:** The [German Empire](German_Empire) quickly grows as Europa falls again, becoming the top nation. They will maintain this position until February 2020.
 
+**Oct 29th:** Cyrenaica is founded.
+
 ## November 2019
 
 **Early Nov:** New_Eureka is founded where Eureka was by GameGuy2008, becoming one of the top towns.
