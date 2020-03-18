@@ -5,6 +5,7 @@
 **July 2nd:** The first nation is made: JGodinez009, leader of Sacramento, creates California! [Korea](Korea) is founded. Japan is founded. [Eldia](Eldia), and its nation Ivoire, are founded by Dubnium. Cairo is founded by [MrGalaxy_](MrGalaxy_).
 
 **July 3rd:** [China](China) is founded by CaptainOfTheSeas. Vienna is founded by [SpektrSoyuz](SpektrSoyuz).
+
 **July 3rd:** Arstotzka was founded by Bwahh, Krazykrow, and another member in mid russia.
 
 **July 4th:** Ivoire emerges as the top nation, with Eldia also growing in population.
@@ -20,6 +21,7 @@
 **July 19th:** Europa hits its peak population of 191 players.
 
 **Late July:** The first nation of [United States](United_States) is founded by Dastronaut. UgandianCity is founded and slowly gains players.
+
 **July 20-28th:** The United federation of Towns was founded, and being the first successful peace organization in the server.
 
 **July 24th:** [Ur](Ur) is founded.
@@ -67,6 +69,7 @@
 **Oct 14th:** Europa hits its peak of 156 players.
 
 **Oct 22nd:** The [German Empire](German_Empire) quickly grows as Europa falls again, becoming the top nation. They will maintain this position until February 2020.
+
 **Oct 23rd:** Arstotzka has fallen due to inactivity in the town, and the United Federation of Towns was canceled shortly after. 
 
 **Oct 29th:** Crete (Cyrenaica) is found by, [Loxures](Loxures) as a colony from the German Empire.
