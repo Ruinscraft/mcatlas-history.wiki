@@ -10,11 +10,11 @@ Prince Soverhs prides himself in having multiple homes and Beautiful Towns inclu
 
 _Château des Rois_ his home in Quebec,USA
 
-_Château Guillard_  his restaurant in Troyes,Italy
+_Château Guillard_  his home in Troyes,Italy
 
 _Milan Mansion_ His home in Milan,Italy
 
-_Sky Lounge_ His home in Ugandian City,Atlantic
+_Sky Lounge_ His restaurant in Ugandian City,Atlantic
 
 _Palais de Toussaint_ his home In Toussaint,Roman Empire
 ****
