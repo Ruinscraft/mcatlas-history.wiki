@@ -98,6 +98,8 @@
 
 **Jan 6th:** Graecia falls! Kittyt takes all the gold out of the bank, causing the town to fall. Abraxis_97 becomes the leader of Europa for the 3rd time.
 
+**Jan 24th** TheTrueMunchkin Founds The Great Archives of Ink
+
 ## February 2020
 
 **Early Feb:** Germany begins to lose towns and people as the United_States gains population.
