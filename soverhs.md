@@ -10,12 +10,11 @@ Prince Soverhs prides himself in having multiple homes and Beautiful Towns inclu
 
 _Château des Rois_ his home in Quebec,USA
 
-file:///C:/Users/jaymc/AppData/Roaming/.minecraft/screenshots/2020-03-19_12.15.39.png
+_Château Guillard_  his home in Troyes,Italy
 
-_Château Guillard_
-file:///C:/Users/jaymc/AppData/Roaming/.minecraft/screenshots/2020-03-19_12.14.19.png
+_Milan Mansion_ His home in Milan,Italy
 
-_Milan Mansion
-file:///C:/Users/jaymc/AppData/Roaming/.minecraft/screenshots/2020-03-19_12.16.31.png
+_Sky Lounge_ His home in Ugandian City,Atlantic
 
+_Palais de Toussaint_ his home In Toussaint,Roman Empire
 ****
