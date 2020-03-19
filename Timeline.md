@@ -78,6 +78,8 @@
 
 **Early Nov:** New_Eureka is founded where Eureka was by GameGuy2008, becoming one of the top towns.
 
+**Mid Nov:** Crete (Cyrenaica) becomes the first town in all of Mcatlas history to have lands in three continents ( Africa, Asia, and Europe ).
+
 **Late Nov:** [Adige](Adige) is founded.
 
 ## December 2019
