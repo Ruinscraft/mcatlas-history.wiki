@@ -4,6 +4,10 @@ This is where you can read or write articles about the history of MCAtlas.
 
 [Click here to see how to make a page!](How-to-Make-a-Page)
 
+## Navigating
+
+You can browse the wiki by using the right-hand sidebar, or by clicking [Blue Coloured Text](Home)
+
 
 ***
 
