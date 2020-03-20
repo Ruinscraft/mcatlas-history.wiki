@@ -98,7 +98,7 @@
 
 **Jan 6th:** Graecia falls! Kittyt takes all the gold out of the bank, causing the town to fall. Abraxis_97 becomes the leader of Europa for the 3rd time.
 
-**Jan 24th:** TheTrueMunchkin Founds The Great Archives of Ink
+**Jan 24th:** TheTrueMunchkin Founds [The Great Archives of Ink](Ink), within the town of [Ink](Ink)
 
 ## February 2020
 
