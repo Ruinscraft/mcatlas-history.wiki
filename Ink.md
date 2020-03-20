@@ -1,4 +1,4 @@
-![https://imgur.com/a/JHrLVCO](https://imgur.com/B3jmuTv)
+![The Archives 2020-03-19](https://i.imgur.com/B3jmuTv.png)
 
 
 **Founding**
