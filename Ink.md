@@ -1,4 +1,4 @@
-
+![A picture of The Archives](https://imgur.com/a/JHrLVCO)
 **Founding**
 
 The town of "Ink" was founded on Jan 24th and is located in Eastern Antarctica. It is almost completely separated from the outside world, with the purpose of maintaining political neutrality.
