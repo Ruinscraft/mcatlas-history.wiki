@@ -4,7 +4,7 @@ A collection of all of the flags contained and for sale within The Great Archive
 
 Antarctican Flags:
 
-Snouvillian Common Flag
+ * Snouvillian Common Flag
 Snouvillian Military Flag
 Inkian Archive "Ring" Flag
 Inkian Archive "Prime" Flag
