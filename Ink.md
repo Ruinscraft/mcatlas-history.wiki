@@ -17,7 +17,7 @@ When the town was first founded, it was designed to purely be a library, contain
 
 **Collection**
 
-[Ink_Flag_Collection](Ink_Flag_Collection)
+[Ink Flag Collection](Ink-Flag-Collection)
 
 **Discord**
 
