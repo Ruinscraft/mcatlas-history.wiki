@@ -1,4 +1,4 @@
-![https://imgur.com/a/JHrLVCO](https://imgur.com/a/JHrLVCO)
+![https://imgur.com/a/JHrLVCO](https://imgur.com/B3jmuTv)
 
 
 **Founding**
