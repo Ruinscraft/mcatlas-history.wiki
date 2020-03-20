@@ -2,6 +2,9 @@
 
 A collection of all of the flags contained and for sale within The Great Archives of Ink, they can be purchased using their respective base component banners.
 
+**Page is WIP**
+
+
 Antarctican Flags:
 
  * Snouvillian Common Flag
