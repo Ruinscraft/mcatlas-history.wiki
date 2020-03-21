@@ -116,4 +116,6 @@
 
 **March 10th:** HRE is created after the unconventional merge of Germania and [Franco-Nordica](Nordica) and immediately becomes one of the top nations.
 
-**Mid Mar:** The Italian Republic surpasses the United States to become the 2nd largest nation, with Eurasia still maintaining its size of nearly 500 people. [Warszawa](Warszawa) continues to grow, becoming as large as the former Graecia.
+**March 12th:** Dubai is founded by Bidav, and becomes the 2nd largest town.
+ 
+**Mid Mar:** The Italian Republic surpasses the United States to become the 3rd largest nation, with Eurasia still maintaining its size of nearly 500 people. [Warszawa](Warszawa) continues to grow, becoming as large as the former Graecia. HRE surpasses Italian Republic, becoming 2nd and continues to grow larger.
