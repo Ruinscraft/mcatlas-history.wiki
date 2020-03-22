@@ -21,6 +21,7 @@
  * [Jakarta](Jakarta)
  * [Prussia](Prussia)
  * [Ink](Ink)
+ * [Samoa](Samoa)
 ### Nations
  * [Eurasia](Eurasia)
  * [Korea](Korea)
