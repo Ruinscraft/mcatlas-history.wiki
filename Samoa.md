@@ -3,6 +3,9 @@ Samoa is town in the nation of [Polynesia](Polynesia). Founded on July 29, 2019 
 # Players
 As of March 22, 2020, Samoa has 5 town members.
 
+# Notable References in McAtlas Culture
+Tonga was one of the powder locations in the [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event).
+
 # Landscape Environment 
 
 ## The Samoas
@@ -38,6 +41,5 @@ Chickens are primary source of food for the Samoas, and they are native to all i
 ![](https://im7.ezgif.com/tmp/ezgif-7-e1f282ebfea2.png)
 Chickens in a chicken pen at Samoa during a rainy night.
 
-# Notable References in McAtlas Culture
-* Tonga was one of the powder locations in the [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event)
+
 
