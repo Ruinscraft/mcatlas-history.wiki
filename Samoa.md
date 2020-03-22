@@ -1,4 +1,4 @@
-Samoa is town in the nation of Polynesia. Founded on July 29, 2019 by MellowJelloh (formerly known as Abombies), Samoa has claims in American Samoa, Samoa, and Tonga.
+Samoa is town in the nation of Polynesia. Founded on July 29, 2019 by [MellowJelloh](MellowJelloh) (formerly known as Abombies), Samoa has claims in American Samoa, Samoa, and Tonga.
 
 # Landscape Environment 
 
