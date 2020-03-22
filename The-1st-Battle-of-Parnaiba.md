@@ -5,3 +5,6 @@ Belligerents include: American Union (Forces led by Mobcontrol), Holy Roman Empi
 The battle was instigated on March 22, 2020 by a mass killing of villagers in Kyiv (headed by the American Union), in which hunter3687 declared enemy to anyone who was against the rights of villagers. However soon after forces from the American Union and HRE quickly overran Parnaiba, Brazil's capitol. With the capitol under siege, residents of other Brazilian towns came to aid, only to be swiftly shut down by the combined force of about 10 players. After 13 minutes of being surrounded in a building, hunter surrendered, leading to an Interterrum/American Union victory.
 
 ![Interterrum Forces outside the building where hunter surrendered.](https://i.imgur.com/bM9mjWf.png)
+Interterrum Forces outside the Parnaiba Courthouse, where Hunter surrendered
+![Victory!](https://cdn.discordapp.com/attachments/689233509017190420/691432790323101766/2020-03-22_18.04.44.png)
+Victory screenshot taken after the battle.
