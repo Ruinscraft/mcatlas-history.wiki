@@ -4,7 +4,7 @@ Samoa is town in the nation of [Polynesia](Polynesia). Founded on July 29, 2019 
 As of March 22, 2020, Samoa has 5 town members.
 
 # Notable References in McAtlas Culture
-Tonga was one of the powder locations in the [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event).
+Tonga, a territory of Samoa, was one of the powder locations in the [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event).
 
 # Landscape Environment 
 
