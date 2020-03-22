@@ -11,5 +11,5 @@ The listed towns of Polynesia are of the following:
 Polynesia currently has three nation allies, including:
 * the Imperium of [United States](United-States)
 * the Dominion of New Zealand
-* the Federation Northern America
+* the Federation of Northern America
 
