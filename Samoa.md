@@ -39,5 +39,5 @@ Chickens are primary source of food for the Samoas, and they are native to all i
 Chickens in a chicken pen at Samoa during a rainy night.
 
 # Notable References in McAtlas Culture
-* Tonga was one of the powder locations in the Thanksgiving 2019 Powder Event(Thanksgiving-2019-Powder-Event)
+* Tonga was one of the powder locations in the [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event)
 
