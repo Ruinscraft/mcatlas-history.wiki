@@ -1,5 +1,8 @@
 Samoa is town in the nation of Polynesia. Founded on July 29, 2019 by [MellowJelloh](MellowJelloh) (formerly known as Abombies), Samoa has claims in American Samoa, Samoa, and Tonga.
 
+# Players
+As of March 22, 2020, Samoa has 5 town members.
+
 # Landscape Environment 
 
 ## The Samoas
