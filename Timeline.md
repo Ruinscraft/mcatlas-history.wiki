@@ -28,7 +28,7 @@
 
 **July 25th:** United States quickly rises to overtake the decreasing in population Europa.
 
-**July 29th:** [Samoa](Samoa) is founded by [MellowJelloh](MellowJelloh)
+**July 29th:** [Samoa](Samoa) is founded by [MellowJelloh](MellowJelloh).
 
 **July 31st:** The first company (Rapture) is founded by Mobcontroll and Henrygord.
 
