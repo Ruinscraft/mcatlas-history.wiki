@@ -14,6 +14,7 @@
  * [Mecca](Mecca)
  * [Cairo](Cairo)
  * [Antioch](Antioch)
+ * [Wabaskang](Wabaskang)
  * [Ur](Ur)
  * [Auschwitz](Auschwitz)
  * [Rapture](Rapture)
