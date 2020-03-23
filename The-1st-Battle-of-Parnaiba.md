@@ -8,4 +8,4 @@ The battle was instigated on March 22, 2020 by a mass killing of villagers in Ky
 Interterrum Forces outside the Parnaiba Courthouse, where Hunter surrendered
 ![Victory!](https://cdn.discordapp.com/attachments/689233509017190420/691432790323101766/2020-03-22_18.04.44.png)
 Victory screenshot taken after the battle.
-(https://cdn.discordapp.com/attachments/667149374773788692/691407480030494760/unknown.png)
+https://cdn.discordapp.com/attachments/667149374773788692/691407480030494760/unknown.png
