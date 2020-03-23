@@ -55,3 +55,5 @@
  * [German and Eurasian conflict](German-and-Eurasian-conflict)
  * [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event)
  * [The 1st Battle of Parnaiba](The-1st-Battle-of-Parnaiba)
+### Other
+ * [Ink-Flag-Collection](Ink-Flag-Collection)
