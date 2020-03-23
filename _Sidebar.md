@@ -35,6 +35,7 @@
  * [Nordica](Nordica)
  * [Yellowstone_Org](Yellowstone_Org)
  * [Indonesia](Indonesia)
+ * [Caliphate](Caliphate)
 ### Players
  * [dukesmart](dukesmart)
  * [Vena_Cava_](Vena_Cava_)
@@ -48,7 +49,7 @@
  * [\_\_Jesuss__](__Jesuss__)
  * [SpektrSoyuz](SpektrSoyuz)
  * [SpleenBeaned](SpleenBeaned)
-* [Soverhs](soverhs)
+ * [Soverhs](soverhs)
  * [MellowJelloh](MellowJelloh)
 ### Events
  * [German and Eurasian conflict](German-and-Eurasian-conflict)
