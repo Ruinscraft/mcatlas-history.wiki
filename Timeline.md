@@ -24,6 +24,8 @@
 
 **July 20-28th:** The United federation of Towns was founded, and being the first successful peace organization in the server.
 
+**July 21st?** The first major PVP conflict on the server occurs. The Battle of Kolaka was fought due to Fouet being AFK in their town, provoking the town members to kill them, and Fouet losing their items. Fouet calls upon their allies, such as BubbleBoi21 (RamenBoy21).
+
 **July 24th:** [Ur](Ur) is founded.
 
 **July 25th:** United States quickly rises to overtake the decreasing in population Europa.
