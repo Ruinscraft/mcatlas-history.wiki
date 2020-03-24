@@ -122,4 +122,6 @@
 
 **March 12th:** Dubai is founded by Bidav, and in a week becomes the 2nd largest town, behind [Warszawa](Warszawa).
  
-**Mid Mar:** The Italian Republic surpasses the United States to become the 3rd largest nation, with Eurasia still maintaining its size of nearly 500 people. [Warszawa](Warszawa) continues to grow, becoming as large as the former Graecia. HRE surpasses Italian Republic, becoming 2nd and continues to grow larger.
+**Mid Mar:** The Italian Republic surpasses the United States to become the 3rd largest nation, with Eurasia still maintaining its size of nearly 500 people. [Warszawa](Warszawa) continues to grow, becoming as large as the former Graecia. HRE surpasses Italian Republic and Atlantic, becoming 2nd and continues to grow larger.
+
+**March 23rd:** mijo6000, leader of HRE, kicks all of the towns out to tax Toussaint, effectively disbanding the nation, with 243 members.
