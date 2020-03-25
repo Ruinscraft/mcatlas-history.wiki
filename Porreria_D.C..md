@@ -11,9 +11,9 @@ Above, there used to be large chests here and there.
 # What happened when he got banned
 In one single night, when it was thought that Porreria_D.C. couldn't get more land, 93 people joined his town; making his town not only the most populated yet, the most extended town of all time in mcatlas. Here is that moment:
 
-![](https://i.imgur.com/DibEKdp.png) (note that Porreria_D.C. was in the nation of the German Empire)
+![](https://i.imgur.com/DibEKdp.png) (his claim peak wasn't 470 though, it was 620+)
 ![](https://i.imgur.com/D9QdkqP.png)
-![](https://i.imgur.com/jDzUvu2.png)
+![](https://i.imgur.com/jDzUvu2.png) (note that Porreria_D.C. was in the nation of the German Empire)
 These images were seen by admins, and he got banned permanently for using hacks and inflating a town with so many alts. His last will, was a threat upon now called Toussaint; he claimed a plot next to the town and threatened Troncatcomfy with a giant building supposedly to tactically throw TNTs to his town spawn. After CreateAlex's ban, admins deleted his town to let others make towns in that space.
 # Porreria nowadays
 The site of what it was Porreria is now claimed as Reborria, the main buildings are conserved as well.
