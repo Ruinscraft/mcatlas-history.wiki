@@ -9,7 +9,7 @@ Said player took advantage of his alt exploit and found two alts: one which was 
 Above, there used to be large chests here and there.
  This measure was excessive as CreateAlex, after the ban (that got reduced because he appealed this legal vacuum), was practically without resources. But it appears to be that the more he was griefed, the more materials he would get. So he regenerated his stock and we are at the final part: the perma ban.
 # What happened when he got banned
-In one single night, when it was thought that Porreria_D.C. couldn't get more land, 93 people joined his town; making his town not only the most populated yet the most extended town of all time in mcatlas. Here is that moment:
+In one single night, when it was thought that Porreria_D.C. couldn't get more land, 93 people joined his town; making his town not only the most populated yet, the most extended town of all time in mcatlas. Here is that moment:
 
 ![](https://i.imgur.com/DibEKdp.png) (note that Porreria_D.C. was in the nation of the German Empire)
 ![](https://i.imgur.com/D9QdkqP.png)
