@@ -38,7 +38,7 @@ American Samoa at night.
 
 Chickens are primary source of food for the Samoas, and they are native to all islands. Ocelots are also known to be seen on Samoa, although they are very rare. Cows and sheep have also been imported from Southern America.
 
-![](https://im7.ezgif.com/tmp/ezgif-7-e1f282ebfea2.png)
+(https://im7.ezgif.com/tmp/ezgif-7-e1f282ebfea2.png)
 Chickens in a chicken pen at Samoa during a rainy night.
 
 
