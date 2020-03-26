@@ -15,4 +15,7 @@ You can browse the wiki by using the right-hand sidebar, or by clicking [Blue Co
 
 See an ongoing timeline of the server as it has progressed!
 
-If you want to add to the timeline, please make sure you use correct dates, and that event is relevant to server history
+If you want to add to the timeline, please make sure you use correct dates, and that event is relevant to server history.
+
+Correct: The nation of France fell on November 8th, 2019 (example).
+Incorrect: Bob_68 made a dirt hut and planted carrots near it on November 8th, 2019 (example).
