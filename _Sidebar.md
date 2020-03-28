@@ -24,6 +24,7 @@
  * [Ink](Ink)
  * [Samoa](Samoa)
  * [Porreria_D.C.](Porreria_D.C.)
+ * [Pyongyang](Pyongyang)
 ### Nations
  * [Eurasia](Eurasia)
  * [Korea](Korea)
