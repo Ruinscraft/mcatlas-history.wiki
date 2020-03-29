@@ -38,6 +38,7 @@ European Flags:
 
 North American Flags:
  * Acadian Flag
+ * Buford Flag
  * Canadian Flag
  * Halifax Flag
  * Houston Flag
