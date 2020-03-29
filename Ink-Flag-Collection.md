@@ -86,11 +86,11 @@ Misc. Flags:
 
 Unknown Flags:
 
-*Unknown 1 - Red Yellow (Possible Soviet Flag)
-*Unknown 2 - Orange White Red
-*Unknown 3 - Blue White Red (Possible Misprint Croatian Flag)
-*Unknown 4 - Red on White Rising Sun
-*Unknown 5 - Red White Yellow
-*Unknown 6 - Pollock
-*Unknown 7 - Antarctican Raiders
-*Unknown 8 - Italian W/Blue+red Orb
+* Unknown 1 - Red Yellow (Possible Soviet Flag)
+* Unknown 2 - Orange White Red
+* Unknown 3 - Blue White Red (Possible Misprint Croatian Flag)
+* Unknown 4 - Red on White Rising Sun
+* Unknown 5 - Red White Yellow
+* Unknown 6 - Pollock
+* Unknown 7 - Antarctican Raiders
+* Unknown 8 - Italian W/Blue+red Orb
