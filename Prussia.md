@@ -14,8 +14,8 @@ Prussia has gone through two name changes (Orig. Gorzow and Frankfurt) and has o
 * December 1, 2019 - Naltz113 named Vice-Chancellor of The German Empire
 * December 27, 2019 - Prussia reaches peak population of 37 residents
 * January 13, 2020 - Naltz113 announces retirement from Vice-Chancellor position
-* January 14, 2020 - Naltz113 leaves Prussia, putting resident Thetruemunchkin in charge
+* January 14, 2020 - Naltz113 leaves Prussia, putting resident TheTrueMunchkin in charge
 * January 24, 2020 - Prussia drops to 7 residents and leaves the German Empire
 * January 26, 2020 - Naltz113 returns to Prussia, rejoins Germany
-* Febuary ??, 2020 - The German Empire falls, Prussia temporarily joins Italy under leadership of [Malyesa](https://github.com/Ruinscraft/mcatlas-history/wiki/Malyesa)
+* Febuary ??, 2020 - The German Empire falls, Prussia temporarily joins [Italy](Italy) under leadership of [Malyesa](https://github.com/Ruinscraft/mcatlas-history/wiki/Malyesa)
 * March 14, 2020 - Prussia joins the HRE
