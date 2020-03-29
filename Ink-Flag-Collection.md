@@ -81,8 +81,8 @@ Corporate Flags:
 
 Misc. Flags:
 
-*B.A.N.E.T.W. Flag
-*Pepe Banner
+* B.A.N.E.T.W. Flag
+* Pepe Banner
 
 Unknown Flags:
 
