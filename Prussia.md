@@ -1,4 +1,6 @@
 > "Prussia has to coalesce and concentrate its power for the opportune moment, which has already been missed several times. It is not by speeches and majority resolutions that the great questions of the time are decided – that was the big mistake of 1848 and 1849 – but by iron and blood." - Otto von Bismarck
+
+![Prussia From High Up - Picture by TheTrueMunchkin](blob:https://imgur.com/fe44a5c8-9a3f-4c0a-9372-780f86b639a5)
     
 Prussia is a town with spawn located in modern day Western Poland, that was founded on October 13th, 2019 by Naltz113. Prussia currently has a resident count of 14 (as of 15/3/20), but it's maximum resident count was reached in early January 2020 at 37 residents. The town is most notable for being a major town in [the German Empire](https://github.com/Ruinscraft/mcatlas-history/wiki/German-Empire).
 
