@@ -30,7 +30,7 @@
  * [Atlantic](Atlantic)
  * [Caliphate](Caliphate)
  * [Eurasia](Eurasia)
- * [German_Empire](German_Empire)
+ * [German Empire](German-Empire)
  * [Indonesia](Indonesia)
  * [Italy](Italy)
  * [Korea](Korea)
