@@ -7,9 +7,9 @@ The town of "Ink" was founded on Jan 24th and is located in Eastern Antarctica. 
 
 **History**
 
-The town was created after TheTrueMunchkin left Prussia, where the first "Grand Library of Prussia" was located.
+The town was created after TheTrueMunchkin left [Prussia](Prussia), where the first "Grand Library of Prussia" was located.
 
-This was mainly due to a conflict between TheTrueMunchkin and the German Empire, and so leaving the nation, Ink was developed with the idea that members of any nation would be able to join, where previously only German people were able to visit Prussia's Library.
+This was mainly due to a conflict between TheTrueMunchkin and the [German Empire](German Empire), and so leaving the nation, Ink was developed with the idea that members of any nation would be able to join, where previously only German people were able to visit [Prussia](Prussia)'s Library.
 
 **The Great Archives**
 
