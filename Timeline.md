@@ -20,7 +20,7 @@
 
 **July 19th:** Europa hits its peak population of 191 players.
 
-**Late July:** The first nation of [United States](United_States) is founded by Dastronaut. UgandianCity is founded and slowly gains players.
+**Late July:** The first iteration of The [United States](United_States) is founded by Dastronaut. UgandianCity is founded and slowly gains players.
 
 **July 20-28th:** The United federation of Towns was founded, and being the first successful peace organization in the server.
 
@@ -28,7 +28,7 @@
 
 **July 24th:** [Ur](Ur) is founded.
 
-**July 25th:** United States quickly rises to overtake the decreasing in population Europa.
+**July 25th:** [United States](United_States) quickly rises to overtake the decreasing in population Europa.
 
 **July 29th:** [Samoa](Samoa) is founded by [MellowJelloh](MellowJelloh).
 
