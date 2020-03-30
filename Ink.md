@@ -28,5 +28,7 @@ When the town was first founded, it was designed to purely be a library, contain
 The Town's/The Archive's Discord Link
 [https://discord.gg/KXyNYKt](https://discord.gg/KXyNYKt)
 
+If you need any information or want to contact TheTrueMunchkin use that ^
+
 
 
