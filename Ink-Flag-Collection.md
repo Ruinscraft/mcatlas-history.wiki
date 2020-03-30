@@ -21,7 +21,7 @@ If you are having a hard time finding the banner you want try using Ctrl + F and
 ![](https://i.imgur.com/QYoZx6s.png)
  * ### Croatian Flag
 ![](https://i.imgur.com/4OtKVib.png)
- * ### [German Imperial](German-Empire) Flag
+ * ### [German Empire Flag](German-Empire)
 [![](https://i.imgur.com/qiX7M5O.png)](German-Empire)
  * ### Imperial City Flag (1st Edition)
 ![](https://i.imgur.com/IR79BC1.png)
@@ -37,10 +37,10 @@ If you are having a hard time finding the banner you want try using Ctrl + F and
 ![](https://i.imgur.com/sTEKpWa.png)
  * ### Polish Flag
 ![](https://i.imgur.com/SK9GzUM.png)
- * ### Prussian Flag
-![](https://i.imgur.com/t66EbjP.png)
- * ### Prussian Royal Ensign
-![](https://i.imgur.com/ErVfy7b.png)
+ * ### [Prussian](Prussia) Flag
+[![](https://i.imgur.com/t66EbjP.png)](Prussia)
+ * ### [Prussian Royal Ensign](Prussia)
+[![](https://i.imgur.com/ErVfy7b.png)](Prussia)
  * ### Rocke. Kyivian Flag
 ![](https://i.imgur.com/mpZ6HzY.png)
  * ### Russian Federation Flag
@@ -80,12 +80,12 @@ If you are having a hard time finding the banner you want try using Ctrl + F and
 ![](https://i.imgur.com/nWLMnX7.png)
  * ### Portland Flag
 ![](https://i.imgur.com/6ad3Nio.png)
- * ### Rapture Flag
-![](https://i.imgur.com/dh57WHd.png)
+ * ### [Rapture Flag](Rapture)
+[![](https://i.imgur.com/dh57WHd.png)](Rapture)
  * ### Sovereign Buford Flag
 ![](https://i.imgur.com/ZNRxUJl.png)
- * ### United States Flag
-![](https://i.imgur.com/dD5e7pN.png)
+ * ### [United States Flag](United-States)
+[![](https://i.imgur.com/dD5e7pN.png)](United-States)
 
 ## Antarctican Flags:
 
