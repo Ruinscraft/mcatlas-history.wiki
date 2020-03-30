@@ -1,163 +1,152 @@
-**Summary**
+# Summary
 
 A collection of all of the flags contained and for sale within [The Great Archives of Ink](Ink), they can be purchased using their respective base component banners.
 
-**Page is WIP**
-Still need to put in pictures
-And Basic Info
+Feel free to ask TheTrueMunchkin if you want to purchase a copy of one of these banners
+
+If you are having a hard time finding the banner you want try using Ctrl + F and typing in the name of the banner you want to find, you can also use Ctrl + F to find specific continents' banners
 
 
-European Flags:
+
+
+## European Flags:
 
 * ### Adige Flag
 ![](https://i.imgur.com/XB7dZnD.png)
- * Andalucian Flag
+ * ### Andalucian Flag
 ![](https://i.imgur.com/OTAGbLd.png)
- * Copenhagen Flag
+ * ### Copenhagen Flag
 ![](https://i.imgur.com/AnxfyKD.png)
- * Crimean Flag
+ * ### Crimean Flag
 ![](https://i.imgur.com/QYoZx6s.png)
- * Croatian Flag
+ * ### Croatian Flag
 ![](https://i.imgur.com/4OtKVib.png)
- * German Imperial Flag
+ * ### German Imperial Flag
 ![](https://i.imgur.com/qiX7M5O.png)
- * Imperial City Flag (1st Edition)
+ * ### Imperial City Flag (1st Edition)
 ![](https://i.imgur.com/IR79BC1.png)
- * Kamchatkan Flag
+ * ### Kamchatkan Flag
 ![](https://i.imgur.com/a28GrCs.png)
- * New English Flag (1st Edition)
+ * ### New English Flag (1st Edition)
 ![](https://i.imgur.com/xek3m1X.png)
- * New English Flag (2nd Edition)
+ * ### New English Flag (2nd Edition)
 ![](https://i.imgur.com/nq3X2G3.png)
- * North Italian Republic Flag
+ * ### North Italian Republic Flag
 ![](https://i.imgur.com/8ULoji4.png)
- * Old Russian Flag
+ * ### Old Russian Flag
 ![](https://i.imgur.com/sTEKpWa.png)
- * Polish Flag
+ * ### Polish Flag
 ![](https://i.imgur.com/SK9GzUM.png)
- * Prussian Flag
+ * ### Prussian Flag
 ![](https://i.imgur.com/t66EbjP.png)
- * Prussian Royal Ensign
+ * ### Prussian Royal Ensign
 ![](https://i.imgur.com/ErVfy7b.png)
- * Rocke. Kyivian Flag
+ * ### Rocke. Kyivian Flag
 ![](https://i.imgur.com/mpZ6HzY.png)
- * Russian Federation Flag
+ * ### Russian Federation Flag
 ![](https://i.imgur.com/rkwBpPH.png)
- * Saxon Flag
+ * ### Saxon Flag
 ![](https://i.imgur.com/ng2DlnX.png)
- * Scottish Flag
+ * ### Scottish Flag
 ![](https://i.imgur.com/ztONzSk.png)
- * Swedish Flag "Victim Era"
+ * ### Swedish Flag "Victim Era"
 ![](https://i.imgur.com/6Zkcrfk.png)
- * Swiss Flag
+ * ### Swiss Flag
 ![](https://i.imgur.com/QhheTSP.png)
- * Teutonic Order Flag
+ * ### Teutonic Order Flag
 ![](https://i.imgur.com/0OwKmkB.png)
- * Union. Lithuanian Flag
+ * ### Union. Lithuanian Flag
 ![](https://i.imgur.com/F3TUNUT.png)
- * Venetian Republic Flag
+ * ### Venetian Republic Flag
 ![](https://i.imgur.com/uYEf1p3.png)
- * West Greenland Flag
+ * ### West Greenland Flag
 ![](https://i.imgur.com/tZTEg9t.png)
- * Yugoslavic Flag
+ * ### Yugoslavic Flag
 ![](https://i.imgur.com/RK1A3kg.png)
 
-North American Flags:
+## North American Flags:
 
- * Acadian Flag
+ * ### Acadian Flag
 ![](https://i.imgur.com/L8rn1aV.png)
- * Buford Flag
+ * ### Buford Flag
 ![](https://i.imgur.com/09JVZqI.png)
- * Canadian Flag
+ * ### Canadian Flag
 ![](https://i.imgur.com/vIW0t2f.png)
- * Halifax Flag
+ * ### Halifax Flag
 ![](https://i.imgur.com/i4gbfpN.png)
- * Houston Flag
+ * ### Houston Flag
 ![](https://i.imgur.com/pH5xvO3.png)
- * Oasis Flag
+ * ### Oasis Flag
 ![](https://i.imgur.com/nWLMnX7.png)
- * Portland Flag
+ * ### Portland Flag
 ![](https://i.imgur.com/6ad3Nio.png)
- * Rapture Flag
+ * ### Rapture Flag
 ![](https://i.imgur.com/dh57WHd.png)
- * Sovereign Buford Flag
+ * ### Sovereign Buford Flag
 ![](https://i.imgur.com/ZNRxUJl.png)
- * United States Flag
+ * ### United States Flag
 ![](https://i.imgur.com/dD5e7pN.png)
 
-Antarctican Flags:
+## Antarctican Flags:
 
- * Antarctican_Port Flag
+ * ### Antarctican_Port Flag
 ![](https://i.imgur.com/dqJfuRl.png)
- * Ice_Spikes Flag
+ * ### Ice_Spikes Flag
 ![](https://i.imgur.com/zlW3tEL.png)
- * Ink Archive "Ring" Flag
+ * ### Ink Archive "Ring" Flag
 ![](https://i.imgur.com/XyRDpwf.png)
- * Ink Archive "Prime" Flag
+ * ### Ink Archive "Prime" Flag
 ![](https://i.imgur.com/nmaXbuq.png)
- * Snouvillian Common Flag
+ * ### Snouvillian Common Flag
 ![](https://i.imgur.com/5UEapse.png)
- * Snouvillian Military Flag
+ * ### Snouvillian Military Flag
 ![](https://i.imgur.com/3rXFHKP.png)
 
-Asian Flags:
+## Asian Flags:
 
- * Japanese Flag
+ * ### Japanese Flag
 ![](https://i.imgur.com/STX7mqy.png)
- * Sorong Flag
+ * ### Sorong Flag
 N/A
- * Sulawesian Flag (East)
+ * ### Sulawesian Flag (East)
 ![](https://i.imgur.com/EdmsdtH.png)
- * Sulawesian Flag (Prime)
+ * ### Sulawesian Flag (Prime)
 ![](https://i.imgur.com/bM5wE5u.png)
- * Sulawesian Flag (West)
+ * ### Sulawesian Flag (West)
 ![](https://i.imgur.com/cWXw4Th.png)
-Oceanic Flags:
 
- * New Zealand Flag 
+## Oceanic Flags:
+
+ * ### New Zealand Flag 
 ![](https://i.imgur.com/6BIeMu1.png)
- * Raikuran Flag
+ * ### Raikuran Flag
 ![](https://i.imgur.com/NgILKde.png)
- * Sakasanusian Flag
+ * ### Sakasanusian Flag
 N/A
- * Wellington Flag
+ * ### Wellington Flag
 ![](https://i.imgur.com/0eRCsoz.png)
-African Flags:
 
- * Central African Republic Flag
+## African Flags:
 
- * Cyrenecian/Kretian Flag
+ * ### Central African Republic Flag
+![](https://i.imgur.com/3Tys8KK.png)
+ * ### Cyrenecian/Kretian Flag
+![](https://i.imgur.com/YU16CgY.png)
+ * ### Sinai Flag
+![](https://i.imgur.com/SqkLJjX.png)
 
- * Sinai Flag
+## Corporate Flags:
 
-Corporate Flags:
+ * ### Solar Corp. Flag
+![](https://i.imgur.com/h5QU024.png)
+ * ### Squack Corp. Banner
+![](https://i.imgur.com/sJOSuaJ.png)
+ * ### Wheat Bakery Banner
+![](https://i.imgur.com/G73Cg9I.png)
 
- * Solar Corp. Flag
+## Misc. Flags:
 
- * Squack Corp. Banner
-
- * Wheat Bakery Banner
-
-Misc. Flags:
-
-* B.A.N.E.T.W. Flag
-
-* Pepe Banner
-
-Unknown Flags:
-
-* Unknown 1 - Red Yellow (Possible Soviet Flag)
-
-* Unknown 2 - Orange White Red
-
-* Unknown 3 - Blue White Red (Possible Misprint Croatian Flag)
-
-* Unknown 4 - Red on White Rising Sun
-
-* Unknown 5 - Red White Yellow
-
-* Unknown 6 - Pollock
-
-* Unknown 7 - Antarctican Raiders
-
-* Unknown 8 - Italian W/Blue+red Orb
+* ### B.A.N.E.T.W. Flag
+![](https://i.imgur.com/bwUjpMS.png)
+* ### Pepe Banner
+![](https://i.imgur.com/4Pkxbhq.png)
