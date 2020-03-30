@@ -63,4 +63,4 @@
  * [Battle of Kolaka](Battle-of-Kolaka)
 ### Other
 * [The Von Bohema Family](Von-Bohema-Family)
-* [Ink Flag Collection](Ink-Flag-Collection)
+* [Ink Collection](https://github.com/Ruinscraft/mcatlas-history/wiki/Ink#collection)
