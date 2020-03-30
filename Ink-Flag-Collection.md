@@ -21,8 +21,8 @@ If you are having a hard time finding the banner you want try using Ctrl + F and
 ![](https://i.imgur.com/QYoZx6s.png)
  * ### Croatian Flag
 ![](https://i.imgur.com/4OtKVib.png)
- * ### [German Imperial](German Empire) Flag
-[![](https://i.imgur.com/qiX7M5O.png)](German Empire)
+ * ### [German Imperial](German-Empire) Flag
+[![](https://i.imgur.com/qiX7M5O.png)](German-Empire)
  * ### Imperial City Flag (1st Edition)
 ![](https://i.imgur.com/IR79BC1.png)
  * ### Kamchatkan Flag
