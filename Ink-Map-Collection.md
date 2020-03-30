@@ -3,7 +3,7 @@ A collection of all of the maps contained and for sale within [The Great Archive
 Feel free to ask TheTrueMunchkin if you want to purchase a copy of one of these maps
 
 
-## Maps
+# Maps
 
  * ### Ancient Cyprus (3 Maps)
 ![](https://i.imgur.com/kDMvnEd.png)
@@ -32,7 +32,7 @@ Feel free to ask TheTrueMunchkin if you want to purchase a copy of one of these 
  * ### Buford (4 Maps)
 ![](https://i.imgur.com/PSQMHN0.png)
 
-## Map Arts
+# Map Arts
 
  * ### Hornet - Artist: Revek
 ![](https://i.imgur.com/x2OXcyp.png)
