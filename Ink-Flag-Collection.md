@@ -37,7 +37,7 @@ If you are having a hard time finding the banner you want try using Ctrl + F and
 ![](https://i.imgur.com/sTEKpWa.png)
  * ### Polish Flag
 ![](https://i.imgur.com/SK9GzUM.png)
- * ### [Prussian](Prussia) Flag
+ * ### [Prussian Flag](Prussia)
 [![](https://i.imgur.com/t66EbjP.png)](Prussia)
  * ### [Prussian Royal Ensign](Prussia)
 [![](https://i.imgur.com/ErVfy7b.png)](Prussia)
