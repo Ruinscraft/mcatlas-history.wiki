@@ -7,7 +7,7 @@ Within The Building many signs in Polish can be found. many of them are rather h
 Lechograd has caused controversy{fill in if you know}, leading to a UN discussion on the issue, with the conclusion that{fill in}.
 
 
-[Picture of Lechograd from the outside with our entry structure next to it](https://imgur.com/gallery/Avgf7kS)
+![Picture of Lechograd from the outside with our entry structure next to it](https://i.imgur.com/UQWD8Oy.png)
 
 
 [A video in which the insides of Lechograd are explored](https://www.youtube.com/watch?v=6RP8g0JhwWQ)
