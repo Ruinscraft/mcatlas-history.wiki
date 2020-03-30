@@ -9,7 +9,7 @@ And Basic Info
 
 European Flags:
 
- * Adige Flag
+# * Adige Flag
 ![](https://i.imgur.com/XB7dZnD.png)
  * Andalucian Flag
 ![](https://i.imgur.com/OTAGbLd.png)
