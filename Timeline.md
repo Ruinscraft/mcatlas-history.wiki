@@ -1,8 +1,8 @@
 ## July 2019
 
-**July 1st:** The server is opened! The first couple towns are made ([Fresno](Fresno), [Jeju_Island](Jeju_Island), Draeyae).
+**July 1st:** The server is opened! The first few towns are made ([Fresno](Fresno), [Jeju_Island](Jeju_Island), Draeyae).
 
-**July 2nd:** The first nation is made: JGodinez009, leader of Sacramento, creates California! [Korea](Korea) is founded. Japan is founded. [Eldia](Eldia), and its nation Ivoire, are founded by Dubnium. Cairo is founded by [MrGalaxy_](MrGalaxy_).
+**July 2nd:** The first nation is made: JGodinez009, leader of Sacramento, creates California! [Pyongyang](Pyongyang) and [Korea](Korea) are founded. Japan is founded. [Eldia](Eldia), and its nation Ivoire, are founded by Dubnium. Cairo is founded by [MrGalaxy_](MrGalaxy_).
 
 **July 3rd:** [China](China) is founded by CaptainOfTheSeas. Vienna is founded by [SpektrSoyuz](SpektrSoyuz).
 
