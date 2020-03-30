@@ -96,6 +96,8 @@
 
 **Late Dec:** Graecia becomes the largest town ever, with over 160 players. The Roman Empire is founded by Kittyt, renamed to Europa, and takes away some German towns.
 
+**Late Dec - Early Jan:** [Malyesa](Malyesa) becomes owner of [Rome](Rome).
+
 ## January 2020
 
 **Early Jan:** United States renames itself to United America, and nearly surpasses the German Empire in size.
@@ -110,7 +112,7 @@
 
 **Feb 18th:** Hightech_Caveman merges Canada into the nation of United_States, and United_States is renamed to Canada.
 
-**Feb 19th:** [Malyesa](Malyesa) leaves Germany and creates the [Italian_Republic](Italian_Republic) in an act of treason!
+**Feb 19th:** [Malyesa](Malyesa) leaves Germany and creates [Italy](Italy) in an act of treason!
 
 **Feb 20th:** Germany falls! The nation with the longest time spent as the top nation slowly loses towns until [moust4che2](moust4che2) decides to pull the plug. Eurasia becomes the largest nation, with Canada close behind.
 
@@ -122,8 +124,12 @@
 
 **March 12th:** Dubai is founded by Bidav, and in a week becomes the 2nd largest town, behind [Warszawa](Warszawa).
  
-**Mid Mar:** The Italian Republic surpasses the United States to become the 3rd largest nation, with Eurasia still maintaining its size of nearly 500 people. [Warszawa](Warszawa) continues to grow, becoming as large as the former Graecia. HRE surpasses Italian Republic and Atlantic, becoming 2nd and continues to grow larger.
+**Mid Mar:** [Italy](Italy) surpasses the [United States](United-States) to become the 2nd largest nation, with Eurasia still maintaining its size of nearly 500 people. [Warszawa](Warszawa) continues to grow, becoming as large as the former Graecia. 
+
+**Mid Mar:** [Atlantic](Atlantic), the [United States](United-States), the HRE, and [Italy](Italy) continue to battle between positions 2-5.
 
 **March 23rd:** mijo6000, leader of HRE, kicks all of the towns out to tax Toussaint, effectively disbanding the nation, with 243 members.
+
+**Late March:** UAE is founded with the top town Dubai as its capital. It immediately gets to #4-ish thanks to Dubai's massive size.
 
 **March 28th:** Momont, the well-known underwater town in the Atlantic Ocean, falls due to the only member, jtsauce, being inactive.
