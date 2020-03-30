@@ -135,6 +135,11 @@ N/A
  * ### Sinai Flag
 ![](https://i.imgur.com/SqkLJjX.png)
 
+Arctic Flags:
+
+ * ### Tyros Flag
+![](https://i.imgur.com/LClfLg1.png)
+
 ## Corporate Flags:
 
  * ### Solar Corp. Flag
