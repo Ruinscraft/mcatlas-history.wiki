@@ -126,7 +126,7 @@
  
 **Mid Mar:** [Italy](Italy) surpasses the [United States](United-States) to become the 2nd largest nation, with Eurasia still maintaining its size of nearly 500 people. [Warszawa](Warszawa) continues to grow, becoming as large as the former Graecia. 
 
-**Mid Mar:** [Atlantic](Atlantic), the [United States](United-States), the HRE, Caliphate, and [Italy](Italy) continue to battle between positions 2-5.
+**Mid Mar:** [Atlantic](Atlantic), the [United States](United-States), the HRE, and [Italy](Italy) continue to battle between positions 2-5.
 
 **March 23rd:** mijo6000, leader of HRE, kicks all of the towns out to tax Toussaint, effectively disbanding the nation, with 243 members.
 
