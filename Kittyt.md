@@ -1,0 +1,1 @@
+Kittyt, the owner of [Graecia](Graecia), the largest even town on mcatlas. Kittyt won "Most likely to bring world peace" on the 2019 vote. Kittyt was known for alting in [Graecia](Graecia), but it was quickly debunked. To this day, people say Kittyt alted.
