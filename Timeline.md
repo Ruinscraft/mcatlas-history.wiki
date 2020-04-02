@@ -88,13 +88,13 @@
 
 ## December 2019
 
-**Early Dec:** [Graecia](Graecia) is founded by Kittyt. [Floz](Floz), leader of Tampa, becomes leader of the United States.
+**Early Dec:** [Graecia](Graecia) is founded by [Kittyt](Kittyt). [Floz](Floz), leader of Tampa, becomes leader of the United States.
 
 **Dec 1st:** Hightech_Caveman comes back from inactivity to recreate Canada. Adige becomes the largest town.
 
-**Dec 6th:** Graecia becomes the largest town.
+**Dec 6th:** [Graecia](Graecia) becomes the largest town.
 
-**Late Dec:** Graecia becomes the largest town ever, with over 160 players. The Roman Empire is founded by Kittyt, renamed to Europa, and takes away some German towns.
+**Late Dec:** [Graecia](Graecia) becomes the largest town ever, with over 160 players. The Roman Empire is founded by [Kittyt](Kittyt), renamed to Europa, and takes away some German towns.
 
 **Late Dec - Early Jan:** [Malyesa](Malyesa) becomes owner of [Rome](Rome).
 
@@ -102,7 +102,7 @@
 
 **Early Jan:** United States renames itself to United America, and nearly surpasses the German Empire in size.
 
-**Jan 6th:** Graecia falls! Kittyt takes all the gold out of the bank, causing the town to fall. Abraxis_97 becomes the leader of Europa for the 3rd time.
+**Jan 6th:** [Graecia](Graecia) falls! [Kittyt](Kittyt) takes all the gold out of the bank, causing the town to fall. Abraxis_97 becomes the leader of Europa for the 3rd time.
 
 **Jan 24th:** TheTrueMunchkin Founds [The Great Archives of Ink](Ink), within the town of [Ink](Ink)
 
