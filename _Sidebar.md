@@ -63,6 +63,7 @@
  * [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event)
  * [The 1st Battle of Parnaiba](The-1st-Battle-of-Parnaiba)
  * [Battle of Kolaka](Battle-of-Kolaka)
+ * [The Graecia Raid](The-Graecia-Raid)
 ### Other
 * [The Von Bohema Family](Von-Bohema-Family)
 * [Ink Collection](https://github.com/Ruinscraft/mcatlas-history/wiki/Ink#collection)
