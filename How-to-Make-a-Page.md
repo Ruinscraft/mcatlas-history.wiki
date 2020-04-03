@@ -1,4 +1,4 @@
-1. Make sure you have a GitHub account! If you're just now making a GitHub account, you'll have to wait for a bit after creating an account to edit the wiki. If you edit the wiki immediately, GitHub will flag your account as a bot, and you'll have to email support or make a new account. Be warned!
+1. Make sure you have a GitHub account! If you're just now making a GitHub account, you'll have to wait for a bit after creating an account to edit the wiki. If you edit the wiki immediately, GitHub will flag your account as a bot, and you'll have to email support, make a new account, or wait a couple of days. Be warned!
 
 2. Click "New Page" in the top right:
 
