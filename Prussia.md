@@ -2,7 +2,7 @@
 
 ![Prussia From High Up - Picture by TheTrueMunchkin](https://i.imgur.com/IpJxeEY.png)
     
-Prussia is a town with spawn located in modern day Western Poland, that was founded on October 13th, 2019 by Naltz113. Prussia currently has a resident count of 14 (as of 15/3/20), but it's maximum resident count was reached in early January 2020 at 37 residents. The town is most notable for being a major town in The [German Empire](German-Empire)(https://github.com/Ruinscraft/mcatlas-history/wiki/German-Empire).
+Prussia is a town with spawn located in modern day Western Poland, that was founded on October 13th, 2019 by Naltz113. Prussia currently has a resident count of 20 (as of 6/4/20), but it's maximum resident count was reached in early January 2020 at 37 residents. The town is most notable for being a major town in The [German Empire](German-Empire)(https://github.com/Ruinscraft/mcatlas-history/wiki/German-Empire).
 
 Prussia has gone through two name changes (Orig. Gorzow and Frankfurt) and has only been in 3 nations (Europa, [German Empire](German-Empire), and currently the HRE). Despite the name and nation changes, Prussia and its people has enjoyed personal freedom and protection in their city. In January of 2020, Naltz113 took what many thought would be a permanent departure from the server. However after being informed of the deteriorating situation back in Prussia, he returned to take the mantle of King of Prussia once more. Since then, multiple startups at rebuilding the town have been undertaken.
 
@@ -21,3 +21,4 @@ Prussia has gone through two name changes (Orig. Gorzow and Frankfurt) and has o
 * January 26, 2020 - Naltz113 returns to Prussia, rejoins [Germany](German-Empire)
 * Febuary ??, 2020 - The [German Empire](German-Empire) falls, Prussia temporarily joins [Italy](Italy) under leadership of [Malyesa](https://github.com/Ruinscraft/mcatlas-history/wiki/Malyesa)
 * March 14, 2020 - Prussia joins the HRE
+* March 25, 2020 - Prussia forms the 2nd German Empire
