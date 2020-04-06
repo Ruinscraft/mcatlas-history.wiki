@@ -22,3 +22,4 @@ Prussia has gone through two name changes (Orig. Gorzow and Frankfurt) and has o
 * Febuary ??, 2020 - The [German Empire](German-Empire) falls, Prussia temporarily joins [Italy](Italy) under leadership of [Malyesa](https://github.com/Ruinscraft/mcatlas-history/wiki/Malyesa)
 * March 14, 2020 - Prussia joins the HRE
 * March 25, 2020 - Prussia forms the 2nd German Empire
+* April 6, 2020 - Prussia for the 1st time since January 2020, has enough residents to claim land
