@@ -33,7 +33,7 @@
  * [Eurasia](Eurasia)
  * [German Empire](German-Empire)
  * [Indonesia](Indonesia)
- * [Italy](Italy)
+ * [Italia](Italia)
  * [Korea](Korea)
  * [Nordica](Nordica)
  * [Polynesia](Polynesia)
