@@ -1,4 +1,4 @@
-Raptureian History, and it’s Founding.
+## Raptureian History, and it’s Founding.
 
 Rapture is a town that is located in modern day United States, specifically within the area of North Yellowstone, founded by Mobcontrol, HenryGord, and GH5T on July 31st, 2019. This town was the founding place of Rapture Trading Co. (The first Company on the server) ,  the nation Yellowstone Corp, the nation Rockefeller Org., and then the nation The American Union. As of 03/29/20, the town has 6 Residents.
 
@@ -8,6 +8,7 @@ Now, Rapture is known as the Capital of the American Union (as of 03/29/20) lead
 It’s people are very open about their views on Capitalism and personal ideology. A Lot of the people of Rapture and it’s nation harbors are Anti Communist, Fundamentalist, Imperialists, or Libertarian. Some within the town and nation would call it a Haven for those views in this server, as long as it is not extreme. It’s culture within the nation are Patriotic and even have moments of Patriotic chants toward the nation such as “Good Anakin Good, Kill him”, “Dew it”,  “GLORY TO THE UNION”, or even “EVERY MAN A KING”.
 
 ![](https://i.imgur.com/xyXNVVz.png)
+
 First screenshot of Rapture, Aug 3rd 2019.
 
 
@@ -47,15 +48,19 @@ Timeline:.
 * Second Brazillian war, March 23rd, 2020
 
 ![](https://i.imgur.com/md3jFlO.png)
+
 Flag of Rapture, Iconic symbol of Rapture and all of it’s nations.
 
 ![](https://i.imgur.com/38g8UVP.png)
+
 Historical flag of Rapture (Pre McAtlas)
 
 
 
 ![](https://i.imgur.com/8GiTx6l.png)
+
 First Sword made by Henrygord
 
 ![](https://i.imgur.com/4dhn31H.png)
+
 First Sword made by Mobcontroll
