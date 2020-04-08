@@ -1,4 +1,5 @@
 Shurino is a large civilization formed around the White Sea in Russia.
+![Shurino Flag](https://i.ibb.co/QCLm2fw/Shurino-Base-Towns.png)
 # Formation
 Shurino was founded on 4/2/2020, by Quantum_Pl4ys and his companion Vaderjon. They were later joined by their assistant MissMadelyn04. Through pure luck, Quantum managed to obtain rare items such as a trident and sold them to make the town of Shurino today.
 # Districts
