@@ -25,7 +25,3 @@ Prussia has gone through two name changes (Orig. Gorzow and Frankfurt) and has o
 * March 25, 2020 - Prussia forms the 2nd German Empire
 * April 6, 2020 - Prussia for the 1st time since January 2020, has enough residents to claim land
 * April 7, 2020 - Prussia's CoMayor, gearshift48, wins election for Chancellor of the German Empire
-# Trivia
-1. Prussia's location on the map isn't exactly accurate to Prussia's location IRL
-2. Prussia is the only town to have a colony (/t Prussian_Heliva)
-3. The Prusso-Saxo union's population at its height, would be in the top 10 Nations today, despite only being 2 towns
