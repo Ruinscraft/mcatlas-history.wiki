@@ -21,12 +21,18 @@ If you are having a hard time finding the banner you want try using Ctrl + F and
 ![](https://i.imgur.com/QYoZx6s.png)
  * ### Croatian Flag
 ![](https://i.imgur.com/4OtKVib.png)
+ * ### Eurasia Flag
+![](https://i.imgur.com/765r4Mn.png)
+ * ### Eurasia Concept Flag
+![](https://i.imgur.com/aIBmFrg.png)
  * ### [German Empire Flag](German-Empire)
 [![](https://i.imgur.com/qiX7M5O.png)](German-Empire)
  * ### Imperial City Flag (1st Edition)
 ![](https://i.imgur.com/IR79BC1.png)
  * ### Kamchatkan Flag
 ![](https://i.imgur.com/a28GrCs.png)
+ * ### Netherlands Flag
+![](https://i.imgur.com/UsLM5mM.png)
  * ### New English Flag (1st Edition)
 ![](https://i.imgur.com/xek3m1X.png)
  * ### New English Flag (2nd Edition)
@@ -41,6 +47,8 @@ If you are having a hard time finding the banner you want try using Ctrl + F and
 [![](https://i.imgur.com/t66EbjP.png)](Prussia)
  * ### [Prussian Royal Ensign](Prussia)
 [![](https://i.imgur.com/ErVfy7b.png)](Prussia)
+ * ### Reborria Flag
+![](https://i.imgur.com/BwJVyTu.png)
  * ### Rocke. Kyivian Flag
 ![](https://i.imgur.com/mpZ6HzY.png)
  * ### Russian Federation Flag
@@ -55,6 +63,8 @@ If you are having a hard time finding the banner you want try using Ctrl + F and
 ![](https://i.imgur.com/QhheTSP.png)
  * ### Teutonic Order Flag
 ![](https://i.imgur.com/0OwKmkB.png)
+ * ### Turkish Empire Flag
+![](https://i.imgur.com/SZ0tD7T.png)
  * ### Union. Lithuanian Flag
 ![](https://i.imgur.com/F3TUNUT.png)
  * ### Venetian Republic Flag
@@ -68,16 +78,22 @@ If you are having a hard time finding the banner you want try using Ctrl + F and
 
  * ### Acadian Flag
 ![](https://i.imgur.com/L8rn1aV.png)
+ * ### Baja Flag
+![](https://i.imgur.com/vIn7dff.png)
  * ### Buford Flag
 ![](https://i.imgur.com/09JVZqI.png)
  * ### Canadian Flag
 ![](https://i.imgur.com/vIW0t2f.png)
+ * ### Chicago Flag
+![](https://i.imgur.com/N6FBAks.png)
  * ### Halifax Flag
 ![](https://i.imgur.com/i4gbfpN.png)
  * ### Houston Flag
 ![](https://i.imgur.com/pH5xvO3.png)
  * ### Oasis Flag
 ![](https://i.imgur.com/nWLMnX7.png)
+ * ### Port Mayo Flag
+![](https://i.imgur.com/4wxJ4HL.png)
  * ### Portland Flag
 ![](https://i.imgur.com/6ad3Nio.png)
  * ### [Rapture Flag](Rapture)
@@ -86,6 +102,10 @@ If you are having a hard time finding the banner you want try using Ctrl + F and
 ![](https://i.imgur.com/ZNRxUJl.png)
  * ### [United States Flag](United-States)
 [![](https://i.imgur.com/dD5e7pN.png)](United-States)
+ * ### Vault Flag
+![](https://i.imgur.com/yDQZsqz.png)
+ * ### Winnipeg Flag
+![](https://i.imgur.com/0ZTS1Ce.png)
 
 ## Antarctican Flags:
 
@@ -104,10 +124,20 @@ If you are having a hard time finding the banner you want try using Ctrl + F and
 
 ## Asian Flags:
 
+ * ### ASEAN Flag
+![](https://i.imgur.com/ZRx4PQv.png)
+ * ### Caliphate/Arabia Flag
+![](https://i.imgur.com/rgnFtT3.png)
+ * ### China Flag
+![](https://i.imgur.com/MTxnTBr.png)
+ * ### Communist Indonesia Flag
+![](https://i.imgur.com/AqsgavC.png)
+ * ### Indonesia Flag
+![](https://i.imgur.com/aQ4DTkr.png)
  * ### Japanese Flag
 ![](https://i.imgur.com/STX7mqy.png)
  * ### Sorong Flag
-N/A
+![](https://i.imgur.com/PLsE4xf.png)
  * ### Sulawesian Flag (East)
 ![](https://i.imgur.com/EdmsdtH.png)
  * ### Sulawesian Flag (Prime)
@@ -121,8 +151,6 @@ N/A
 ![](https://i.imgur.com/6BIeMu1.png)
  * ### Raikuran Flag
 ![](https://i.imgur.com/NgILKde.png)
- * ### Sakasanusian Flag
-N/A
  * ### Wellington Flag
 ![](https://i.imgur.com/0eRCsoz.png)
 
@@ -132,13 +160,22 @@ N/A
 ![](https://i.imgur.com/3Tys8KK.png)
  * ### Cyrenecian/Kretian Flag
 ![](https://i.imgur.com/YU16CgY.png)
+ * ### Sierra Leone Flag
+![](https://i.imgur.com/ETOnN4O.png)
  * ### Sinai Flag
 ![](https://i.imgur.com/SqkLJjX.png)
 
 ## Arctic Flags:
 
+ * ### Hvammstangi Flag
+![](https://i.imgur.com/r94BqhT.png)
  * ### Tyros Flag
 ![](https://i.imgur.com/LClfLg1.png)
+
+## South American Flags:
+
+ * ### Brazil Flag
+![](https://i.imgur.com/YxYkpzK.png)
 
 ## Corporate Flags:
 
@@ -151,7 +188,11 @@ N/A
 
 ## Misc. Flags:
 
-* ### B.A.N.E.T.W. Flag
+ * ### B.A.N.E.T.W. Flag
 ![](https://i.imgur.com/bwUjpMS.png)
-* ### Pepe Banner
+ * ### Bjorn Banner
+![](https://i.imgur.com/F8BhtWV.png)
+ * ### Pepe Banner
 ![](https://i.imgur.com/4Pkxbhq.png)
+ * ### Yeetville Banner
+![](https://i.imgur.com/FBMFHem.png)
