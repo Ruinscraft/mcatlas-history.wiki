@@ -10,7 +10,7 @@ The industrial and shopping district is where much of production and trades are 
 ### Housing
 The housing district is well, where many of our citizens will be living. 
 ### Rustic
-In the rustic district, there are little build laws and limits. Citizens here are allowed to build almost entirely freely without the consequence of being lectured for not following district build laws.
+In the rustic district, there are little build laws and limits. Citizens here are allowed to build almost entirely freely without the consequence of being lectured for not following district build laws. A little additional history on this area is that it was originally an abandoned town, some of the remaining structures in the rustic district were actually the remains of this previous town
 # Government and laws
 Due to the lack of a central government and national rules from [Eurasia](https://github.com/Ruinscraft/mcatlas-history/wiki/Eurasia), the leaders of Shurino had to create their own.
 ## Laws
