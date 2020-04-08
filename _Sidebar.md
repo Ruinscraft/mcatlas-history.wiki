@@ -23,6 +23,7 @@
  * [Rapture](Rapture)
  * [Rome](Rome)
  * [Samoa](Samoa)
+ * [Shurino](Shurino)
  * [Ur](Ur)
  * [Wabaskang](Wabaskang)
  * [Warszawa](Warszawa)
