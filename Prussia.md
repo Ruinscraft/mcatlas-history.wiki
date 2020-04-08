@@ -5,6 +5,8 @@
 Prussia is a town with spawn located in modern day Western Poland, that was founded on October 13th, 2019 by Naltz113. Prussia currently has a resident count of 20 (as of 6/4/20), but it's maximum resident count was reached in early January 2020 at 37 residents. The town is most notable for being a major town in The [German Empire](German-Empire)(https://github.com/Ruinscraft/mcatlas-history/wiki/German-Empire).
 
 Prussia has gone through two name changes (Orig. Gorzow and Frankfurt) and has only been in 3 nations (Europa, [German Empire](German-Empire), HRE, and is currently in a 2nd, Reformed German Empire ). Despite the name and nation changes, Prussia and its people has enjoyed personal freedom and protection in their city. In January of 2020, Naltz113 took what many thought would be a permanent departure from the server. However after being informed of the deteriorating situation back in Prussia, he returned to take the mantle of King of Prussia once more. Since then, multiple startups at rebuilding the town have been undertaken.
+
+Prussia has been at the center of population for most of the nations it has been a member of. With an active town base, its interests dominate the politics of whatever nation it is a part of. Prussian residents have filled out positions of Assistant, CoKing, 2nd in Command, and Leader of certain nations. Many ex-Prussians are notable in their new towns; notable ex-Prussians include Thetruemunchkin (Mayor of [Ink](https://github.com/Ruinscraft/mcatlas-history/wiki/Ink)) and Elegantt_ (Assistant in Yunkai Island).
 # Timeline
 * October 13, 2019 - Gorzow founded by Naltz113; Gorzow joins Europa
 * October 27, 2019 - Gorzow changes name to Frankfurt (der Oder)
@@ -24,4 +26,4 @@ Prussia has gone through two name changes (Orig. Gorzow and Frankfurt) and has o
 * March 16, 2020 - Prussia forms its own discord server to keep its residents informed [(It's still up and running)](https://discord.gg/VBt5Pkq)
 * March 25, 2020 - Prussia forms the 2nd German Empire
 * April 6, 2020 - Prussia for the 1st time since January 2020, has enough residents to claim land
-* April 7, 2020 - Prussia's CoMayor, gearshift48, wins election for Chancellor of the German Empire
+* April 7, 2020 - Prussia's CoMayor, gearshift48, wins election for Chancellor of the German Empire; Resident Fruitgettis is named Lord Admiral, in charge of nation's maritime affairs
