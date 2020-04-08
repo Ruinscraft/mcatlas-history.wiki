@@ -15,7 +15,7 @@ Due to the lack of a central government and national rules from [Eurasia](https:
 ## Laws
 
 ## Government Roles and Organization
-### Premier ![Quantum](https://ibb.co/r5q28ss)
+### Premier
 Leader of the civilization
 ### General
 Commands the army and co-runs with the premier
