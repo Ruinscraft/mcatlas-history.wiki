@@ -4,9 +4,9 @@ Queen: [Malyesa](Malyesa)
 
 King (CoKing rank): [soverhs](soverhs)
 
-Other CoKing: Doggerland
+Other CoKing (Fuhrer): Doggerland
 
-CoKings have included Doggerland, [\_\_Jesuss__](__Jesuss__), [soverhs](soverhs), and [Loxures](Loxures).
+CoKings have included Doggerland, [\_\_Jesuss__](__Jesuss__), [soverhs](soverhs), Naltz113, and [Loxures](Loxures).
 
 Assistants have included k0rnel and AlfredoFettucine.
 
