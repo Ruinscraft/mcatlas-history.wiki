@@ -1,0 +1,1 @@
+Founder of [Shamrock](https://github.com/Ruinscraft/mcatlas-history/wiki/Shamrock), the largest ever town in Ireland, both land size and residents in history. Which peaked at 6th most populated town on the server in March of 2020. 
