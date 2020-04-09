@@ -3,4 +3,4 @@ The German_Empire was made in November and created by [moust4che2](moust4che2). 
 It collapsed on February 20th, 2020. 
 
 ## The Second Empire
-On March 25, 2020, [Prussia](https://github.com/Ruinscraft/mcatlas-history/wiki/Prussia) (owned by Naltz113) reforms the German_Empire attempting to try restore it to it's former glory. The second German_Empire is currently [still up](https://discord.gg/VBt5Pkq) and still active. As of April 9, 2020 there are currently ___ residents and __ towns in the empire.
+On March 25, 2020, [Prussia](https://github.com/Ruinscraft/mcatlas-history/wiki/Prussia) (owned by Naltz113) reforms the German_Empire attempting to try restore it to it's former glory. The second German_Empire is currently [still up](https://discord.gg/VBt5Pkq) and still active. As of April 9, 2020 there are currently 126 residents and 18 towns in the empire.
