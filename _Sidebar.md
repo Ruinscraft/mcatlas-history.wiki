@@ -47,7 +47,6 @@
  * [\_\_Jesuss__](__Jesuss__)
  * [dukesmart](dukesmart)
  * [goyya](goyya)
- * [HomieBigSmoke] (HomieBigSmoke)
  * [kamiheartlemon](kamiheartlemon)
  * [Kittyt](Kittyt)
  * [Loxures](Loxures)
