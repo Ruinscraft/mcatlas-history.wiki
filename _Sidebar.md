@@ -47,6 +47,7 @@
  * [\_\_Jesuss__](__Jesuss__)
  * [dukesmart](dukesmart)
  * [goyya](goyya)
+ * [HomieBigSmoke](https://github.com/Ruinscraft/mcatlas-history/wiki/HomieBigSmoke)
  * [kamiheartlemon](kamiheartlemon)
  * [Kittyt](Kittyt)
  * [Loxures](Loxures)
