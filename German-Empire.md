@@ -1,5 +1,5 @@
 ## **The First Empire**
-The German_Empire was made in November and created by [moust4che2](moust4che2). It quickly became the #1 nation, a streak it maintained for 4 months, reaching a high of over 600 people. Its spot in #1 was taken by Canada, formerly the USA. The capital of Germany was [Berlin](Berlin) with other towns including Saxony, [Prussia](Prussia), [Rome](Rome), [Auschwitz](Auschwitz), and more. It is still to this day the biggest nation to ever have existed.
+The German_Empire was made in November and created by [moust4che2](moust4che2). It quickly became the #1 nation, a streak it maintained for 4 months, reaching a high of over 600 people. Its spot in #1 was taken by Canada, now the United States. The capital of Germany was [Berlin](Berlin) with other towns including Saxony, [Prussia](Prussia), [Rome](Rome), [Auschwitz](Auschwitz), and more. It is still to this day the biggest nation to ever have existed.
 It collapsed on February 20th, 2020. 
 
 ## The Second Empire
