@@ -1,4 +1,5 @@
 Naltz113 is a player on McAtlas that began playing on August 5, 2019. For two months he planned what he originally hoped would become a small Polish village for him and his friends. On October 13, 2019 he created the town "Gorzow" in its correct geographic position, and joined the then superpower nation of Europa. Soon after Europa fell, and Naltz found his town going through both a name and nation change, joining the [German Empire](https://github.com/Ruinscraft/mcatlas-history/wiki/German-Empire) and renaming to Frankfurt der Oder. Soon after that however, he finally settled on the name [Prussia](https://github.com/Ruinscraft/mcatlas-history/wiki/Prussia) where he has served as its King ever since (despite a break in January from the server).
+
 ![Naltz's personal emblem.](https://cdn.discordapp.com/attachments/615719589841731625/697963414785622158/Naltz_Emblem.png)
 
 Naltz113's personal emblem.
