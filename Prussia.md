@@ -7,6 +7,7 @@ Prussia is a town with spawn located in modern day Western Poland, that was foun
 Prussia has gone through two name changes (Orig. Gorzow and Frankfurt) and has only been in 3 nations (Europa, [German Empire](German-Empire), HRE, and is currently in a 2nd, Reformed German Empire ). Despite the name and nation changes, Prussia and its people has enjoyed personal freedom and protection in their city. In January of 2020, Naltz113 took what many thought would be a permanent departure from the server. However after being informed of the deteriorating situation back in Prussia, he returned to take the mantle of King of Prussia once more. Since then, multiple startups at rebuilding the town have been undertaken.
 
 Prussia has been at the center of population for most of the nations it has been a member of. With an active town base, its interests dominate the politics of whatever nation it is a part of. Prussian residents have filled out positions of Assistant, CoKing, 2nd in Command, and Leader of certain nations. Many ex-Prussians are notable in their new towns; notable ex-Prussians include Thetruemunchkin (Mayor of [Ink](https://github.com/Ruinscraft/mcatlas-history/wiki/Ink)), Elegantt_ (Assistant in Yunkai Island), and DubDoesGams (Owner of South Africa).
+![Prussian Royal Ensign ](https://cdn.discordapp.com/attachments/615719589841731625/697960841479323648/atlasprussia.png)
 # Timeline
 * October 13, 2019 - Gorzow founded by Naltz113; Gorzow joins Europa
 * October 27, 2019 - Gorzow changes name to Frankfurt (der Oder)
