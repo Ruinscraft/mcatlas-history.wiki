@@ -94,7 +94,7 @@
 
 **Dec 6th:** [Graecia](Graecia) becomes the largest town.
 
-**Late Dec:** [Graecia](Graecia) becomes the largest town ever, with over 160 players. The Roman Empire is founded by [Kittyt](Kittyt), renamed to Europa, and takes away some German towns.
+**Late Dec:** [Graecia](Graecia) becomes the largest town ever, with over 160 players. The Roman Empire is founded by [Kittyt](Kittyt), merges with [Nero](Nero)'s Eire (The Once North Sea Nation) and is renamed to Europa, and takes away some German towns.
 
 **Late Dec - Early Jan:** [Malyesa](Malyesa) becomes owner of [Rome](Rome).
 
