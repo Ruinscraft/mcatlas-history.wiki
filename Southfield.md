@@ -4,3 +4,5 @@ Southfield is one of the many towns that is part of the [German_Empire](https://
 
 
 I will try my best to update this as much as possible from past and new current events.
+
+-HomieBigSmoke
