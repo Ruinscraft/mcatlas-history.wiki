@@ -1,7 +1,7 @@
 **Basic History**
 The largest and most populated town in Ireland in its history. The town peaked at the 6th most populated town on the server in March of 2020. It was also the 8th largest town by land claim at that time as well.
 
-The town was founded by Nero back in November after he was funded 250 gold by Ramenboy of the North Sea, and was known as Galway as that's where the town started
+The town was founded by Nero back in November after he was funded 250 gold by Ramenboy of the North Sea, and was known as Galway as that's where the town started. Nero soon paid off his 250 gold and left the now Scottish/British Empire as the North Sea was now called.
 
 The town quickly became the largest town in Ireland as most of the other towns didn't have a large nation claim bonus. The town stayed at 8 population for quite some time, before Nero started to build plots and recruiting players, and the town quickly grew in populus.
 
