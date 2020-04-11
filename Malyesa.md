@@ -1,4 +1,4 @@
-Malyesa is a staff member and current owner of the town of [Rome](Rome). She owns [Italy](Italy). 
+Malyesa is a staff member and current owner of the town of [Rome](Rome). She owns [Italia](Italia). 
 
 She has been in many nations and towns, including:
  * Port_Elizabeth(Uganda)
