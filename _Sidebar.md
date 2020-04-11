@@ -47,6 +47,7 @@
  * [\_\_Jesuss__](__Jesuss__)
  * [dukesmart](dukesmart)
  * [goyya](goyya)
+ * [HenryGord](HenryGord)
  * [HomieBigSmoke](https://github.com/Ruinscraft/mcatlas-history/wiki/HomieBigSmoke)
  * [kamiheartlemon](kamiheartlemon)
  * [Kittyt](Kittyt)
@@ -62,7 +63,6 @@
  * [SpleenBeaned](SpleenBeaned)
  * [Vena_Cava_](Vena_Cava_)
  * [ZavidLife](ZavidLife)
- * [HenryGord](HenryGord)
 ### Events
  * [German and Eurasian conflict](German-and-Eurasian-conflict)
  * [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event)
