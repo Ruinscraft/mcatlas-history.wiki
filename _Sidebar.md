@@ -31,6 +31,7 @@
  * [Aotearoa](Aotearoa)
  * [Atlantic](Atlantic)
  * [Caliphate](Caliphate)
+ * [Columbia](Columbia)
  * [Eurasia](Eurasia)
  * [German Empire](German-Empire)
  * [Indonesia](Indonesia)
@@ -42,7 +43,6 @@
  * [Terra-Australis](Terra-Australis)
  * [Turkish-Republic](Turkish-Republic)
  * [United States](United-States)
- * [Yellowstone_Org](Yellowstone_Org)
 ### Players
  * [\_\_Jesuss__](__Jesuss__)
  * [dukesmart](dukesmart)
