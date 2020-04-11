@@ -6,7 +6,7 @@ She has been in many nations and towns, including:
  * Fort_Baikal/Wolfhart(USSR, PR_China)
  * [Berlin](Berlin)([German Empire](German-Empire))
  * Moldova([German Empire](German-Empire))
- * [Rome](Rome)([German Empire](German-Empire), [United States](United-States), [Eurasia](Eurasia), [Italy](Italy)). 
+ * [Rome](Rome)([German Empire](German-Empire), [United States](United-States), [Eurasia](Eurasia), [Italia](Italia)). 
 
 She is also a part of the [The Von Bohema Family](Von-Bohema-Family).
 
