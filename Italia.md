@@ -1,4 +1,4 @@
-Created on Feb. 19th by [Malyesa](Malyesa), this nation's capital is [Rome](Rome). It quickly became #2 thanks to the arrival of Prague and Cyrenacia as well as small towns. It's a nation that just wants to help out towns, and strives to provide funding, materials, and a relaxed community for its members. It also likes to vibe. 
+Created on Feb. 19th by [Malyesa](Malyesa), this nation's capital is [Rome](Rome). It quickly became #2 thanks to the arrival of Prague and Cyrenacia as well as small towns. It's a nation that just wants to help out towns, and strives to provide funding, materials, and a relaxed community for its members. It also likes to vibe. So far, its peak was at 270 people. 
 
 Queen: [Malyesa](Malyesa)
 
