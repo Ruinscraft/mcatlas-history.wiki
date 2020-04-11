@@ -9,7 +9,6 @@
  * [Atropatene](Atropatene)
  * [Auschwitz](Auschwitz)
  * [Berlin](Berlin)
- * [Cairo](Cairo)
  * [Forks](Forks)
  * [Fresno](Fresno)
  * [Graecia](Graecia)
