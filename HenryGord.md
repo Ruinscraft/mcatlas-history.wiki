@@ -1,1 +1,3 @@
-he cool and epic and also is best player
+Joined July 31st, co founded Rapture
+
+best player and epickest player
