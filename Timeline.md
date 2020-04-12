@@ -139,3 +139,5 @@
 **April 7th:** UAE and the Caliphate merge into the United_Caliphate taking second with 297 people in total beating Italy for second.
 
 **April 12th:** United_Caliphate, after changing its name back to Caliphate, now renames to Ottoman_Empire. The new Ottoman_Empire becomes the top nation, ending Eurasia's streak.
+
+**April 12th:** Italia goes through a Revolution as Emperor Soverhs overthrows Empress Malyesa and Kaiser Doggerland. Italia loses a lot of Population as a result
