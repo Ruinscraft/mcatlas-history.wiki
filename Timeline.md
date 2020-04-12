@@ -141,3 +141,5 @@
 **April 12th:** United_Caliphate, after changing its name back to Caliphate, now renames to Ottoman_Empire. The new Ottoman_Empire becomes the top nation, ending Eurasia's streak.
 
 **April 12th:** Italia goes through a Revolution as Emperor Soverhs overthrows Empress Malyesa and Kaiser Doggerland. Italia loses a lot of Population as a result
+
+**April 12th:** The Ottoman Empire is gone... reduced to atoms, betrayed from the inside by the Italians, and their short rule has ended with the mighty Eurasians back on top of the World
