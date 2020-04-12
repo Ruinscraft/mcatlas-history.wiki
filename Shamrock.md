@@ -10,3 +10,16 @@ Galway quickly claimed all of what in real life Ireland is county Galway, Clare,
 
 Galway stayed this way for a long time until Dublin fell, which was around the start of Galway's Growth spurt, which was when the town became Tara (although it had been Hibernia and Shannon as well) Soon after the town of Derry fell during the peak of the town. So they claimed that as well. on the 17th for St.Patricks day the town became Shamrock (this stuck) Shamrock now owned the majority of the island of Ireland which included All of Connaught, Most of Leinster, North Munster and West Ulster.
 
+**Attractions/Builds**
+Shamrock has many attractions, such as in the Galway district there is the Alco Tower, which is currently the tallest skyscraper in Ireland, and the Kurtle Tower which stands to the west of it, along with Shannon airport which hosts the Irish Armys only fighter jet.
+
+In the Dublin District, lays the Boru's of Killaloe Pub/Bar, and a wrong facing Newgrange, so now at least you can enjoy sunsets instead of sunrises... Under construction is Wicklow Castle.
+
+In the Derry District, there is a Water Wheel House, along with a Windmill house.
+
+**Transport**
+Under Ireland from the Galway District to the Dublin District, there is an ice tunnel that connects the Irish Sea to the Atlantic under the middle of Ireland. The Ice Tunnel hub also connects to Derry, the Town of Ulaid. The Ice tunnel also turns into an Ice Bridge which crosses around 1/4 of the Atlantic and is accessible via the Atlantic as well.
+
+There is also a Luas (tram) which goes from Galway to Dublin, and soon Derry. Along with Subways that serve the same districts along with the town of Ulaid, They also both connect onto the Shamrock's Atlantic Bridge in Galway.
+
+There is, of course, roads to all the districts which range from five blocks wide to seven blocks wide
