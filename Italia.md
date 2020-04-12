@@ -11,3 +11,6 @@ CoKings have included Doggerland, [\_\_Jesuss__](__Jesuss__), [soverhs](soverhs)
 Assistants have included k0rnel and AlfredoFettucine.
 
 _(This is a work in progress!)_
+
+**History**
+On the 12th of April, Easter Day, Italia had a revolution where Emperor Soverhs overthrew Empress Malyesa in hopes to save Italia from the Growing Ottoman Empire
