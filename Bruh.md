@@ -2,4 +2,4 @@ Bruh Is a Town In Russia Owned by Jeffster1235, who created the town on January 
 
 For More Information About Bruh, do /t spawn bruh and find the information board.
 
-![](https://imgur.com/a/H6wRhTr)
+![Bruh](https://i.imgur.com/H6wRhTr.jpg)
