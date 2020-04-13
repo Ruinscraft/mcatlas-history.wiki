@@ -1,5 +1,5 @@
 ## Introduction
-Southfield is one of the many towns that is part of the [German_Empire](https://github.com/Ruinscraft/mcatlas-history/wiki/German-Empire) and has been somewhat striving before the fall of the first [German_Empire](https://github.com/Ruinscraft/mcatlas-history/wiki/German-Empire). As of April 11, 2020, Southfield has one German official and 3 residents with it's town owner being [HomieBigSmoke](https://github.com/Ruinscraft/mcatlas-history/wiki/HomieBigSmoke). 
+Southfield is one of the many towns that is part of the [German_Empire](https://github.com/Ruinscraft/mcatlas-history/wiki/German-Empire) and has been somewhat striving before the fall of the first [German_Empire](https://github.com/Ruinscraft/mcatlas-history/wiki/German-Empire). As of April 13, 2020, Southfield has 2 residents with it's town owner being [HomieBigSmoke](https://github.com/Ruinscraft/mcatlas-history/wiki/HomieBigSmoke). 
 
 
 
