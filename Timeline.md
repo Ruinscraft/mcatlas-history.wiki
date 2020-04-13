@@ -106,6 +106,8 @@
 
 **Jan 24th:** TheTrueMunchkin Founds [The Great Archives of Ink](Ink), within the town of [Ink](Ink)
 
+**Jan 26th:** Jeffster1235 Founds [Bruh](Bruh)
+
 ## February 2020
 
 **Early Feb:** Germany begins to lose towns and people as the United_States gains population.
