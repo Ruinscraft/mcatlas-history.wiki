@@ -1,6 +1,6 @@
-Bruh Is a Town In Russia Owned by Jeffster1235, who created the town on January 26th 2020, And MrBobBoy(the co-Mayor) who joined when the town was created. In Bruh, there is a shop called E-Bruh, which is a vending machine shop that sells lots of items for low prices.
+Bruh Is a Town In Russia Owned by Jeffster1235, who created the town on January 26th 2020, And MrBobBoy (the co-Mayor) who joined when the town was created. In Bruh, there is a shop called E-Bruh, which is a vending machine shop that sells lots of items for low prices.
 
 For More Information About Bruh, do /t spawn bruh and find the information board.
 
-![link](https://ibb.co/8m0SPLw) 
+![Bruh](https://ibb.co/8m0SPLw) 
 
