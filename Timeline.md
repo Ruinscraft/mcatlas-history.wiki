@@ -84,6 +84,8 @@
 
 **Mid Nov:** Crete (Cyrenaica) becomes the first town in all of Mcatlas history to have lands in three continents ( Africa, Asia, and Europe ).
 
+**Germany Grows in Power, Starting The German Era**
+
 **Late Nov:** [Adige](Adige) is founded.
 
 ## December 2019
@@ -108,6 +110,8 @@
 
 **Jan 26th:** Jeffster1235 Founds [Bruh](Bruh)
 
+**Jan 27th:** The Server has a sudden shift towards the creation of books and historical collections
+
 ## February 2020
 
 **Early Feb:** Germany begins to lose towns and people as the United_States gains population.
@@ -116,7 +120,9 @@
 
 **Feb 19th:** [Malyesa](Malyesa) leaves Germany and creates [Italy](Italy) in an act of treason!
 
-**Feb 20th:** Germany falls! The nation with the longest time spent as the top nation slowly loses towns until [moust4che2](moust4che2) decides to pull the plug. Eurasia becomes the largest nation, with Canada close behind.
+**Feb 24th:** Germany falls! The nation with the longest time spent as the top nation slowly loses towns until [moust4che2](moust4che2) decides to pull the plug. Eurasia becomes the largest nation, with Canada close behind.
+
+** The German Era ends, and The Transitional Era Begins **
 
 ## March 2020
 
@@ -146,4 +152,4 @@
 
 * [Italia](Italia) goes through a Revolution as Emperor [Soverhs](soverhs) overthrows Empress [Malyesa](Malyesa) and Kaiser Doggerland. Italia loses a lot of Population as a result. The Ottoman Empire is destroyed.
 
-**April 13th:** The Transitional Era Ends
+** The Transitional Era Ends **
