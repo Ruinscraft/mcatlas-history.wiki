@@ -144,4 +144,4 @@
 
 **April 12th:** The Ottoman Empire is gone... reduced to atoms, betrayed from the inside by the Italians, and their short rule has ended with the mighty Eurasians back on top of the World
 
-**April 12** April 12th is now remembered in McAtlas history as "The Great Mistake"
+**April 12:** April 12th is now remembered in McAtlas history as "The Great Mistake"
