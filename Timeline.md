@@ -122,7 +122,7 @@
 
 **Feb 24th:** Germany falls! The nation with the longest time spent as the top nation slowly loses towns until [moust4che2](moust4che2) decides to pull the plug. Eurasia becomes the largest nation, with Canada close behind.
 
-** The German Era ends, and The Transitional Era Begins **
+**The German Era ends with the fall of Germany, and The Transitional Era Begins**
 
 ## March 2020
 
@@ -152,4 +152,4 @@
 
 * [Italia](Italia) goes through a Revolution as Emperor [Soverhs](soverhs) overthrows Empress [Malyesa](Malyesa) and Kaiser Doggerland. Italia loses a lot of Population as a result. The Ottoman Empire is destroyed.
 
-** The Transitional Era Ends **
+** The Transitional Era Ends as many nation leaders retire**
