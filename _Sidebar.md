@@ -47,7 +47,6 @@
  * [United States](United-States)
 ### Players
  * [dukesmart](dukesmart)
- * [BooMac] (BooMac)
  * [Vena_Cava_](Vena_Cava_)
  * [\_\_Jesuss__](__Jesuss__)
  * [goyya](goyya)
