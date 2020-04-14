@@ -152,4 +152,4 @@
 
 * [Italia](Italia) goes through a Revolution as Emperor [Soverhs](soverhs) overthrows Empress [Malyesa](Malyesa) and Kaiser Doggerland. Italia loses a lot of Population as a result. The Ottoman Empire is destroyed.
 
-**The Transitional Era Ends as many influential nation and town leaders retire as a result of the [Great Betrayal] (Great Betrayal**
+**The Transitional Era Ends as many influential nation and town leaders retire as a result of the Ottoman's downfall**
