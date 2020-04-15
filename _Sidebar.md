@@ -46,9 +46,8 @@
  * [Turkish-Republic](Turkish-Republic)
  * [United States](United-States)
 ### Players
- * [dukesmart](dukesmart)
- * [Vena_Cava_](Vena_Cava_)
  * [\_\_Jesuss__](__Jesuss__)
+ * [dukesmart](dukesmart)
  * [goyya](goyya)
  * [HenryGord](HenryGord)
  * [HomieBigSmoke](https://github.com/Ruinscraft/mcatlas-history/wiki/HomieBigSmoke)
@@ -66,6 +65,7 @@
  * [Soverhs](soverhs)
  * [SpektrSoyuz](SpektrSoyuz)
  * [SpleenBeaned](SpleenBeaned)
+ * [Vena_Cava_](Vena_Cava_)
  * [ZavidLife](ZavidLife)
 ### Events
  * [German and Eurasian conflict](German-and-Eurasian-conflict)
