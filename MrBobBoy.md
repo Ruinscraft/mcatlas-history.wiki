@@ -1,0 +1,1 @@
+The Co-Mayor of bruh. He made the first designs for the E-Bruh machines and know for his sand redstone door. He has a pet chicken called rat that he keeps in his basement.
