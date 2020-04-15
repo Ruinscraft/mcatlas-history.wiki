@@ -60,7 +60,7 @@
  * [Mobcontrol](Mobcontrol)
  * [moust4che2](moust4che2)
  * [MrGalaxy_](MrGalaxy_)
- * [MrBobBoy](MrBobBoy}
+ * [MrBobBoy](MrBobBoy)
  * [Naltz113](Naltz113)
  * [Nero](Nero)
  * [Soverhs](soverhs)
