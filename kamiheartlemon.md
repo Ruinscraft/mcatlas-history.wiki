@@ -1,1 +1,1 @@
-The proud mayor of Warszawa, and High King of Eurasia. kamiheartlemon is a veteran player with lots of experience and a good hearted goal for the nation he co owns.
+The proud mayor of [Warszawa](Warszawa), and High King of Eurasia. kamiheartlemon is a veteran player with lots of experience and a good hearted goal for the nation he co owns.
