@@ -2,7 +2,7 @@ Throughout The Server's History, there have been many renditions of The Holy Rom
 
 
 
-**February 2020**
+ ### **February 2020**
 
 The Roman Empire was a relatively late started nation, having been created many months after MCAtlas’ creation. They rose swiftly to the leaderboards and eventually merged with Poland and became the powerhouse that is Eurasia.
 
@@ -10,7 +10,7 @@ The nations owners consisted of ZavidLife, windows_virus, and SpektrSoyuz.
 
 
 
-**April 14th, 2020**
+ ### **April 14th, 2020**
 
 After The Italia Coup, the new leaders of Italia: linux_virus, Emperyia, soverhs, and TheArmoredTomato, began a major upheaval of the Italian government, reforming the nation into a new Roman Empire.
 
