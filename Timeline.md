@@ -120,7 +120,7 @@
 
 **Feb 19th:** [Malyesa](Malyesa) leaves Germany and creates [Italy](Italy) in an act of treason!
 
-**Feb 24th:** Germany falls! The nation with the longest time spent as the top nation slowly loses towns until [moust4che2](moust4che2) decides to pull the plug. Eurasia becomes the largest nation, with Canada close behind.
+**Feb 20th:** Germany falls! The nation with the longest time spent as the top nation slowly loses towns until [moust4che2](moust4che2) decides to pull the plug. Eurasia becomes the largest nation, with Canada close behind.
 
 **The German Era ends with the fall of Germany, and The Transitional Era Begins**
 
