@@ -75,6 +75,7 @@
  * [Battle of Kolaka](Battle-of-Kolaka)
  * [The Graecia Raid](The-Graecia-Raid)
  * [The Great Betrayal](The-Great-Betrayal)
+ * [Italian Civil War](The-Italian-Civil-War)
 ### Other
 * [The Von Bohema Family](Von-Bohema-Family)
 * [Ink Collection](https://github.com/Ruinscraft/mcatlas-history/wiki/Ink#collection)
