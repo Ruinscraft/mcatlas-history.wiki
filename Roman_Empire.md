@@ -12,7 +12,7 @@ The nations owners consisted of ZavidLife, windows_virus, and SpektrSoyuz.
 
  ### **April 14th, 2020**
 
-After The Italia Coup, the new leaders of Italia: soverhs, Ilagwithshaders and k0rnel, began a major upheaval of the Italian government, reforming the nation into a new Roman Empire.
+After The Italia Coup, the new leaders of Italia: soverhs, Ilagwithshaders and k0rnel, began a major upheaval of the Italian government, reforming the nation into a new Roman Republic.
 
 Malyesa then returned to the nation as Empress, with soverhs and k0rnel as CoKings.
 
