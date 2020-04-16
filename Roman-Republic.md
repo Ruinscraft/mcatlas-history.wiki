@@ -10,7 +10,7 @@ _Motto_
 
 _Tag_
 
-The tag of the Nation Is "SPQR" Which means Senātus Populusque Rōmānus, This is used at the Nation tag on The Sever and can be used to Reference The Nation.
+The tag of the Nation Is "SPQR" Which means Senātus Populusque Rōmānus, This is used as the Nation tag on The Sever and can be used to Reference The Nation.
 
 _Government Style_
 
