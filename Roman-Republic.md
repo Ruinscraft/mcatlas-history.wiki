@@ -19,7 +19,7 @@ Despite the Name "Roman Republic" The Nation is actually a Monarchy with a succe
 ***
 **History**
 
-The Roman Republic Emerged From The Nation of Italia after "The Italian Civil War". 
+The Roman Republic Emerged From The Nation of Italia after "The Italian Revolution". 
 
 _April 12th_
 
