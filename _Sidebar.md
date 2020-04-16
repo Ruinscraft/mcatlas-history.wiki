@@ -75,7 +75,7 @@
  * [Battle of Kolaka](Battle-of-Kolaka)
  * [The Graecia Raid](The-Graecia-Raid)
  * [The Great Betrayal](The-Great-Betrayal)
- * [Italian Civil War](The-Italian-Civil-War)
+ * [Italian Revolution](The-Italian-Revolution)
  * [Caliphate-Arabia Civil War](Caliphate-Arabia-Civil_War)
 ### Other
 * [The Von Bohema Family](Von-Bohema-Family)
