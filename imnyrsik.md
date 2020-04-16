@@ -3,5 +3,8 @@ Epic **imnyrsik** - current owner of town "Ademia", former trusted resident of "
 * First time logged in the server 6th March 2020 and joined Indian city "New_Gelderland".
 * On Mid-March imnyrsik became trusted resident of "New_Gelderland", by helping and being active member.
 * On March 30 imnyrsik created a town called "Ademia", located in the middle of India.
-
-TO BE CONTINUED...
+# Facts
+* Sometimes imnyrsik named his town "Ademia" to "GOD-MORNIN-KANYE", "N.W.A", "New_Compton" and more.
+* imnyrsik loves mining
+* Many players call him "imny" instead of imnyrsik
+to be continued
