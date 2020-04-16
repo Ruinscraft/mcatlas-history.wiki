@@ -42,8 +42,8 @@
  * [Nordica](Nordica)
  * [Polynesia](Polynesia)
  * [Roman_Empire](Roman_Empire)
- * [Terra-Australis](Terra-Australis)
- * [Turkish-Republic](Turkish-Republic)
+ * [Terra Australis](Terra-Australis)
+ * [Turkish Republic](Turkish-Republic)
  * [United States](United-States)
 ### Players
  * [\_\_Jesuss__](__Jesuss__)
