@@ -146,7 +146,9 @@
 
 ## April 2020
 
-**April 7th:** UAE and the Caliphate merge into the United_Caliphate taking second with 297 people in total beating Italy for second.
+**April 7th:**
+
+ UAE and the Caliphate merge into the United_Caliphate taking second with 297 people in total beating Italy for second.
 
 **April 12th:** 
 
@@ -155,3 +157,5 @@
 * [Italia](Italia) goes through a Revolution as Emperor [Soverhs](soverhs) overthrows Empress [Malyesa](Malyesa) and Kaiser Doggerland. Italia loses a lot of Population as a result. The Ottoman Empire is destroyed by Malyesa.
 
 **The Transitional Era Ends as many influential nation and town leaders retire as a result of the Ottoman's downfall**
+
+**April 14th:** 
