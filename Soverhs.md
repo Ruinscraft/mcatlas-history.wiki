@@ -2,7 +2,7 @@
 **Titles and History**
 
 Soverhs was the Prince of Canada and third in line to the throne in terms of Canadian Succession. He handled public matters dealing with Canada and the Canadian Royal Family, Such as "The Canadian Foreign Aid Program" and multiple events.
-He is now abdicated from the Canadian Royal Family and has moved to Troyes, Italy. Titles of Soverhs include: Prince Soverhs of Canada, And currently his Title is :Emperor Soverhs of Italy and Canada. Emperor Soverhs is also famously remembered as the Leader of Coup D'etats, Where he earned the nickname "Saviour" to the Italian People during the Italian Revolution and The Fall of The Ottomans.
+He is now abdicated from the Canadian Royal Family and has moved to Monaco, Roman Republic. Titles of Soverhs include: Prince Soverhs of Canada, And currently his Title is :Emperor Soverhs of Italy and Canada and Emperor Soverhs of Roma. Emperor Soverhs is also famously remembered as the Leader of Coup D'etats, Where he earned the nickname "Saviour" to the Italian People during the Italian Revolution and The Fall of The Ottomans.
 ****
 **Towns and Homes**
 
