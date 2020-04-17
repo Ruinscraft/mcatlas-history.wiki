@@ -1,5 +1,5 @@
 ![Rome In The Night - Picture by TheTrueMunchkin](https://i.imgur.com/sS4Ir1D.png)
-Rome is the capital of the Italian Republic, owned by [Malyesa](Malyesa) (previously owned, and partially built up by, bottlecqp). Before being in [Italia](Italia), Rome was in the [German Empire](German-Empire) as well as being the capital of the large fallen nation of Italy(the old one owned by bottlecqp). Its builds follow a sandstone, brick, and dark oak theme, with some quartz.
+Rome is the capital of The Roman Republic, owned by [Malyesa](Malyesa) (previously owned, and partially built up by, bottlecqp). Before being in [Roman Republic](Roman-Empire), Rome was in the [German Empire](German-Empire) as well as being the capital of the large fallen nation of Italy(the old one owned by bottlecqp). Its builds follow a sandstone, brick, and dark oak theme, with some quartz.
 
 It has a Colosseum and an impressive cathedral, built by k0rnel, who used to be the town's CoMayor and did a lot of building and recruiting.
 
