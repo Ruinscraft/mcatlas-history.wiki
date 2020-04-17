@@ -2,7 +2,7 @@
 ***
 **Overview**
 
-The Roman Republic, Different to the Past "Holy Roman Empire" and "Roman Empire" is a Nation born out of The Previous Nation of Italia. The Nation consists of The Empress [Malyesa](Malyesa) the Head of the Country and under her Emperor [soverhs](soverhs) who helps with the country and Day to day decisions. Under Them are The Pope and The Senate who also help propose ideas and Religious opinions for The Nation.
+The Roman Empire, Different to the Past "Holy Roman Empire" and "Eurasian Roman Empire" is a Nation born out of The Previous Nation of Italia. The Nation consists of The Empress [Malyesa](Malyesa) the Head of the Country and under her Emperor [soverhs](soverhs) who helps with the country and Day to day decisions. Under Them are The Pope and The Senate who also help propose ideas and Religious opinions for The Nation.
 
 _Motto_
 
@@ -14,12 +14,12 @@ The tag of the Nation Is "SPQR" Which means Senātus Populusque Rōmānus, This 
 
 _Government Style_
 
-Despite the Name "Roman Republic" The Nation is actually a Monarchy with a succession line That goes From Spouse to Spouse Then children.
+ The Nation is a Monarchy with a succession line That goes From Spouse to Spouse Then children.
 
 ***
 **History**
 
-The Roman Republic Emerged From The Nation of Italia after "The Italian Revolution". 
+The Roman Empire Emerged From The Nation of Italia after "The Italian Revolution". 
 
 _April 12th_
 
