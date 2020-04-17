@@ -10,13 +10,13 @@ Prince Soverhs prides himself in having multiple homes and Beautiful Towns inclu
 
 _Château des Rois_ his home in Quebec,USA
 
-_Château Guillard_  his home in Monoecus,[Roman Empire](Roman_Empire)
+_Château Guillard_  his home in Monoecus,[Roman Empire](Roman-Empire)
 
-_Milan Mansion_ His home in Milan,[Roman Empire](Roman_Empire)
+_Milan Mansion_ His home in Milan,[[Roman Empire](Roman-Empire)
 
 _Sky Lounge_ His restaurant in Ugandian City,[Atlantic](Atlantic)
 
-_Palais de Toussaint_ his home In Toussaint,[Roman Empire](Roman_Empire)
+_Palais de Toussaint_ his home In Toussaint,Austro-Hungary
 
 ****
 **Marriages**
