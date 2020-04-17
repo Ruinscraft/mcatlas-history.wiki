@@ -10,7 +10,7 @@ Prince Soverhs prides himself in having multiple homes and Beautiful Towns inclu
 
 _Château des Rois_ his home in Quebec,USA
 
-_Château Guillard_  his home in Troyes,[Roman Empire](Roman_Empire)
+_Château Guillard_  his home in Monoecus,[Roman Empire](Roman_Empire)
 
 _Milan Mansion_ His home in Milan,[Roman Empire](Roman_Empire)
 
