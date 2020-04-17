@@ -6,7 +6,7 @@ On April 12th, Easter Day. The Country of Italia went through many changes. In T
 
 April 14th
 
-As Malyesa as Empress and Rome as The Capital, The Country of Italia decided to Rebrand, Into The Roman Republic. This came with many changes to The Government System and different Ideologies. Recovering From The past Italian Civil War. The Newly Roman Republic faced many obstacles. Their population tanked and A depression overhauled the Nation. This affected them Greatly but They were able to Grow in an effort to Get back to their previous Glory.
+As Malyesa as Empress and Rome as The Capital, The Country of Italia decided to Rebrand, Into The [Roman Empire](Roman-Republic). This came with many changes to The Government System and different Ideologies. Recovering From The past Italian Civil War. The Newly Roman Republic faced many obstacles. Their population tanked and A depression overhauled the Nation. This affected them Greatly but They were able to Grow in an effort to Get back to their previous Glory.
 
 This War was a Victory for The Italian Nationalists but hurt The nation severely. This day holds much Honor for the Citizens and an Idea to Never let it happen again.
 
