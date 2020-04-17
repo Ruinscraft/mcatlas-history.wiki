@@ -12,7 +12,7 @@ _Château des Rois_ his home in Quebec,USA
 
 _Château Guillard_  his home in Monoecus,[Roman Empire](Roman-Empire)
 
-_Milan Mansion_ His home in Milan,[[Roman Empire](Roman-Empire)
+_Milan Mansion_ His home in Milan,[Roman Empire](Roman-Empire)
 
 _Sky Lounge_ His restaurant in Ugandian City,[Atlantic](Atlantic)
 
