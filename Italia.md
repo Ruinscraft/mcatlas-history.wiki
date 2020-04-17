@@ -16,4 +16,4 @@ _(This is a work in progress!)_
 
 On the 12th of April, Easter Day, Italia had a revolution where Emperor Soverhs overthrew Empress Malyesa in hopes to save Italia from the growing Ottoman Empire. He kicked both [Rome](Rome) and Prague out of the nation in the coup. But after the Ottoman's deletion, [Rome](Rome) returned to the nation.
 
-The next few days, it transformed itself into the [Roman Republic](Roman-Republic).
+The next few days, it transformed itself into the [Roman Empire](Roman-Republic)
