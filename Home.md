@@ -19,4 +19,4 @@ If you want to add to the timeline, please make sure you use correct dates, and 
 
 Correct: The nation of France fell on November 8th, 2019 (example).
 
-Incorrect: Bob_68 made a dirt hut and planted carrots near it on November 8th, 2019 (example).
+Incorrect: Bob_69 made a dirt hut and planted carrots near it on November 8th, 2019 (example).
