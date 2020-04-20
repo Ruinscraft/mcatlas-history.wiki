@@ -162,5 +162,6 @@ Because of The Fall of The Ottoman Empire many of its leaders quit leading to a 
 
 **April 15th:**
 After The Caliphate declared War on Arabia and Failing to get The Newly [Roman Empire](Roman-Empire) to Support them, Helsin surrendered the Civil War and The Caliphate was Victorious. Although this crippled The Nation and split The population to 158 for Arabia and 162 for The Caliphate. Arabia still lives on.
-**April 17**
+
+**April 17th:**
 mijo6000 holds his funeral.
