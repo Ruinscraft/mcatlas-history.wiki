@@ -1,1 +1,17 @@
-Alot of stuff would have been put in here
+## History
+
+The Caliphate was a nation founded with the merging of Syria and Sumer
+
+For the first half of it's life it was led by the veteran players Boo_mac and Tkalash.
+
+During march and early april, the nation grew in strength, eventually passing [Eurasia](Eurasia)
+
+Though during it's peak it would later fall on _______ due to the events of [The Great Betrayal](The-Great-Betrayal)
+
+The destruction of the Caliphate would then lead to a great instability in the government, many of the nation's leaders quit the server, and citizens began to vie for leadership of the Nation.
+
+To regain order, elections were quickly held, filling in any empty positions
+
+Wip
+
+
