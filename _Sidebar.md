@@ -51,6 +51,7 @@
  * [goyya](goyya)
  * [HenryGord](HenryGord)
  * [HomieBigSmoke](https://github.com/Ruinscraft/mcatlas-history/wiki/HomieBigSmoke)
+ * [imnyrsik](imnyrsik)
  * [Jeffster1235](Jeffster1235)
  * [kamiheartlemon](kamiheartlemon)
  * [Kittyt](Kittyt)
