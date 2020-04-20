@@ -6,7 +6,7 @@ For the first half of it's life it was led by the veteran players Boo_mac and Tk
 
 During march and early april, the nation grew in strength, eventually passing [Eurasia](Eurasia)
 
-Though during it's peak it would later fall on _______ due to the events of [The Great Betrayal](The-Great-Betrayal)
+Though during it's peak it would later fall on April 12th, 2020 due to the events of [The Great Betrayal](The-Great-Betrayal)
 
 The destruction of the Caliphate would then lead to a great instability in the government, many of the nation's leaders quit the server, and citizens began to vie for leadership of the Nation.
 
