@@ -165,3 +165,6 @@ After The Caliphate declared War on Arabia and Failing to get The Newly [Roman E
 
 **April 17th:**
 mijo6000 holds his funeral.
+
+**April 20th:**
+After Hafixion is caught using X-Ray he is banned, and disbands the Caliphate
