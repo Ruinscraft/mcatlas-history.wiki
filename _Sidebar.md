@@ -36,6 +36,7 @@
  * [Columbia](Columbia)
  * [Eurasia](Eurasia)
  * [German Empire](German-Empire)
+ * [India](India)
  * [Indonesia](Indonesia)
  * [Italia](Italia)
  * [Korea](Korea)
