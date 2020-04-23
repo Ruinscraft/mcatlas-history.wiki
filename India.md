@@ -33,3 +33,9 @@
 **April 20**: Jeffabad joins India.
 
 **April 20**: Due to Caliphate fell, ResourceCenter joins India.
+
+**April 22**: Damascus joins India, and the nation becomes 4th biggest nation in server, by surpassing Atlantic and Arabia in 1 day.
+
+**April 23**: Inkannii renames Dutch-India to New_Culemborg.
+
+
