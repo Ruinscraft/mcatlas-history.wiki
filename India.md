@@ -20,6 +20,8 @@
 
 **April 3**: The new king of India becomes Inkannii, and HaiIee left Kalimantan and India due to losing a votings, later creating a town Kaktovik in Alaska. After some time, Kalimantan falled.
 
+**April 4**: 
+
 **April 7**: dadduslonglegus creates his 3rd town Nagpur and it joins India, also it quickly became one of the biggest city in India by residents.
 
 **April 8**: New_Gelderland's resident SMILODONE creates Bangalore and also joins India.
@@ -37,5 +39,9 @@
 **April 22**: Damascus joins India, and the nation becomes 4th biggest nation in server, by surpassing Atlantic and Arabia in 1 day.
 
 **April 23**: Inkannii renames Dutch-India to New_Culemborg.
+
+**April 23**: Damascus falls due to private reasons of mayor BlockStar2001.
+
+
 
 
