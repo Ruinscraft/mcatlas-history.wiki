@@ -168,3 +168,6 @@ mijo6000 holds his funeral.
 
 **April 20th:**
 At 1PM Est, after Hafixion is caught using X-Ray he is banned, and disbands the Caliphate.
+
+**April 22nd**
+India surpasses Arabia and Atlantic in 1 day and becomes number 4 nation on nation list.
