@@ -108,6 +108,8 @@
 
 **Jan 6th:** [Graecia](Graecia) falls! [Kittyt](Kittyt) takes all the gold out of the bank, causing the town to fall. Abraxis_97 becomes the leader of Europa for the 3rd time.
 
+**Jan 23rd:** South Africa is founded by Luka_Exquisite (ImABodyBag) in the town in Nekosa.
+
 **Jan 24th:** TheTrueMunchkin Founds [The Great Archives of Ink](Ink), within the town of [Ink](Ink)
 
 **Jan 26th:** Jeffster1235 Founds [Bruh](Bruh)
