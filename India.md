@@ -20,8 +20,6 @@
 
 **April 3**: The new king of India becomes Inkannii, and HaiIee left Kalimantan and India due to losing a votings, later creating a town Kaktovik in Alaska. After some time, Kalimantan falled.
 
-**April 4**: 
-
 **April 7**: dadduslonglegus creates his 3rd town Nagpur and it joins India, also it quickly became one of the biggest city in India by residents.
 
 **April 8**: New_Gelderland's resident SMILODONE creates Bangalore and also joins India.
@@ -38,9 +36,19 @@
 
 **April 22**: Damascus joins India, and the nation becomes 4th biggest nation in server, by surpassing Atlantic and Arabia in 1 day.
 
+**April 22**: New_Delhi is sold by indy37 to Ecuador Empire, the reason was the stress of running the town. New_Delhi is deleted later.
+
+**April 22**: Olympia (a special town for organizing Indian Olympic games) was created.
+
 **April 23**: Inkannii renames Dutch-India to New_Culemborg.
 
-**April 23**: Damascus falls due to private reasons of mayor BlockStar2001.
+**April 23**: Damascus falls due to private reasons of mayor BlockStar2001. India becomes is 6th biggest nation.
+
+**April 24**: SMILODONE renames his town Bangalore to Old_Bangalore.
+
+**April 25**: Inkannii renames his own town again into Cliffside.
+ 
+**April 26**: dadduslonglegus returns after an 1 week break.
 
 
 
