@@ -1,3 +1,3 @@
 Aotearoa was the first large nation in New Zealand and the second largest in Oceania. It was created for the first time by [SpektrSoyuz](SpektrSoyuz) in July and would be lost in history until September when he and [ZavidLife](ZavidLife) would reform the nation. Aotearoa was the lead nation in UN diplomacy.
 
-The nation would inevitably fall when the owner, [SpektrSoyuz](SpektrSoyuz), moved to europe to form the Roman Empire.
+The nation would inevitably fall when the owner, [SpektrSoyuz](SpektrSoyuz), moved to europe to form the Roman Empire. Then it merged with Terra Australis
