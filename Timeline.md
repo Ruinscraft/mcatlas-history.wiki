@@ -175,4 +175,4 @@ At 1PM Est, after Hafixion is caught using X-Ray he is banned, and disbands the 
 India surpasses Arabia and Atlantic in 1 day and becomes number 4 nation on nation list.
 
 **April 29th**
-whitetiger131 makes plans for the International Build Project, a international cooperative building effort to create a embassy-based hub-city for the server, are made, with several different nations committing to the project immediately. This project comes together as a test of the server's ability to come together and create collaborative builds.
+whitetiger131 makes plans for the International Build Project, a international cooperative building effort to create a embassy-based hub-city for the server, with several different nations committing to the project immediately. This project comes together as a test of the server's ability to come together and create collaborative builds.
