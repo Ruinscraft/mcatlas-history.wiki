@@ -8,6 +8,7 @@
  * [Antioch](Antioch)
  * [Atropatene](Atropatene)
  * [Auschwitz](Auschwitz)
+ * [Barbaria](Barbaria)
  * [Berlin](Berlin)
  * [Bruh](Bruh)
  * [Cairn](Cairn)
