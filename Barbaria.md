@@ -1,0 +1,15 @@
+Barbaria is a town in the Midwestern region of the Sahara Desert. It is the capital of North Africa, and is also the meeting place of the Alliance for African Trade. It is governed by king JamessV and Darth StarWarsNerd0322. the town has previously gone by _Jawahra_ (The Arabic word for _Jewel_), _Azawad_ (Region in Mali), _Maghreb_ (similar region), and _Anapotamia_ (_Land Without Rivers_). 
+The Highlight of Barbaria is its castle, the _Qaleat Alraml_ (Arabic for _Sand Castle_). At its widest, the circular monument has a radius estimated to be about 48 blocks. The castle has anywhere in between 3 and 8 floors, depending on who you ask. All eight floors include:
+* The Dock, which is one end of a canal that connects Barbaria directly to the Atlantic ocean via a 1300-block boat-navigable tunnel.
+* The Pit, which is home to a 16x16x16 replica of Al Ka'abah, the famous Arabic cube. There are also various stables on this floor for a few different types of animals.
+* The Lower Walkway, which is a 1-chunk wide dark oak ring surrounding The Pit. On this floor there is direct access to the rest of Barbaria, as well as a good view of _Dihya_, a WIP pixel art rendition of a real-life North African Berber Queen.
+* The Middle Walkway, which is more of a ledge than a floor.  This is not currently publicly accessible, but it does stick out.
+* The Upper Walkway, which is where the royal staircase found on the north side leads to. This is a band the same size and position of the Lower Walkway, but made out of sandstone. It includes supportive buttresses and a staircase to the Palace.
+* The Conference Room, which is where all in-game AfAT meetings occur. It is set up somewhat like a United Nations General Assembly room.
+* The Palace, which is actually two parts. The first part is the royal garden, where King JamessV grows wheat in the area surrounding the Palace, which houses access to the Granary, Conference Room, a giant statue of the deity _Hugh_, and the King's Table.
+* The King's Table, which is an elevated platform with a 14x14 map of the African Continent, used to show the nations currently occupying certain territories. This floor also has a hand-crafted throne for the King.
+The Qaleat Alraml is surrounded by four minarets and has a yellow dome on top. Its current height is estimated to be around Y=175, although that may change with further expansion.
+
+Other sections of Barbaria include Main Street, which currently houses all of its residents, and Dihya Street, which is undergoing construction. It also has a storage building on the opposite side of town, which is for private use. 
+
+Many aspects of Barbaria are based in real life research of the surrounding area, including Dihya, the name 'Barbaria', the National flag, and the 3x3 chunk 'Yaz' at the town spawn. The Yaz a character in the Tamazight alphabet that has often been used to represent Amazight (Proper term for _Berbers_ or _Moors_) Independence.I would very much recommend reading up on the true history of this region, as I personally found it very interesting to learn about. 
