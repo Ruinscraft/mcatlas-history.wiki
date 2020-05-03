@@ -1,1 +1,3 @@
 Founder of [Shamrock](https://github.com/Ruinscraft/mcatlas-history/wiki/Shamrock), the largest ever town in Ireland, both land size and residents in history. Which peaked at 6th most populated town on the server in March of 2020. 
+
+Nero was also once the ruler of the nation of Eire (Previously The North Sea) which was the 4th largest nation for a short amount of time under Nero but dropped to 8th before it mistakenly merged with one of the Roman Empires to become a very short-lived Europa.
