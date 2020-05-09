@@ -31,7 +31,7 @@
  * [Ur](Ur)
  * [Wabaskang](Wabaskang)
  * [Warszawa](Warszawa)
- * [Hub] (Hub)
+ * [Hub](Hub)
 ### Nations
  * [Aotearoa](Aotearoa)
  * [Atlantic](Atlantic)
