@@ -15,6 +15,7 @@
  * [Forks](Forks)
  * [Fresno](Fresno)
  * [Graecia](Graecia)
+ * [Hub](Hub)
  * [Ink](Ink)
  * [Jakarta](Jakarta)
  * [Lechograd](Lechograd)
@@ -31,7 +32,6 @@
  * [Ur](Ur)
  * [Wabaskang](Wabaskang)
  * [Warszawa](Warszawa)
- * [Hub](Hub)
 ### Nations
  * [Aotearoa](Aotearoa)
  * [Atlantic](Atlantic)
