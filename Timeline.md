@@ -176,3 +176,11 @@ India surpasses Arabia and Atlantic in 1 day and becomes number 4 nation on nati
 
 **April 29th**
 whitetiger131 makes plans for the International Build Project, a international cooperative building effort to create a embassy-based hub-city for the server, with several different nations committing to the project immediately. This project comes together as a test of the server's ability to come together and create collaborative builds.
+
+## May 2020
+
+**May 6th**
+Hub, the town spawned from the International Build Project led by whitetiger131, is successfully founded with multiple embassies built on the first day, creating the first International Town and marking a resounding success on whitetiger's build project.
+
+**May 8th**
+Hub sees massive success as 20 embassies are created within 3 days. A major African power treaty is signed between the Kingdom of New Africa, the Kingdom of North Africa, and Atlantic, by their leaders PontusLH, JamessV, and dogbat, respectively, with the aim of ending negativity between the three nations. whitetiger131 serves as Mediator and thus the treaty is named the Treaty of Hub by JamessV.
