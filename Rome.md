@@ -14,3 +14,6 @@ Projects underway as of 3/30/20 :
      - eventually doing something with the Adige claims
  
 As of 3/30/20 it has 33 residents.
+
+The Fall of Rome:
+The fall of Rome came on 5/14/2020, the day of reckoning, when superiorob, Tkalash, jobelspice, Boo_Mac, CheezeGod3, Onder and many others stealing and griefing items from Rome. The main conspirator who had planned this for a month now, superiorob, took the blunt of the immediate staff damage, who got an immediate perm ban for "griefing and malicious intent." Tens of thousands dollars worth of items were stolen from Rome. Now, the city of Rome is no longer in a nation, and is failing. Times look grim for Rome.
