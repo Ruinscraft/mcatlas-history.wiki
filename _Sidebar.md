@@ -85,7 +85,7 @@
  * [The Great Betrayal](The-Great-Betrayal)
  * [Italian Revolution](The-Italian-Revolution)
  * [Caliphate-Arabia Civil War](Caliphate-Arabia-Civil_War)
- * [The Great Rome Heist](The Great Rome Heist)
+ * [The Great Rome Heist] (The Great Rome Heist)
 ### Other
 * [The Von Bohema Family](Von-Bohema-Family)
 * [Ink Collection](https://github.com/Ruinscraft/mcatlas-history/wiki/Ink#collection)
