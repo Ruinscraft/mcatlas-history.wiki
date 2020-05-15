@@ -75,6 +75,7 @@
  * [Vena_Cava_](Vena_Cava_)
  * [ZavidLife](ZavidLife)
  * [mijo6000](mijo6000)
+ * [edgywavyman](edgywavyman)
 ### Events
  * [German and Eurasian conflict](German-and-Eurasian-conflict)
  * [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event)
