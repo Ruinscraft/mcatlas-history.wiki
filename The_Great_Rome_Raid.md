@@ -1,0 +1,1 @@
+On May 14th, 2020. A group going by name of Tyranny ransacked Rome and duped the most valuable stuff in the game to oblivion. The Aftermath is the May 14 Ban/Mute wave, in which most, but not all of the members were banned with most supporters muted
