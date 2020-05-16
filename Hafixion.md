@@ -19,3 +19,7 @@ Following the great betrayal's events, the caliphate leadership decided to leave
 I left and joined xylum earth, rejoining every now and then to bypass and generally f*** around in the server.
 
 And in may 14th, I joined tyranny in the Rome raid
+
+
+![](https://cdn.discordapp.com/attachments/708717103833940054/711284512222609429/image0.png)
+
