@@ -28,3 +28,6 @@ the Rome Raid would begin, coordinated by superiorob and the rest of Tyranny. Ro
 **Legacy**
 Legacy? What is a legacy? It's planting trees in a garden you never get to see. Rob's legacy was this act. The griefing, duping, and the disrupting of the delicate MCAtlas force. The ban wave after this, with over 30 players being punished proved that liberty is still alive on Atlas. I will not be appealing this ban, at least not for some months or even years. Remember that our foundation is made of German steel, and long live TYRANNY. 
 ![](https://cdn.discordapp.com/attachments/708717103833940054/710963896218812557/image0.jpg)
+
+
+![](https://cdn.discordapp.com/attachments/708717103833940054/711284512222609429/image0.png)
