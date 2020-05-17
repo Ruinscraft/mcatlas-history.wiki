@@ -9,6 +9,7 @@
  * [Atropatene](Atropatene)
  * [Auschwitz](Auschwitz)
  * [Barbaria](Barbaria)
+ * [Belgium](Belgium)
  * [Berlin](Berlin)
  * [Bruh](Bruh)
  * [Cairn](Cairn)
