@@ -10,6 +10,6 @@ She has been in many nations and towns, including:
 
 She is also a part of the [The Von Bohema Family](Von-Bohema-Family).
 
-She tries to give help to those who need it as much as possible, and she has been playing MCAtlas ever since July 9th, 2019.
+she is a big bitch
 
 She also messes up a bunch (Easter 2020 moment) to put it mildly.
