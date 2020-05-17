@@ -1,0 +1,3 @@
+Belgium was founded on January 11th, 2020. The mayor is Crowblers, a player that joined MCAtlas early in it's runtime, in late July 2019. Belgium remained a relatively small town for 2 months, but began expanding at a rapid rate during late March and onward. It was first a town in the German Empire, then the Roman Empire, and now it stays in the nation of Atlantic, which it joined in late March.
+
+Its peak population as of the time of writing is 47 residents. It competes with Benelux for the title of the third largest town in Europe, which is no small feat given the huge number of towns in the region. It is also notable for being the second town to make claims in America.
