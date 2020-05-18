@@ -16,7 +16,7 @@
 
 **July 9th:** Eldia hits its peak population, with 37 players.
 
-**Mid July:** The first nation of [Europa](Europa) is founded by Abraxis_97 and mijo6000 and grows rapidly, passing Eldia. The capital of California is moved to Fresno.
+**Mid July:** The first nation of [Europa](Europa) is founded by Abraxis_97 and [mijo6000](mijo6000) and grows rapidly, passing Eldia. The capital of California is moved to Fresno.
 
 **July 19th:** Europa hits its peak population of 191 players.
 
