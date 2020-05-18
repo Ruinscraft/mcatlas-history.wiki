@@ -187,3 +187,6 @@ Hub sees massive success as 20 embassies are created within 3 days. A major Afri
 
 **May 14th**
 Rome is griefed and raided by the Rome raiders, and most of there members are banned for duping or griefing (superiorob, boo_mac, onder, jobelspice) later that day with only mijo6000 and tkalash living to tell the tale. Some of the groups members find ways to dupe and become the first players to be banned because of duping. Soon after many people are muted and banned being one of the most toxic days in mcatlas's history.
+
+**May 19th**
+Troubles in Ireland, British colonizers in Donegal march through the town of Shamrock, war breaks out, with Shamrock gaining reinforcements from Eurasia, and the British and members of Atlantic are defeated and they retreat for now. Nero starts works on the great wall of Shamrock, to slow a British invasion.
