@@ -32,8 +32,6 @@
  * [Southfield](https://github.com/Ruinscraft/mcatlas-history/wiki/Southfield)
  * [Ur](Ur)
  * [Vienna](Vienna)
- * [Vienna](Vienna)
- * [Vienna](Vienna)
  * [Wabaskang](Wabaskang)
  * [Warszawa](Warszawa)
 ### Nations
