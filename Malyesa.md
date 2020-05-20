@@ -15,4 +15,4 @@ She tries to give help to those who need it as much as possible and she has been
 She also messes up a bunch (Easter 2020 moment) to put it mildly.
 (and even more throughout the coming weeks).
 
-She causes a lot of people to get banned, muted or downright leave after the May 14th Punishment wave due to a lot of untimely coincidences. 
+She indirectly causes a lot of people to get banned, muted or downright leave after the May 14th Punishment wave due to a lot of untimely coincidences and overall bad luck.
