@@ -3,7 +3,7 @@
 Columbia, the latest of the nations to come from Rapture out of a long strand of nations split into separate eras within McAtlas history. Technically, the second oldest nation in the Americas to still be existing, right behind California. This nation and all before it were founded by Mobcontroll. To some, he is an Eternal Dictator, the Benevolent ruler, founder of the Mcatlas Theory of Economics. To others, he is a friend. 
 
 Revolution Era [ July 2019 - October 2019]
-
+----------------------------------------------------------------------------------------------------------------------
 Merchant, Independent 
 
 Nation: Deadwood, Early sub era / Yellowstone Corp, Late sub era
@@ -14,11 +14,11 @@ States involved:  Rapture , Grugistan
 Info: The nation was founded back in Rapture in Early August 2019 because of the influx of gold collected from it’s Transportation and Delivery business. The decision to become a nation was mostly both to ensure Autonomy as a state and to expand international influence than to just be known as an independent company. After that however, nothing much changed for the Nation and its inhabitants. The nation was involved in some of the Servers first wars, either indirectly (Canadian / China war) or almost Directly (The Sumarian War). 
 
 Dark Era [ November 2019 - December 2019 ]
-
+----------------------------------------------------------------------------------------------------------------------
 Inactivity within the nation, causing the nation to fall into ruins
 
 Revival Era [ January 2020 - February 26th, 2020 ]
-
+----------------------------------------------------------------------------------------------------------------------
 Industrialization, Globalization, Capitalization.
 
 Nation: Rockefeller Org, Early sub era / Yellowstone Org, Late sub era
@@ -29,7 +29,7 @@ States involved: Rapture , Buford , Vanderbilt , Kyiv , Lithuania , Manchester
 Info: The people who founded the first nation and Rapture come back in January 2020 and quickly restart operation with intent to expand. It was not long till Rapture’s comeback would become somewhat mainstream and allow the Nation / Town to quickly rise the ranks in the server’s UN.  Rapture’s expansion in the Economy and growth forced the nation to begin industrialization and subtle expansion to allow coverage and supply for their customers. That led to the towns Buford, founded by RealRitzCracker, and Vanderbilt, founded by Paytonian556, to be made. Both with intent in helping the nation with Supply for their deliveries and goods to sell.  Then the purchase of Kyiv to be an Asian corporate HQ, led by TheMuricanEagle.  The nation, with plans of expansion, then brought in Lithuania, owned by CharlesApples, and Manchester, owned by Splayblowfish. 
 
 Nationalization Era [February 27th - April 2nd, 2020 ]
-
+----------------------------------------------------------------------------------------------------------------------
 Imperialism, Oligarchism, Patriotism.
 
 Nation: American Reign, Early sub era / American Union State, Late sub era
@@ -46,7 +46,7 @@ A few days after the nation joined the Interterrum, the group went into its firs
 
 
 Republic Era [ April 3rd, 2020 - May 6th 2020]
-
+----------------------------------------------------------------------------------------------------------------------
 Federalization , Isolation, Pax Americana
 
 Nation: Columbia
@@ -89,7 +89,7 @@ Northern Columbian Influence Falls.
 The Government Reform to allow the nation to turn back into a Corporate Representative Republic. Partial Republic, Partial Company, in a plan they call the “Economic era”
 
 Economic Era [ May 7th 2020 -]
-
+----------------------------------------------------------------------------------------------------------------------
 Reformation, Corporatization, Unity
 
 Nation: Columbia / CCCC (Columbia Courier Customs Company)
