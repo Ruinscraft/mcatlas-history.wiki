@@ -10,7 +10,7 @@ She has been in many nations and towns, including:
 * Rome(German Empire, United States, Eurasia, Italia).
 * She is also a part of the The Von Bohema Family.
 
-She tries to give help to those who need it as much as possible (even if it means that help will get the other player banned), and she has been playing MCAtlas ever since July 9th, 2019.
+She tries to give help to those who need it as much as possible and she has been playing MCAtlas ever since July 9th, 2019.
 
 She also messes up a bunch (Easter 2020 moment) to put it mildly.
 (and even more throughout the coming weeks).
