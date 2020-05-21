@@ -20,6 +20,7 @@ I left and joined xylum earth, rejoining every now and then to bypass and genera
 
 And in may 14th, I joined tyranny in the Rome raid
 
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ this is gay
 
 ![](https://cdn.discordapp.com/attachments/708717103833940054/711284512222609429/image0.png)
 
