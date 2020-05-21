@@ -8,6 +8,7 @@
  * [Antioch](Antioch)
  * [Atropatene](Atropatene)
  * [Auschwitz](Auschwitz)
+ * [Benelux](Benelux)
  * [Barbaria](Barbaria)
  * [Belgium](Belgium)
  * [Berlin](Berlin)
@@ -34,7 +35,6 @@
  * [Vienna](Vienna)
  * [Wabaskang](Wabaskang)
  * [Warszawa](Warszawa)
- * [Benelux](Benelux)
 ### Nations
  * [Aotearoa](Aotearoa)
  * [Atlantic](Atlantic)
