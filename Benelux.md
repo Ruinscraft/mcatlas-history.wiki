@@ -8,6 +8,6 @@ Mainland Benelux.
 Notable members:
 Chrisorg1, the pope of the Rose Religion, He is also owns a bank
 
-TomFarrington, the 2nd highest member, he is a collectivist and wants to make Benelux more "efficent" of land by mass cultivation.
+TomFarrington, the 2nd highest member, he is a Republican and believes that Eurasia should be run by a republic.
 
 
