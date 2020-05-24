@@ -10,7 +10,7 @@ Terra Australis is a nation in Australia. Founded on the 16 of December of 2019,
 * Solomon Islands
 * Sulawesi
 * Sydney
-* Tasmania
+* Former town of Tasmania
 * Toowoomba
 * Robertsville
 
