@@ -2,7 +2,7 @@ Mecca was initially founded by JoeytheSteve sometime in the first few months of 
 
 On December 13th of 2019, Joey tricked everyone by logging on right before the town was supposed to fall for inactivity and lack of gold. Dozens of people were there, waiting to raid the town.
 
-After JoeytheSteve was permanently banned for spamming the server with bots, Polyyp became the new leader. He is currently its only member.
+After JoeytheSteve was permanently banned for spamming the server with bots, Polyyp became the new leader.
 
 Mecca fell in early May as a result of Polyyp's inactivity and currently remains abandoned.
 
