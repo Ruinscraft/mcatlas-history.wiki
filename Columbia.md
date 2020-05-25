@@ -7,11 +7,8 @@ Revolution Era [ July 2019 - October 2019]
 Merchant, Independent 
 
 Nation: Deadwood, Early sub era / Yellowstone Corp, Late sub era
-
 Capital: Rapture
-
 Government type: Corporatism
-
 States involved:  Rapture , Grugistan
 
 Info: The nation was founded back in Rapture in Early August 2019 because of the influx of gold collected from it’s Transportation and Delivery business. The decision to become a nation was mostly both to ensure Autonomy as a state and to expand international influence than to just be known as an independent company. After that however, nothing much changed for the Nation and its inhabitants. The nation was involved in some of the Servers first wars, either indirectly (Canadian / China war) or almost Directly (The Sumarian War). 
