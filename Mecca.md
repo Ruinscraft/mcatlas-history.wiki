@@ -4,4 +4,6 @@ On December 13th of 2019, Joey tricked everyone by logging on right before the t
 
 After JoeytheSteve was permanently banned for spamming the server with bots, Polyyp became the new leader. He is currently its only member.
 
+Mecca fell in early May as a result of Polyyp's inactivity and currently remains abandoned.
+
 ![Mecca](https://i.imgur.com/7tI1H9p.png)
