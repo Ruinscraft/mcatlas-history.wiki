@@ -4,6 +4,6 @@ On December 13th of 2019, Joey tricked everyone by logging on right before the t
 
 After JoeytheSteve was permanently banned for spamming the server with bots, Polyyp became the new leader.
 
-Mecca fell in early May as a result of Polyyp's inactivity and currently remains abandoned.
+Mecca fell in early May as a result of Polyyp's inactivity. It has been recreated by Jacksoncraft457 soon after its downfall and is currently part of the nation of Mughal, and has 4 members
 
 ![Mecca](https://i.imgur.com/7tI1H9p.png)
