@@ -18,6 +18,7 @@ Following the great betrayal's events, the caliphate leadership decided to leave
 ### Chapter 6 - The Aftermath
 I left and joined xylum earth, rejoining every now and then to bypass and generally f*** around in the server.
 (Hafixion also deleted Moscow and I'm still mad about it -spaceposeidon)
+(Yeah sorry about that spaceposeidon - Hafixion)
 And in may 14th, I joined tyranny in the Rome raid
 
 
