@@ -1,1 +1,3 @@
 Brazil is a town founded by iHave01kb on the 18th April 2020. It is the current nation capital of Portugal. The town was founded on the site of a previous dead town and has been renovated and expanded several times. Notable builds include the storage hall and the skyscraper, with several projects such as a cathedral planned. 
+
+![Brazil](https://cdn.discordapp.com/attachments/709684380188278784/716322935631118336/2020-05-30_16.53.41.png)
