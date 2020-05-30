@@ -5,7 +5,7 @@ Portugal is a nation founded on the 20th March by iHave01kb, who remains its lea
 Portugal currently has 13 towns, which are:
  * [Brazil](Brazil)
  * Nevado
- * Chiloe
+ * [Chiloe](Chiloe)
  * Guyane Francaise
  * Kristiania
  * Nestia
