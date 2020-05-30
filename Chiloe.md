@@ -1,1 +1,3 @@
 Chiloe is a town founded by craftobal on April 28th 2020, on the island of the same name. The town currently has two residents, craftobal and Craftvici. The town is built around a central square in the north of the island, incorporating craftobals waterfront house, the Rain House café, and the Lucha Pako Hostel. The south of the island plays host to farming facilities for the town. The town joined the nation of Portugal soon after its founding, and craftobal holds the rank of lord within the nation. 
+
+![Chiloe](https://media.discordapp.net/attachments/709684380188278784/716322955457724456/2020-05-30_17.10.07.png?width=1204&height=677)
