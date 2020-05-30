@@ -22,7 +22,7 @@ Tonga has little plant and animal life, only having oak trees, grass, and chicke
 
 Samoa has several wooden huts with sea-kelp roofing. The peoples who inhabit Samoa are especially noted for their architecture, for they are able to make towering huts that are connected with numerous bridges.
 
-![](https://im7.ezgif.com/tmp/ezgif-7-06aa4fe0b8e1.png)
+![Samoa](https://im7.ezgif.com/tmp/ezgif-7-06aa4fe0b8e1.png)
 Samoa at night.
 
 ## American Samoa
