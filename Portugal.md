@@ -6,13 +6,13 @@ Portugal currently has 13 towns, which are:
  * [Brazil](Brazil)
  * Nevado
  * [Chiloe](Chiloe)
- * [Guyane_Francaise](Guyane Francaise)
+ * [Guyane_Francaise](Guyane_Francaise)
  * [Kristiania](Kristiania)
  * Nestia
  * Chodia
  * Bahia
  * Arequipa
- * [Platano_Power](Platano Power)
+ * [Platano_Power](Platano_Power)
  * Uchiha Town
  * The Andes
  * Lima
