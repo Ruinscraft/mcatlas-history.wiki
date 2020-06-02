@@ -10,7 +10,7 @@ Afther sailing for 30min they arrived at the coast North of Brazil , looting eve
 * So if you came this far you must like to learn history of nations. In the future i will tell more , for now it stays like this.
 
 ### Towns in the Nation
-Portugal currently has 14 towns, which are:
+Portugal currently has 13 towns, which are:
  * [Brazil](Brazil)
  * Nevado
  * [Chiloe](Chiloe)
@@ -24,4 +24,3 @@ Portugal currently has 14 towns, which are:
  * Uchiha Town
  * The Andes
  * Lima
- * Nestia
