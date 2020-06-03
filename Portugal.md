@@ -24,3 +24,4 @@ Portugal currently has 13 towns, which are:
  * Uchiha Town
  * The Andes
  * Lima
+ * Melromarc
