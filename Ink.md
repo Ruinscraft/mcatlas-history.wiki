@@ -18,7 +18,7 @@ Ink is the town which contains The Great Archives of Ink, which is a collections
 When the town was first founded, it was designed to purely be a library, containing only books, though this view later shifted and the library incorporated flags and artifacts into its walls, only later were maps allowed in as well.
 
 ### Collection
-
+ * [Books](https://docs.google.com/spreadsheets/d/1qqj7HsBJDMiEqX3oakNgFuoQ6eP7nnzeJ_JYkYo1hY8/edit?usp=sharing)
  * [Flags](Ink-Flag-Collection)
  * [Maps](Ink-Map-Collection)
  * [Artifacts](Ink-Artifact-Collection)
