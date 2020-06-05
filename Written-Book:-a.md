@@ -1,5 +1,5 @@
 ### Book Availability
-Ink - Copy of Original
+[Ink](Ink-Book-Collection%3A-Alphebetical-Catalog) - Copy of Original
 
 ### Genre
 Document
