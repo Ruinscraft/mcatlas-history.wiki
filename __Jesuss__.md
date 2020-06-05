@@ -1,1 +1,1 @@
-\_\_Jesuss__ is the current President of Canada. He is a wholehearted leader and player, giving help whenever he can. 
+\_\_Jesuss__ was the first President of the [United States](United-States). He was a wholehearted leader and player, giving help whenever he could. 
