@@ -147,9 +147,6 @@
  * Weekly Scripture
  * Weekly Scripture #2
  * Wheat Manifesto
-### **X** 
-### **Y** 
-### **Z** 
 ### **Numerical Characters** 
  * 1 Atlas
  * 10 Atlases
