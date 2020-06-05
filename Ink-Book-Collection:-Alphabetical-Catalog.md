@@ -102,7 +102,7 @@
  * Rail Concerns
  * read this
  * Rouch Island
- * Rules of King
+ * [Rules of King](Written-Book%3A-Rules-of-King)
 ### **S** 
  * S.D.A.C Guide
  * s o r r y
