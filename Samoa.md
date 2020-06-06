@@ -1,7 +1,7 @@
-Samoa is town in the nation of [Polynesia](Polynesia). Founded on July 29, 2019 by [MellowJelloh](MellowJelloh) (formerly known as Abombies), Samoa has claims in American Samoa, Samoa, and Tonga.
+Samoa is a town in and the current nation capital of [Polynesia](Polynesia). Founded on July 29, 2019 by [MellowJelloh](MellowJelloh) (formerly known as Abombies), Samoa has claims in American Samoa, Samoa, and Tonga.
 
 # Players
-As of March 22, 2020, Samoa has 5 town members.
+As of March 22, 2020, Samoa has only 1 town member, TheShlongGod.
 
 # Notable References in McAtlas Culture
 Tonga, a territory of Samoa, was one of the powder locations in the [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event).
