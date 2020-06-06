@@ -92,7 +92,7 @@ Economic Era [ May 7th 2020 -]
 ----------------------------------------------------------------------------------------------------------------------
 Reformation, Corporatization, Unity
 
-* Nation: Columbia / CCCC (Columbia Courier Customs Company)
+* Nation: New Columbian Republic / CCCC (Columbia Courier Customs Company)
 * Capital: Rapture
 * Government Type: Representative Republic / Corporate Federation / Conglomerate
 * Anthem: Hail Columbia
