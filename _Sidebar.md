@@ -50,7 +50,7 @@
  * [Indonesia](Indonesia)
  * [Italia](Italia)
  * [Korea](Korea)
- * [New Columbian Republic](Columbia)
+ * [New Columbian Republic](Columbia#economic-era--may-7th-2020--)
  * [Nordica](Nordica)
  * [Polynesia](Polynesia)
  * [Portugal](Portugal)
