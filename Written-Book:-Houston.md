@@ -1,7 +1,7 @@
 ###  Book Availability
 [Ink](Ink-Book-Collection%3A-Alphabetical-Catalog) - Copy of Original
 ###  Genre
-Miscellaneous
+History
 ### Author
 Level2Breather
 ###  Details
