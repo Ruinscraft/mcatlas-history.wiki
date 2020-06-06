@@ -1,7 +1,7 @@
 Samoa is a town located in the Pacific Ocean. Founded on July 29, 2019 by [MellowJelloh](MellowJelloh) (formerly known as Abombies), Samoa has claims in American Samoa, Samoa, and Tonga.
 
 # Players
-As of June 6th, 2020, [MellowJelloh] (MellowJelloh) is the only current town member.
+As of June 6th, 2020, [MellowJelloh](MellowJelloh) is the only current town member.
 
 # Notable References in McAtlas Culture
 Tonga, a territory of Samoa, was one of the powder locations in the [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event).
