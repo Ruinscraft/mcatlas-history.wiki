@@ -6,4 +6,4 @@ On 3/11/20, after changing its name from Canada to United States, it lost all th
 
 On 3/13/20, \_\_Jesuss_\_\ left the nation and joined [Italy](Italy). soverhs followed shortly after, leaving Titan as King.
 
-On 5/28/20, Ra4, handed leadership of the United States to [Mobcontrol](Mobcontrol), leader of [Columbia](Columbia), forming the New Columbian Republic.
+On 5/28/20, Ra4, handed leadership of the United States to [Mobcontrol](Mobcontrol), leader of [Columbia](Columbia), forming the American Union (New Columbian Republic, Formerly).
