@@ -10,7 +10,7 @@ The listed towns of Polynesia are of the following:
 * New_Eureka (Fallen)
 
 # Allies 
-Polynesia currently has two nation allies, including:
+Polynesia currently has one nation ally, which is:
 * the Dominion of New Zealand
-* the Federation of Northern America
+
 
