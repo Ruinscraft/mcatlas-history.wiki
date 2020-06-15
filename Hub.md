@@ -1,5 +1,0 @@
-Hub was a town founded on May 6th, 2020. It is the result of the International Build Project, an effort led by whitetiger131 to rally the many towns and nations of the server to cooperate and build something together. It saw success as the first "International Town" on the server and has the most embassies out of any town or city on the server. It serves as a representation of whitetiger131's ideal of peace and community, and is open to all as an area for shops, entertainment, meeting halls, homes, farms, and villager trading. On May 8th, the Treaty of Hub was signed, marking the town's first important server event. 
-
-whitetiger131 runs the town as Mayor with Owen_Cullen as his right hand man and CoMayor. Despite belonging to Africa, the town of Hub has always (and will always) dedicated itself to political independence, acting as a United Nations of sorts for the server. 
-
-"You're always welcome at Hub!" - Hub's town motto.
