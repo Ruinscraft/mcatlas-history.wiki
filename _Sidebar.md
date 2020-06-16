@@ -61,6 +61,7 @@
  * [linux_virus](linux_virus)
  * [\_\_Jesuss__](__Jesuss__)
  * [dukesmart](dukesmart)
+ * [EATB](https://github.com/Ruinscraft/mcatlas-history/wiki/EATB)
  * [edgywavyman](edgywavyman)
  * [goyya](goyya)
  * [Hafixion](Hafixion)
