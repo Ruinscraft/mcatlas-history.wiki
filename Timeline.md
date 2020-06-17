@@ -189,3 +189,6 @@ Hub Build Battle Two begins, hosted by CaptainOfTheSeas and whitetiger131 with o
 
 **June 11th**
 The Second Battle of Belgium is fought between mostly Eurasian and Atlantic comprised forces, resulting in Eurasian victory and Crowblers being forced to sign a treaty
+
+**June 15th**
+Atlantic loses over 60 members, as various towns, including their most populous town of Belgium, leave the nation. Belgium goes on to create the new nation of the Belgian_Empire.
