@@ -187,5 +187,5 @@ Hub Build Battle Two begins, hosted by CaptainOfTheSeas and whitetiger131 with o
 
 ## June 2020
 
-**June 11th*
+**June 11th**
 The Second Battle of Belgium is fought between mostly Eurasian and Atlantic comprised forces, resulting in Eurasian victory and Crowblers being forced to sign a treaty
