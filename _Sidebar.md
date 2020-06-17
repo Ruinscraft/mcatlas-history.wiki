@@ -60,6 +60,7 @@
 ### Players
  * [linux_virus](linux_virus)
  * [\_\_Jesuss__](__Jesuss__)
+ * [death044](death044)
  * [dukesmart](dukesmart)
  * [EATB](https://github.com/Ruinscraft/mcatlas-history/wiki/EATB)
  * [edgywavyman](edgywavyman)
