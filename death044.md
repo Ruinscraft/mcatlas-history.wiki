@@ -1,0 +1,3 @@
+death044 joined the server on November 30th, 2019. He originally joined Adige, way back in December of 2019. Eventually, he would leave Adige to make his own town, Holstein. This town would later be known as Netherlands and is currently known as Benelux. He has had a history with many nations on the server, including Scandinavia, Germany, and Eurasia.
+
+He's known for being a prominent member of Eurasia, the largest nation of the server, and for leading the dominant party in Eurasia's government, the Centre Party. He is currently the coking of Eurasia, and has been known for a long time on the server as "PM death044 of Eurasia" before becoming a coking. He is also known for being a prominent purchaser of gold ore on the server.
