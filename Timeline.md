@@ -181,3 +181,6 @@ Rome is griefed and raided by the Rome raiders, and most of there members are ba
 
 **May 19th**
 Troubles in Ireland, British colonizers in Donegal march through the town of Shamrock, war breaks out, with Shamrock gaining reinforcements from Eurasia, and the British and members of Atlantic are defeated and they retreat for now. Nero starts works on the great wall of Shamrock, to slow a British invasion.
+
+**May 26th**
+Hub Build Battle Two begins, hosted by CaptainOfTheSeas and whitetiger131 with over 20 international entries and over ten thousand gold worth of prizes.
