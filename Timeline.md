@@ -184,3 +184,8 @@ Troubles in Ireland, British colonizers in Donegal march through the town of Sha
 
 **May 26th**
 Hub Build Battle Two begins, hosted by CaptainOfTheSeas and whitetiger131 with over 20 international entries and over ten thousand gold worth of prizes.
+
+## June 2020
+
+**June 11th*
+The Second Battle of Belgium is fought between mostly Eurasian and Atlantic comprised forces, resulting in Eurasian victory and Crowblers being forced to sign a treaty
