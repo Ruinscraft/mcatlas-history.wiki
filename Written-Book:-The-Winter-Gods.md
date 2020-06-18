@@ -5,4 +5,4 @@ Religion & Fiction
 ### Author
 TheTrueMunchkin
 ###  Details
-A story of the eternal winter gods.
+A short text about the eternal winter gods.
