@@ -57,10 +57,10 @@
  * goyyism
  * GuideToMakeMoney
 ### **H**
- * here 
- * HistoryOfJakarta
- * Holy Thighble
- * Houston
+ * [here](Written-Book%3A-here)
+ * [HistoryOfJakarta](Written-Book%3A-HistoryOfJakarta)
+ * [Holy Thighble](Written-Book%3A-Holy-Thighble)
+ * [Houston](Written-Book%3A-Houston)
 ### **I**
  * i love you
  * IM COOMING!!!!!!
@@ -99,9 +99,9 @@
 ### **Q** 
  * Quran
 ### **R** 
- * Rail Concerns
- * read this
- * Rouch Island
+ * [Rail Concerns](Written-Book%3A)
+ * [read this](Written-Book%3A-read-this)
+ * [Rouch Island](Written-Book%3A-Rouch-Island)
  * [Rules of King](Written-Book%3A-Rules-of-King)
 ### **S** 
  * S.D.A.C Guide
@@ -115,30 +115,30 @@
  * [Swaying Red](Written-Book%3A-Swaying-Red)
  * Swedish 101
 ### **T** 
- * T.W.O.B.T.C
- * Tahiti's Islands
- * TF&C Project
- * The Archive
- * The Bruhble
- * The Fall of Roma
- * The German Era
- * _The Islander's Handbook To Tahiti_
- * The Mooshi Bible
- * The S.E.S.
- * The Shadow
- * The Sinai Story
- * The Super Bible.
- * The Torrah
- * The Winter Gods
- * To lord Nein99
- * Town Rulebook
- * Trading License V:1
- * Treaty of Briggs
- * Treaty of Parn.
- * Trees Alive
- * Tropical Fishes
- * Tundra n' Desert
- * Twilight Fanfic
+ * [T.W.O.B.T.C](Written-Book%3A-T.W.O.B.T.C)
+ * [Tahiti's Islands](Written-Book%3A-Tahiti's-Islands)
+ * [TF&C Project](Written-Book%3A-TF&C-Project)
+ * [The Archive](Written-Book%3A-The-Archive)
+ * [The Bruhble](Written-Book%3A-The-Bruhble)
+ * [The Fall of Roma](Written-Book%3A-The-Fall-of-Roma)
+ * [The German Era](Written-Book%3A-The-German-Era)
+ * [_The Islander's Handbook To Tahiti_](Written-Book%3A-The-Islander's-Handbook-To-Tahiti)
+ * [The Mooshi Bible](Written-Book%3A-The-Mooshi-Bible)
+ * [The S.E.S.](Written-Book%3A-The-S.E.S.)
+ * [The Shadow](Written-Book%3A-The-Shadow)
+ * [The Sinai Story](Written-Book%3A-The-Sinai-Story)
+ * [The Super Bible.](Written-Book%3A-The-Super-Bible.)
+ * [The Torrah](Written-Book%3A-The-Torrah)
+ * [The Winter Gods](Written-Book%3A-The-Winter-Gods)
+ * [To lord Nein99](Written-Book%3A-To-lord-Nein99)
+ * [Town Rulebook](Written-Book%3A-Town-Rulebook)
+ * [Trading License V:1](Written-Book%3A-Trading-License-V%3A1)
+ * [Treaty of Briggs](Written-Book%3A-Treaty-of-Briggs)
+ * [Treaty of Parn.](Written-Book%3A-Treaty-of-Parn)
+ * [Trees Alive](Written-Book%3A-Trees-Alive)
+ * [Tropical Fishes](Written-Book%3A-Tropical-Fishes)
+ * [Tundra n' Desert](Written-Book%3A-Tundra-n'-Desert)
+ * [Twilight Fanfic](Written-Book%3A-Twilight-Fanfic)
 ### **U**
  * UN 11/01/2020 
  * unban
