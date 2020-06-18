@@ -192,3 +192,6 @@ The Second Battle of Belgium is fought between mostly Eurasian and Atlantic comp
 
 **June 15th**
 Atlantic loses over 60 members, as various towns, including their most populous town of Belgium, leave the nation. Belgium goes on to create the new nation of the Belgian_Empire.
+
+**June 18th**
+AFoodItem (aka OinkerCertified) has a retirement party thrown by whitetiger131
