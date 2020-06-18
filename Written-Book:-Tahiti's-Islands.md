@@ -7,4 +7,4 @@ SquacknSquatch
 ###  Details
 A book corresponding to a map of Tahiti. Describing each location displayed
 
-It was made as an upgrade to the book [_The Islander's Handbook to Tahiti_](Written-Book%3A-_The-Islander's-Handbook-to-Tahiti_)
+It was made as an upgrade to the book [_The Islander's Handbook to Tahiti_](Written-Book%3A-The-Islander's-Handbook-to-Tahiti)
