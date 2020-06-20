@@ -134,7 +134,7 @@
  * [Town Rulebook](Written-Book%3A-Town-Rulebook)
  * [Trading License V:1](Written-Book%3A-Trading-License-V%3A1)
  * [Treaty of Briggs](Written-Book%3A-Treaty-of-Briggs)
- * [Treaty of Parn.](Written-Book%3A-Treaty-of-Parn)
+ * [Treaty of Parn.](Written-Book%3A-Treaty-of-Parn.)
  * [Trees Alive](Written-Book%3A-Trees-Alive)
  * [Tropical Fishes](Written-Book%3A-Tropical-Fishes)
  * [Tundra n' Desert](Written-Book%3A-Tundra-n'-Desert)
