@@ -195,3 +195,6 @@ Atlantic loses over 60 members, as various towns, including their most populous 
 
 **June 18th**
 AFoodItem (aka OinkerCertified) has a retirement party thrown by whitetiger131
+
+**June 20th**
+xDeadpine is banned, causing them to leave the server
