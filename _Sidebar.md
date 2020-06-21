@@ -58,7 +58,6 @@
  * [Turkish Republic](Turkish-Republic)
  * [United States](United-States)
 ### Players
- * [linux_virus](linux_virus)
  * [\_\_Jesuss__](__Jesuss__)
  * [death044](death044)
  * [dukesmart](dukesmart)
@@ -73,6 +72,7 @@
  * [Jeffster1235](Jeffster1235)
  * [kamiheartlemon](kamiheartlemon)
  * [Kittyt](Kittyt)
+ * [linux_virus](linux_virus)
  * [Loxures](Loxures)
  * [Malyesa](Malyesa)
  * [MellowJelloh](MellowJelloh)
