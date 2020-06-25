@@ -25,6 +25,7 @@
  * Celtic Tales #1
  * Centrus Imperius
  * Citizen Papers
+ * Clue #1
  * CPH's History 1
  * Cum Zone
 ### **D** 
@@ -64,7 +65,8 @@
  * GuideToMakeMoney
 ### **H**
  * [here](Written-Book%3A-here)
- * Hellenic Times
+ * Hellenic Times 1
+ * Hellenic Times 2
  * [HistoryOfJakarta](Written-Book%3A-HistoryOfJakarta)
  * [Holy Thighble](Written-Book%3A-Holy-Thighble)
  * [Houston](Written-Book%3A-Houston)
@@ -104,6 +106,7 @@
  * Ocr Journal #1
  * Operation RedStn
  * Originality Act
+ * Our Lord Ricardo
 ### **P** 
  * Pacific Gateway
  * Pacifica Stock
