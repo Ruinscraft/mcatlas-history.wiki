@@ -198,3 +198,6 @@ AFoodItem (aka OinkerCertified) has a retirement party thrown by whitetiger131
 
 **June 20th**
 xDeadpine is banned, causing them to leave the server
+
+**June 25th**
+Africa buys Graecia from Atlantic for 2600 gold.
