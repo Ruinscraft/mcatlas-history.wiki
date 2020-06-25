@@ -182,6 +182,7 @@
 ### **Numerical Characters** 
  * 1 Atlas
  * 10 Atlases
+ * 10 Fuming
  * 5x Gold
  * 5x Rapture Coin
 ### **Other** 
