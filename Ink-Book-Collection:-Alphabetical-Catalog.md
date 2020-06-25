@@ -8,6 +8,7 @@
  * [African Expe.](Written-Book%3A-African-Expe.)
  * [Antifa Gay.](Written-Book%3A-Antifa-Gay.)
  * [Anarchism](Written-Book%3A-Anarchism)
+ * Archiving
  * Articles of MDA
 ### **B** 
  * Bahamas VISA
@@ -50,6 +51,7 @@
  * Ender Escape
  * Entry Pass (1)
  * Entry Pass (2)
+ * Entry Pass (3)
  * Era of Ink
  * [Eve Night Lights](Written-Book%3A-Eve-Night-Lights)
  * Europa Nostra
@@ -68,6 +70,7 @@
  * GOOGAS
  * goyyism
  * Graves
+ * _GUCCI\_PINEAPPLE\_money_
  * GuideToMakeMoney
 ### **H**
  * [here](Written-Book%3A-here)
@@ -76,6 +79,7 @@
  * _History of Helsinki_
  * [HistoryOfJakarta](Written-Book%3A-HistoryOfJakarta)
  * [Holy Thighble](Written-Book%3A-Holy-Thighble)
+ * Holy Thighble II
  * [Houston](Written-Book%3A-Houston)
  * How to get GOLD
 ### **I**
@@ -84,6 +88,7 @@
  * IM COOMING!!!!!!
  * In the Mine
  * Informative Act
+ * Inmate Handbook
 ### **J** 
  * Japnese 101
  * Journal
@@ -93,6 +98,7 @@
  * Kelpamine
  * Kenobi's Memoirs
 ### **L** 
+ * Leap D. Coin Act
  * Lechograd
  * Lechograd look:1
  * Lechograd look:2
@@ -108,6 +114,7 @@
  * Menu
  * Minecraft Jokes
  * Moldy_pear
+ * Mughal
  * My Journey <o/
  * My Testimony
 ### **N** 
@@ -117,6 +124,7 @@
  * Note of Inquiry
 ### **O** 
  * Ocr Journal #1
+ * OIL MUST RISE
  * Operation RedStn
  * Originality Act
  * Our Lord Ricardo
@@ -140,8 +148,9 @@
  * [Rouch Island](Written-Book%3A-Rouch-Island)
  * [Rules of King](Written-Book%3A-Rules-of-King)
 ### **S** 
- * S.A.T. 3-6-2020
  * S.A.T. 2-25-2020
+ * S.A.T. 3-21-2020
+ * S.A.T. 3-6-2020
  * S.D.A.C Guide
  * s o r r y
  * Scrapped Book
@@ -160,7 +169,9 @@
  * [Tahiti's Islands](Written-Book%3A-Tahiti's-Islands)
  * [TF&C Project](Written-Book%3A-TF&C-Project)
  * [The Archive](Written-Book%3A-The-Archive)
+ * The Banknote Act
  * [The Bruhble](Written-Book%3A-The-Bruhble)
+ * The Centavo Act
  * [The Fall of Roma](Written-Book%3A-The-Fall-of-Roma)
  * [The German Era](Written-Book%3A-The-German-Era)
  * [_The Islander's Handbook To Tahiti_](Written-Book%3A-The-Islander's-Handbook-To-Tahiti)
@@ -174,6 +185,7 @@
  * [The Torrah](Written-Book%3A-The-Torrah)
  * The v1.01 Affair
  * [The Winter Gods](Written-Book%3A-The-Winter-Gods)
+ * Their Time, True
  * [To lord Nein99](Written-Book%3A-To-lord-Nein99)
  * To SaltWithSomeS
  * [Town Rulebook](Written-Book%3A-Town-Rulebook)
@@ -199,10 +211,13 @@
  * Wheat Manifesto
  * Winnipeg v1.0
 ### **Numerical Characters** 
+ * 03 Mistakes
+ * 06 Wonky Vision
  * 1 Atlas
  * 10 Atlases
  * 10 Fuming
  * 13 Troncat
+ * _50 Shades of Disapponitment_
  * 5x Gold
  * 5x Rapture Coin
 ### **Other** 
