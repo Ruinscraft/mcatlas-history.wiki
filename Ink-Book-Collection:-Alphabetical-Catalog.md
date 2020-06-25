@@ -72,6 +72,7 @@
  * In the Mine
 ### **J** 
  * Japnese 101
+ * Journal
 ### **K**
  * Kansas City N.
  * kek
