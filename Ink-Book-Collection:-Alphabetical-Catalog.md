@@ -80,6 +80,8 @@
  * Kenobi's Memoirs
 ### **L** 
  * Lechograd look:1
+ * Lechograd look:2
+ * Lord Ricardo
  * Lusty Argonian
 ### **M** 
  * Marseille Starts
@@ -94,6 +96,7 @@
  * N-word pass
  * NCT Agreement
  * No Villagers.
+ * Note of Inquiry
 ### **O** 
  * Ocr Journal #1
  * Operation RedStn
