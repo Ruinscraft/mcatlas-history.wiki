@@ -2,6 +2,7 @@
 
 ###  **A** 
  * [a](Written-Book%3A-a)
+ * a short history
  * [A criticism](Written-Book%3A-A-criticism)
  * [A Guide To Trees](Written-Book%3A-A-Guide-To-Trees)
  * [African Expe.](Written-Book%3A-African-Expe.)
@@ -13,6 +14,7 @@
  * Bill
  * Black Sands
  * Bonist Manifesto
+ * Bounty/Hojnośc
  * Bow Order
  * brazil lost
  * brazil sucks ow
@@ -40,6 +42,7 @@
  * E-Dating Guide
  * Eating A Burger
  * Eggball Guild
+ * Ender Escape
  * Era of Ink
  * [Eve Night Lights](Written-Book%3A-Eve-Night-Lights)
  * Europa Nostra
@@ -72,6 +75,7 @@
  * Kelpamine
  * Kenobi's Memoirs
 ### **L** 
+ * Lechograd look:1
  * Lusty Argonian
 ### **M** 
  * Marseille Starts
@@ -95,8 +99,10 @@
  * peepee, poopoo
  * Playing Cards
  * Plan C
+ * Plastic Men
  * Pongu Ulte Alo
 ### **Q** 
+ * Quiet Streets
  * Quran
 ### **R** 
  * [Rail Concerns](Written-Book%3A)
