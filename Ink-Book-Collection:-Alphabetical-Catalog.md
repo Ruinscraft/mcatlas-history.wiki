@@ -71,6 +71,7 @@
  * [here](Written-Book%3A-here)
  * Hellenic Times 1
  * Hellenic Times 2
+ * _History of Helsinki_
  * [HistoryOfJakarta](Written-Book%3A-HistoryOfJakarta)
  * [Holy Thighble](Written-Book%3A-Holy-Thighble)
  * [Houston](Written-Book%3A-Houston)
@@ -161,6 +162,7 @@
  * [The Sinai Story](Written-Book%3A-The-Sinai-Story)
  * [The Super Bible.](Written-Book%3A-The-Super-Bible.)
  * [The Torrah](Written-Book%3A-The-Torrah)
+ * The v1.01 Affair
  * [The Winter Gods](Written-Book%3A-The-Winter-Gods)
  * [To lord Nein99](Written-Book%3A-To-lord-Nein99)
  * To SaltWithSomeS
