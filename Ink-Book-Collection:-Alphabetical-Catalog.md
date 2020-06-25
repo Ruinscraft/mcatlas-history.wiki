@@ -159,6 +159,7 @@
 ### **V** 
  * Var Historia
 ### **W** 
+ * Waning Nations
  * Weekly Scripture
  * Weekly Scripture #2
  * Wheat Manifesto
