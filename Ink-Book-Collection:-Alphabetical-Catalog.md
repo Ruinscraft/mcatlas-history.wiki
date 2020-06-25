@@ -142,6 +142,7 @@
  * [The German Era](Written-Book%3A-The-German-Era)
  * [_The Islander's Handbook To Tahiti_](Written-Book%3A-The-Islander's-Handbook-To-Tahiti)
  * [The Mooshi Bible](Written-Book%3A-The-Mooshi-Bible)
+ * The Phantom
  * [The S.E.S.](Written-Book%3A-The-S.E.S.)
  * [The Shadow](Written-Book%3A-The-Shadow)
  * [The Sinai Story](Written-Book%3A-The-Sinai-Story)
