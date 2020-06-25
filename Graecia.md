@@ -11,6 +11,7 @@ Graecia was the the most populated and biggest town to have ever risen on mcatla
  * Graecia is deleted (6 January 2020 - 19 March 2020).
  * Graecia is nationless (19 March 2020 - 26 March 2020).
  * Graecia joins the Atlantic nation (26 March 2020 - Present).
+ * Graecia joins Africa as it is payed 2600 gold to leave Atlantic for them.
 
 **Town Name Timeline**
 Graecia was made as "Gibraltar" in November 29th 2019, after the town joined the Italy Imperium (1 December) they renamed themselves to "Gibilterra" for about a day, on 2 december, 2019, it was named "Graecia" and stayed so for 20 days. It was then renamed to "Andalucia" until 31 December, 2019. After that it was called "Say" until the destruction of the town on the 6th of january, 2020. Graecia existed the longer and is most known as its growth was mostly in the Graecian period. Graecia was recreated on 19 March 2020 as "Graecia".
