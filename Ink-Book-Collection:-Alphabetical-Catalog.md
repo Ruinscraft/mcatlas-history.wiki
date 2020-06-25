@@ -64,6 +64,7 @@
  * [HistoryOfJakarta](Written-Book%3A-HistoryOfJakarta)
  * [Holy Thighble](Written-Book%3A-Holy-Thighble)
  * [Houston](Written-Book%3A-Houston)
+ * How to get GOLD
 ### **I**
  * i love you
  * IM COOMING!!!!!!
@@ -139,6 +140,7 @@
  * [The Torrah](Written-Book%3A-The-Torrah)
  * [The Winter Gods](Written-Book%3A-The-Winter-Gods)
  * [To lord Nein99](Written-Book%3A-To-lord-Nein99)
+ * To SaltWithSomeS
  * [Town Rulebook](Written-Book%3A-Town-Rulebook)
  * [Trading License V:1](Written-Book%3A-Trading-License-V%3A1)
  * [Treaty of Briggs](Written-Book%3A-Treaty-of-Briggs)
