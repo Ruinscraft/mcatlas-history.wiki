@@ -9,6 +9,7 @@
  * [Antifa Gay.](Written-Book%3A-Antifa-Gay.)
  * [Anarchism](Written-Book%3A-Anarchism)
 ### **B** 
+ * Bahamas VISA
  * Beacons
  * Bible Gen. P1
  * Bible Gen, P2
@@ -85,6 +86,7 @@
  * Kelpamine
  * Kenobi's Memoirs
 ### **L** 
+ * Lechograd
  * Lechograd look:1
  * Lechograd look:2
  * Lord Ricardo
@@ -183,6 +185,7 @@
  * 1 Atlas
  * 10 Atlases
  * 10 Fuming
+ * 13 Troncat
  * 5x Gold
  * 5x Rapture Coin
 ### **Other** 
