@@ -5,14 +5,20 @@
  * a short history
  * [A criticism](Written-Book%3A-A-criticism)
  * [A Guide To Trees](Written-Book%3A-A-Guide-To-Trees)
+ * Abdication
  * [African Expe.](Written-Book%3A-African-Expe.)
+ * AGodsRetribution
+ * Albitr
  * [Antifa Gay.](Written-Book%3A-Antifa-Gay.)
  * [Anarchism](Written-Book%3A-Anarchism)
  * Archiving
+ * Archlog Prime 00
+ * Archlog Prime 02
  * Articles of MDA
 ### **B** 
  * Bahamas VISA
  * Beacons
+ * Belgium Truce
  * Bible Gen. P1
  * Bible Gen, P2
  * Bill
@@ -37,13 +43,18 @@
  * Daily Tablet #1
  * Dancing World
  * Death044
+ * Deliveries: I
  * Desert Gods 1
  * Desert Gods 2
  * Desert Gods 3
  * Diorite Bible
  * Diplomat Visa
+ * dogbatism
+ * Doors Of Death
+ * Drawling Minds
  * Dreamers
  * Drewist Bible
+ * Dukesmart 01
 ### **E**
  * E-Dating Guide
  * Eating A Burger
@@ -54,11 +65,13 @@
  * Entry Pass (3)
  * Era of Ink
  * [Eve Night Lights](Written-Book%3A-Eve-Night-Lights)
+ * Eureka's Last
  * Europa Nostra
  * Exchange
 ### **F** 
  * Fading
  * FlozCoin
+ * For Amp
  * For Ink
  * For The Curator
  * For XxKiller
@@ -71,6 +84,7 @@
  * goyyism
  * Graves
  * _GUCCI\_PINEAPPLE\_money_
+ * GuideToTheStars
  * GuideToMakeMoney
 ### **H**
  * [here](Written-Book%3A-here)
@@ -113,6 +127,7 @@
  * Mein Kraft
  * Menu
  * Minecraft Jokes
+ * Mississipi-mart
  * Moldy_pear
  * Mughal
  * My Journey <o/
@@ -120,11 +135,13 @@
 ### **N** 
  * N-word pass
  * NCT Agreement
+ * Night Watching
  * No Villagers.
  * Note of Inquiry
 ### **O** 
  * Ocr Journal #1
  * OIL MUST RISE
+ * On xDeadpine
  * Operation RedStn
  * Originality Act
  * Our Lord Ricardo
@@ -137,6 +154,7 @@
  * Plastic Men
  * Pongu Ulte Alo
  * Prayers
+ * Prez Library
  * Prolific
 ### **Q** 
  * Quiet Streets
@@ -145,6 +163,7 @@
 ### **R** 
  * [Rail Concerns](Written-Book%3A)
  * [read this](Written-Book%3A-read-this)
+ * Roman Treaty
  * [Rouch Island](Written-Book%3A-Rouch-Island)
  * [Rules of King](Written-Book%3A-Rules-of-King)
 ### **S** 
@@ -158,6 +177,7 @@
  * sov. vs MCAtlas
  * Spam spam spam
  * Speaking Italian
+ * Stalone Treaty
  * Stilled Stone
  * Stroby
  * Subpoena
@@ -172,12 +192,14 @@
  * The Banknote Act
  * [The Bruhble](Written-Book%3A-The-Bruhble)
  * The Centavo Act
+ * The Europa War
  * [The Fall of Roma](Written-Book%3A-The-Fall-of-Roma)
  * [The German Era](Written-Book%3A-The-German-Era)
  * [_The Islander's Handbook To Tahiti_](Written-Book%3A-The-Islander's-Handbook-To-Tahiti)
  * [The Mooshi Bible](Written-Book%3A-The-Mooshi-Bible)
  * The Oldest Home
  * The Phantom
+ * The plea of Kyiv
  * [The S.E.S.](Written-Book%3A-The-S.E.S.)
  * [The Shadow](Written-Book%3A-The-Shadow)
  * [The Sinai Story](Written-Book%3A-The-Sinai-Story)
@@ -210,13 +232,21 @@
  * Weekly Scripture #2
  * Wheat Manifesto
  * Winnipeg v1.0
+ * WisdomofGigaCrab
 ### **Numerical Characters** 
  * 03 Mistakes
+ * 04 Lasting
+ * 05 Log Dates
  * 06 Wonky Vision
+ * 09 Voting Ballot
  * 1 Atlas
  * 10 Atlases
  * 10 Fuming
+ * 11 Beyond a Void
+ * 12 Lechograd
  * 13 Troncat
+ * 14 Already Dead
+ * 236583456
  * _50 Shades of Disapponitment_
  * 5x Gold
  * 5x Rapture Coin
