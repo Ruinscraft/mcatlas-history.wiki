@@ -48,6 +48,7 @@
  * Europa Nostra
  * Exchange
 ### **F** 
+ * Fading
  * FlozCoin
  * For Ink
  * For The Curator
