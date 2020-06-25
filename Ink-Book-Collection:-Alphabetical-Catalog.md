@@ -9,6 +9,7 @@
  * [Antifa Gay.](Written-Book%3A-Antifa-Gay.)
  * [Anarchism](Written-Book%3A-Anarchism)
 ### **B** 
+ * Beacons
  * Bible Gen. P1
  * Bible Gen, P2
  * Bill
