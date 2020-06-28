@@ -203,4 +203,4 @@ xDeadpine is banned, causing them to leave the server
 Africa buys Graecia from Atlantic for 2600 gold.
 
 **June 25th**
-Warszawa is griefed and attacked by Loner TheLogicMaster. Approximately 1/4 of the town is affected or completely ruined. Mysteries surround TheLogicMaster, 'he only joined that day, had no town, nothing, but had a diamond suit and diamond sword'?? It'll be known as the 'Great' Grief of Warszawa.
+Warszawa is griefed and attacked by Loner TheLogicMaster. Approximately 1/4 of the town is affected or completely ruined. Mysteries surround TheLogicMaster, 'he only joined that day, had no town, nothing, but had a diamond suit and diamond sword'?? It'll be known as the 'Great' 2nd Grief of Warszawa.
