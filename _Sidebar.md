@@ -108,4 +108,4 @@
 * [Ink Collection](https://github.com/Ruinscraft/mcatlas-history/wiki/Ink#collection)
 * [E-Bruh](E-Bruh)
 * [Tyranny](Tyranny)
-* [Eurasian Center Party](Eurasian Center Party)
+* [Eurasian Center Party](https://github.com/Ruinscraft/mcatlas-history/wiki/Eurasian-Center-Party)
