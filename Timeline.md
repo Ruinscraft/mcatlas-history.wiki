@@ -201,3 +201,6 @@ xDeadpine is banned, causing them to leave the server
 
 **June 25th**
 Africa buys Graecia from Atlantic for 2600 gold.
+
+**June 25th**
+Warszawa is attacked by Loner TheLogicMaster. Approximately 1/4 of the town is affected or completely ruined. Mysteries surround TheLogicMaster, 'he only joined that day, had no town, nothing, but had a diamond suit and diamond sword'?? 
