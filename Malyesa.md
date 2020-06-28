@@ -1,3 +1,18 @@
-self described "reaper of death, baby! :kiss:"
+Malyesa is a staff member and current owner of the town of Rome. She is currently in the nation of Eurasia.
 
-Boom. Ip-banned. Staffin's a good job, mate! It's challengin' work, outta doors. I guarantee you'll not go hungry'cause at the end of the day, long as there's two people left on the planet, someone is gonna want someone banned. Ooh. Dad? Dad, I'm a- Ye- Not a "crazed minimod", dad, I'm a staff member! ...Well, the difference bein' one is a power trip and the other's a mental sickness! I'll be honest with ya: my parents do not care for it "I think his mate saw me."Yes, yes he did! "Feelins'? Look mate, you know who has a lot of feelings?" People that get others punished because they got offended. Professionals have standards be polite. Be efficient. Have a plan to ban everyone you meet. Dad.... Dad p-, yeah - put Mum on the phone
+She has been in many nations and towns, including:
+
+* Port_Elizabeth(Uganda)
+* Kororsk(Siberia)
+* Fort_Baikal/Wolfhart(USSR, PR_China)
+* Berlin(German Empire)
+* Moldova(German Empire)
+* Rome(German Empire, United States, Eurasia, Italia).
+* She is also a part of the The Von Bohema Family.
+
+She tries to give help to those who need it as much as possible (even if it means that help will get the other player banned), and she has been playing MCAtlas ever since July 9th, 2019.
+
+She also messes up a bunch (Easter 2020 moment) to put it mildly.
+(and even more throughout the coming weeks).
+
+She causes a lot of people to get banned, muted or downright leave after the May 14th Punishment wave due to a lot of untimely coincidences. 
