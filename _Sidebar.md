@@ -108,3 +108,4 @@
 * [Ink Collection](https://github.com/Ruinscraft/mcatlas-history/wiki/Ink#collection)
 * [E-Bruh](E-Bruh)
 * [Tyranny](Tyranny)
+* [Center Party](Center Party)
