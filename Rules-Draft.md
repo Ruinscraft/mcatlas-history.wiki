@@ -38,6 +38,8 @@ MCATLAS Rules
 
 ### Theft of items
 
+* Theft of items is allowed.
+
 a) Players may steal from containers such as: chests, furnaces, dispensers, droppers, hoppers, shulker boxes.
 
 b) Players may not withdraw gold from town or nation banks without the town/nation owners' permission
@@ -47,3 +49,19 @@ c) Players may not take items from armour stands, or item frames, as this is con
 d) Players may only steal from containers if they are able to access the container vie right-clicking. Using hoppers, hopper minecarts, or something similar can be considered griefing or exploitation of a glitch.
 
 # Towny Rules
+
+### Town/Nation Naming
+* Towns can be named anything, but we recommend naming them after real life places. If you go to Chicago, you expect to see Chicago, not EpicBurgerTown.
+* Nations must be named after a formerly or currently existing nation, territory, major geographical feature, or large city in real life. You can add titles such as "Empire" to the name.
+* Towns and Nation names shouldn't be so similar to another Town or Nation that someone could be confused between them. ("Britain" vs. "GreatBritain")
+* A Nation's name must be relevant to the Nation's capital's location.
+### Claiming Rules
+* Odd Town claims, including large unfilled outlines or disconnected singular claims, are discouraged. Staff have the discretion to remove these claims if they are in a high demand area, are unused, or have a poor appearance on the map.
+
+* PvP Rules
+
+* If you're not in a PvP enabled area, don't use other methods (lava, making a new claim, etc.) to kill someone.
+* Towns must give at least a 15 second warning to nearby users before enabling PvP.
+* Killing or attacking anybody without a fair warning of the fight is not allowed. If a Town already has PvP enabled, you are an outlaw in a Town, or you are in the Nether, that is also a fair warning.
+* Do not trap a player so that they could never escape by themselves (portal traps, bed traps, etc.).
+* If a staff member is performing staff duties, do not attack them.
