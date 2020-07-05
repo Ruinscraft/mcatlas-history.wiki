@@ -58,7 +58,7 @@ d) Players may only steal from containers if they are able to access the contain
 ### Claiming Rules
 * Odd Town claims, including large unfilled outlines or disconnected singular claims, are discouraged. Staff have the discretion to remove these claims if they are in a high demand area, are unused, or have a poor appearance on the map.
 
-* PvP Rules
+# PvP Rules
 
 * If you're not in a PvP enabled area, don't use other methods (lava, making a new claim, etc.) to kill someone.
 * Towns must give at least a 15 second warning to nearby users before enabling PvP.
