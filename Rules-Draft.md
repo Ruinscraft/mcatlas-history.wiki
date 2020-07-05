@@ -5,7 +5,7 @@ MCATLAS Rules
 
 ### Cheating
 
-* Client-Side hacks or cheats will not be permitted. You may use modifications such as Optifine, Badlion, or Litematica which do not provide a significant advantage to gameplay. (Cheats include: Auto-Clickers, X-Ray Texture Packs, and Dupes)
+* Client-Side hacks or cheats will not be permitted. You may use modifications such as Optifine, Badlion, or Litematica which do not provide a significant advantage to gameplay. (Cheats include: Alternate Accounts, Auto-Clickers, X-Ray Texture Packs, and Dupes)
 
 * Do not attempt to lag or cause harm to the server.
 
