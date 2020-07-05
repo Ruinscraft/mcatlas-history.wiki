@@ -10,7 +10,9 @@ MCATLAS Rules
 * No inappropriate builds, and please keep global chat child-friendly.
 * Do not advertise other servers or products
 ### Swearing
-* Swearing or bypassing the filter is not allowed
+* Swearing or bypassing the swear filter is not allowed
+  a) If you wish to censor swears you may use asterisks. This will not be considered bypassing Ex) "S\*\*t, F\*\*k"
+  b) You may not censor words if they are considered to be racial slurs or discriminatory in nature
 
 ## Builds
 
