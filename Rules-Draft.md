@@ -21,9 +21,9 @@ MCATLAS Rules
 ### Swearing
 * Swearing or bypassing the swear filter is not allowed
 
-  a) If you wish to censor swears you may use asterisks. This will not be considered bypassing Ex) "S\*\*t, F\*\*k"
+     a) If you wish to censor swears you may use asterisks. This will not be considered bypassing Ex) "S\*\*t, F\*\*k"
 
-  b) You may not censor words if they are considered to be racial slurs or discriminatory in nature
+     b) You may not censor words if they are considered to be racial slurs or discriminatory in nature
 
 # Griefing and Theft Rules
 
@@ -40,13 +40,13 @@ MCATLAS Rules
 
 * Theft of items is allowed.
 
-a) Players may steal from containers such as: chests, furnaces, dispensers, droppers, hoppers, shulker boxes.
+     a) Players may steal from containers such as: chests, furnaces, dispensers, droppers, hoppers, shulker boxes.
 
-b) Players may not withdraw gold from town or nation banks without the town/nation owners' permission
+     b) Players may not withdraw gold from town or nation banks without the town/nation owners' permission
 
-c) Players may not take items from armour stands, or item frames, as this is considered griefing.
+     c) Players may not take items from armour stands, or item frames, as this is considered griefing.
 
-d) Players may only steal from containers if they are able to access the container vie right-clicking. Using hoppers, hopper minecarts, or something similar can be considered griefing or exploitation of a glitch.
+     d) Players may only steal from containers if they are able to access the container vie right-clicking. Using hoppers, hopper minecarts, or something similar can be considered griefing or exploitation of a glitch.
 
 # Towny Rules
 
