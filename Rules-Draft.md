@@ -16,7 +16,7 @@ MCATLAS Rules
 
 * Do not create artificial islands. Realistic ocean builds, such as oil rigs or ships, are allowed. 
 
-## ** Griefing and Theft**
+## Griefing and Theft
 
 * Lava Casts and Cobble Monsters may be used if in building, and if they do not disrupt or annoy other players' buildings.
 * Griefing is not allowed, this includes wilderness griefing.
