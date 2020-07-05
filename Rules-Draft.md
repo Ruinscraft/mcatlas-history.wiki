@@ -35,6 +35,10 @@ MCATLAS Rules
      a) You may destroy buildings within fallen towns.
 
      b) You may not use lava, fire, blockspam, or explosions when griefing.
+ 
+     c) If a build is seemingly abandoned, has no claims to it, and is not near another claim, you may claim/loot/destroy it. 
+     
+     d) If a build looks like it's part of a nearby Town, don't touch it!
 
 ### Theft of items
 
