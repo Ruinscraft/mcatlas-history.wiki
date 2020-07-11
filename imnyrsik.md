@@ -5,6 +5,8 @@ Epic **imnyrsik** - current owner of town "Ademia", former trusted resident of "
 * On March 30 imnyrsik created a town called "Ademia", located in the middle of India and joins a nation named India.
 * On April 28 Ademia leaves India and joins Inkannii's Dutch-East.
 * On May 2 imnyrsik decided to make Ademia slowly solo town.
+* On May 5 imnyrsik and _coolbird (now godofbirds) finds the first ever emerald ores found in the server.
+* 
 # Facts
 * Sometimes imnyrsik named his town "Ademia" to "GOD-MORNIN-KANYE", "N.W.A", "New_Compton" and more.
 * imnyrsik loves mining.
