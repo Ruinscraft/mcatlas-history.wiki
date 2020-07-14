@@ -5,15 +5,15 @@ It has a Colosseum and an impressive cathedral, built by k0rnel, who used to be 
 
 It features a hillside villa, visible in the above picture, built by [soverhs](soverhs).
 
-Projects underway as of 3/30/20 : 
-
-     - finishing redoing the _Chateau Meunier_
-     - building more homes and finishing the Seaport district
-     - furnishing the Colosseum and cathedral, notably the first one
-     - Tidying up the streets, ugly sections, and Temple of Mars
-     - eventually doing something with the Adige claims
+It also had one of the biggest artifact collections in the game as well as the biggest head collection, which were displayed in the museum.
  
-As of 3/30/20 it has 33 residents.
+As of 3/30/20 it has 33 residents.Its peak was 102 members after getting botted by another player. (without bots, peak was 42-ish.)
 
-The Fall of Rome:
-The fall of Rome came on 5/14/2020, the day of reckoning, when superiorob, Tkalash, jobelspice, Boo_Mac, CheezeGod3 (mijo6000's alt), Onder and many others stealing and griefing items from Rome. The main conspirator who had planned this for a month now, superiorob, took the blunt of the immediate staff damage, who got an immediate perm ban for "griefing and malicious intent." Tens of thousands dollars worth of items were stolen from Rome. Now, the city of Rome is in Eurasia, and is failing, as it currently has 10 residents (as of 16/6/2020). Times look grim for Rome.
+5/14:
+5/14/2020, when superiorob, Tkalash, jobelspice, Boo_Mac, CheezeGod3 (mijo6000's alt), and Onder, griefed and stole items from Rome. The main conspirator who had planned this for a month now, superiorob, took the blunt of the immediate staff damage, who got an immediate perm ban for "griefing and malicious intent." Tens of thousands dollars worth of items were stolen from Rome. Rome joined Eurasia and stopped recruiting when Malyesa went on break. 
+
+7/6/20:
+On July 6th, Malyesa dropped all but 3k of her gold and gave away most of her rare items in a second Rome Raid (turning all perms on for the day in the process.) 
+
+7/13/20:
+Malyesa disbands Rome.
