@@ -26,6 +26,8 @@
 
 **July 21st?** The first major PVP conflict on the server occurs. The [Battle of Kolaka](Battle-of-Kolaka) was fought due to Fouet being AFK in their town, provoking the town members to kill them, and Fouet losing their items. Fouet calls upon their allies, such as BubbleBoi21 (RamenBoy21), and intense fighting occurs afterward, for about 10-40 minutes. Fouet and their allies win this conflict, and even get better items from looting.
 
+**July 23rd** [Wabaskang](Wabaskang), known at this time as Timmins, is founded
+
 **July 24th:** [Ur](Ur) is founded.
 
 **July 25th:** [United States](United_States) quickly rises to overtake the decreasing in population Europa.
