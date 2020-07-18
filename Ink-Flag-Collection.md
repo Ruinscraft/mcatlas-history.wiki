@@ -32,7 +32,7 @@ If you are having a hard time finding the banner you want try using Ctrl + F and
  * ### Kamchatkan Flag
 ![](https://i.imgur.com/a28GrCs.png)
  * ### Netherlands Flag
-![](https://i.imgur.com/UsLM5mM.png)
+**### OUTDATED FLAG, WILL BE REPLACED SOON**
  * ### New English Flag (1st Edition)
 ![](https://i.imgur.com/xek3m1X.png)
  * ### New English Flag (2nd Edition)
