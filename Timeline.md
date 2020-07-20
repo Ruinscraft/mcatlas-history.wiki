@@ -210,3 +210,7 @@ Warszawa is griefed and attacked by Loner TheLogicMaster. Approximately 1/4 of t
 ## July 2020
 
 **July 1st:** Crowblers gives the role of Mayor to TomFarrington, becoming the second Mayor of Belgium.
+
+**July 1st - July 8th** To celebrate the 1 year anniversary of mcAtlas, staff organizes a powder hunt around various historical towns on the server. The event gains server-wide traction
+
+**July 14** The town of Morocco is infiltrated and looted by Luchablekid87 of the Poggers nation. Midnight_Drive defends the city using trench warfare but is eventually outnumbered. He flees to Banatuu-Israel, where he launches a counterattack. Afterward, he is rewarded with his own city and decides to settle in Greece, calling it "Aegean"
