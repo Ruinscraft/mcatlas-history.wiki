@@ -24,6 +24,7 @@
  * [Kristiania](Kristiania)
  * [Lechograd](Lechograd)
  * [Mecca](Mecca)
+ * [Palestine](Palestine)
  * [Platano_Power](Platano_Power)
  * [Porreria_D.C.](Porreria_D.C.)
  * [Prussia](Prussia)
