@@ -1,4 +1,10 @@
-Founded on 19th November, 2019 by [Hafuka101](Hafuka101).
+Founded on 19th November, 2019 by [Hafuka101](Hafuka101), Abuja is (or at least is planned to be) the capital city of Nigeria located in the centre of the country within the Federal Capital Territory (FCT), at the exact geographical location. Although in real life it is one of the ten most populous cities in Nigeria, in game it has but two residents, the king _Eze Ukwu_ [Hafuka101](Hafuka101) and his prime minister _Mbu Nwoke_ xXBeniXxCRAFT. They rule with the help of a few villagers that can move freely in their custom made village, since slavery is strongly disapproved here.
+
+Abuja is known for being one of the few purpose-built capital cities in Africa (which is true in this game), as well as being one of the wealthiest (which is, alas, false).
+
+While having a wide variety of buildings in style, the King's residence resembles to the Abuja National Mosque, and on the South-West one can find the Old City Gate that exists in the real city as well.
+
+
 
 
 ![East Abuja in daylight](https://scontent.fbud4-1.fna.fbcdn.net/v/t1.0-9/107473078_755610361909137_2883865521493784577_o.jpg?_nc_cat=111&_nc_sid=e007fa&_nc_ohc=AruXX1lzzC4AX8VH7-w&_nc_ht=scontent.fbud4-1.fna&oh=3a91ac541692a14f1996a248904cfc87&oe=5F3DCA7F)
