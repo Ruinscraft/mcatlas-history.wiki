@@ -68,6 +68,7 @@
  * [edgywavyman](edgywavyman)
  * [goyya](goyya)
  * [Hafixion](Hafixion)
+ * [Hafuka101](Hafuka101)
  * [HenryGord](HenryGord)
  * [HomieBigSmoke](https://github.com/Ruinscraft/mcatlas-history/wiki/HomieBigSmoke)
  * [iHave01kb](iHave01kb)
