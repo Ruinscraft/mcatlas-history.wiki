@@ -88,7 +88,7 @@
 
 **Mid Nov:** Crete (Cyrenaica) becomes the first town in all of Mcatlas history to have lands in three continents ( Africa, Asia, and Europe ).
 
-**Nov 19th:** The town of Abuja is founded at its exact real-world geographical location by Hafuka101 with the intention of later making it the capital city of Nigeria. (Actually the nation was founded as well but got unregistered twice due to lack of funds.) The King of Nigeria is _Eze Ukwu_ Hafuka101, he rules with the assistance of his prime minister, _Mbu Nwoke_ xXBeniXxCRAFt.
+**Nov 19th:** The town of [Abuja](Abuja)is founded at its exact real-world geographical location by Hafuka101 with the intention of later making it the capital city of Nigeria. (Actually the nation was founded as well but got unregistered twice due to lack of funds.) The King of Nigeria is _Eze Ukwu_ Hafuka101, he rules with the assistance of his prime minister, _Mbu Nwoke_ xXBeniXxCRAFt.
 
 **Germany Grows in Power, Starting The German Era**
 
