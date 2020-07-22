@@ -4,6 +4,9 @@ In the picture below he can be seen in his royal outfit in front of his residenc
 
 ![Eze Ukwu Hafuka101 in his royal outfit](https://user-images.githubusercontent.com/67900941/88209886-a1600d80-cc53-11ea-9ff8-6c1f8c9406f8.jpg)
 
+In the wilderness:
+
+![](https://user-images.githubusercontent.com/67900941/88218525-76c88180-cc60-11ea-9959-d261a1f9fc4b.jpeg)
 
 The King's worst nightmare:
 
