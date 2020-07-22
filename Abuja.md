@@ -2,7 +2,7 @@ Founded on 19th November, 2019 by [Hafuka101](Hafuka101), Abuja is the capital c
 
 Abuja is known for being one of the few purpose-built capital cities in Africa (which is true in this game), as well as being one of the wealthiest (which is, alas, false).
 
-While having a wide variety of buildings in style, the King's residence resembles to the Abuja National Mosque, and on the South-West one can find the Old City Gate that exists in the real city as well.
+While having a wide variety of buildings in style, the King's residence _The Aso Rock Presidential Villa_ bears a strong resemblance to the _Abuja National Mosque_, and on the South-West one can find _the Old City Gate_ which exists in the real city as well.
 
 
 
