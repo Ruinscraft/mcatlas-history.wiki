@@ -1,4 +1,4 @@
-Hafuka101 (full name: _Otunarinaotu Odumchineke Hafuka_) is the founder of [Abuja](Abuja) and will soon be crowned as _Eze Ukwu_ Hafuka101, King of Nigeria. He is assisted by his prime minister _Mbu Nwoke_ [xXBeniXxCRAFT](xXBeniXxCRAFT).
+Hafuka101 (full name: _Otunarinaotu Odumchineke Hafuka_) is the founder of [Abuja](Abuja) and on the 24th of July, 2020 he was crowned as _Eze Ukwu_ Hafuka101, King of [Nigeria](Nigeria) for the 3rd (hopefully the last) time. He is assisted by his prime minister _Mbu Nwoke_ [xXBeniXxCRAFT](xXBeniXxCRAFT).
 In the picture below he can be seen in his royal outfit in front of his residence.
 
 
