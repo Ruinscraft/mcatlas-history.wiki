@@ -42,7 +42,7 @@
  * [Vienna](Vienna)
  * [Wabaskang](Wabaskang)
  * [Warszawa](Warszawa)
- * [Soniaville] (Soniaville)
+ * [Soniaville](Soniaville)
 ### Nations
  * [Aotearoa](Aotearoa)
  * [Atlantic](Atlantic)
