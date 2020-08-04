@@ -49,6 +49,7 @@
  * [Caliphate](Caliphate)
  * [Eurasia](Eurasia)
  * [German Empire](German-Empire)
+ * [Idaho](Idaho)
  * [India](India)
  * [Indonesia](Indonesia)
  * [Italia](Italia)
