@@ -92,7 +92,7 @@
 
 **Germany Grows in Power, Starting The German Era**
 
-**Late Nov:** [Adige](Adige) is founded.
+**Aug:** [Adige](Adige) is founded.
 
 ## December 2019
 
