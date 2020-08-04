@@ -43,6 +43,7 @@
  * [Wabaskang](Wabaskang)
  * [Warszawa](Warszawa)
  * [Soniaville](Soniaville)
+ * [Adige](Adige)
 ### Nations
  * [Aotearoa](Aotearoa)
  * [Atlantic](Atlantic)
