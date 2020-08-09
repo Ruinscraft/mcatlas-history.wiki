@@ -14,4 +14,4 @@ With these statements in mind, we hope to encourage a nation of unorthodox towns
 
 ***
 
-Towns include the capital Preston, Hupperdook, and The_Commonwealth
+Towns include Preston, Hupperdook, The_Commonwealth, Norfolk, Zaqistan, BeanLand, the capital Yardsale, Tyrone, and canader.
