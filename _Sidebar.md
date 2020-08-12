@@ -9,7 +9,7 @@
  * [Antioch](Antioch)
  * [Atropatene](Atropatene)
  * [Auschwitz](Auschwitz)
- * [Baltic_Corridor](Baltic_Corridor)
+ * [Baltic-Corridor](Baltic-Corridor)
  * [Benelux](Benelux)
  * [Berlin](Berlin)
  * [Brazil](Brazil)
