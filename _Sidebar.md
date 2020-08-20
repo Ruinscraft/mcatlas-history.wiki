@@ -40,7 +40,7 @@
  * [Shurino](Shurino)
  * [Southfield](https://github.com/Ruinscraft/mcatlas-history/wiki/Southfield)
  * [Tatooine](Tatooine)
- * [Tianjing][Tianjing]
+ * [Tianjing][https://github.com/Ruinscraft/mcatlas-history/wiki/Tianjing]
  * [Ur](Ur)
  * [Vienna](Vienna)
  * [Wabaskang](Wabaskang)
