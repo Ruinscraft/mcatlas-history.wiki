@@ -123,3 +123,4 @@
 * [E-Bruh](E-Bruh)
 * [Tyranny](Tyranny)
 * [Eurasian Center Party](https://github.com/Ruinscraft/mcatlas-history/wiki/Eurasian-Center-Party)
+* [The Great Shlong of St. Stalinburg](The-Greath-Shlong-of-St.-Stalinburg)
