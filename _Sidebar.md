@@ -32,7 +32,6 @@
  * [Porreria D.C.](Porreria_D.C.)
  * [Prussia](Prussia)
  * [Pyongyang](Pyongyang)
- * [Québec](Québec)
  * [Rapture](Rapture)
  * [Rome](Rome)
  * [Samoa](Samoa)
