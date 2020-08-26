@@ -62,7 +62,6 @@
  * [Nordica](Nordica)
  * [Polynesia](Polynesia)
  * [Portugal](Portugal)
- * [Roman Empire](Roman-Empire)
  * [Taiping](Taiping)
  * [Terra Australis](Terra-Australis)
  * [United States](United-States)
