@@ -15,6 +15,7 @@
  * [Bruh](Bruh)
  * [Brussels](Brussels)
  * [Chiloe](Chiloe)
+ * [Eastlik Heaven](https://github.com/Ruinscraft/mcatlas-history/wiki/Eastlik_Haven)
  * [Forks](Forks)
  * [Fresno](Fresno)
  * [Graecia](Graecia)
