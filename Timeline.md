@@ -219,4 +219,4 @@ Warszawa is griefed and attacked by Loner TheLogicMaster. Approximately 1/4 of t
 
 ## August 2020
 
-**August 11th** (Baltic Corridor)[https://github.com/Ruinscraft/mcatlas-history/wiki/Baltic-Corridor] is founded.
+**August 11th** [Baltic Corridor](https://github.com/Ruinscraft/mcatlas-history/wiki/Baltic-Corridor) is founded.
