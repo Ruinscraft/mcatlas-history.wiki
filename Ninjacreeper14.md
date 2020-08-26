@@ -10,23 +10,23 @@ Unfortunately, I will be going a bit inactive for about a month to focus on scho
 
 Thanks for reading! If ya want to talk about anything just msg me on Discord @SwedenDuck#9177.
 
-![](C:\Users\willj\Desktop\Old Minecraft Stuff\screenshots\2020-07-21_01.03.11.png)
+![](https://imgur.com/7Ew5tN6)
 Ninja looking sexy at his town, St_Helena. (7/21/20)
 
-![](C:\Users\willj\Desktop\Old Minecraft Stuff\screenshots\2020-07-24_22.54.03.png)
+![](https://imgur.com/Zo67kax)
 Ninjacreeper14 standing next to his VERY good friend Ninjacreeper15. (7/24/20)
 
-![](C:\Users\willj\Desktop\Old Minecraft Stuff\screenshots\2020-07-25_00.10.17.png)
+![](https://imgur.com/iJhfCmL)
 Ninja obtaining Fishing level 1,000 and becoming a cool kid. (7/25/20)
 
-![](C:\Users\willj\Desktop\Old Minecraft Stuff\screenshots\2020-08-19_21.24.55.png)
+![](https://imgur.com/alfqD0o)
 Ninja using his epic gaming skills to steal Stalone's dragon egg. (8/8/20)
 
-![](C:\Users\willj\Desktop\Old Minecraft Stuff\screenshots\2020-08-19_22.06.23.png)
+![](https://imgur.com/yJzr9Im)
 Ninja sneaking into dogbat's bedroom O_O. (8/19/20)
 
-![](file:///C:/Users/willj/Desktop/Old%20Minecraft%20Stuff/screenshots/2020-08-20_19.34.33.png)
+![](https://imgur.com/undefined)
 Ninja lagging the server and plummeting tps down to 3.5. (8/20/20)
 
-![](file:///C:/Users/willj/Desktop/Old%20Minecraft%20Stuff/screenshots/St_Helena.PNG)
+![](https://imgur.com/eOVVoek)
 St_Helena as of 8/25/20.
