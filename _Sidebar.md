@@ -16,7 +16,6 @@
  * [Brazil](Brazil)
  * [Bruh](Bruh)
  * [Brussels](Brussels)
- * [Cairn](Cairn)
  * [Chiloe](Chiloe)
  * [Forks](Forks)
  * [Fresno](Fresno)
