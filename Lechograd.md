@@ -1,4 +1,6 @@
-Lechograd is town near [Warszawa](https://github.com/Ruinscraft/mcatlas-history/wiki/Warszawa). It consists of nine chunks, eight of which are mined out - some as low as to bedrock level - and surround a skyscraper. The town is the capital of the Lechina Federation Empire.
+Lechograd is town near [Warszawa](https://github.com/Ruinscraft/mcatlas-history/wiki/Warszawa). It consists of nine chunks, eight of which are mined out - some as low as to bedrock level - and surround a skyscraper. The town is the capital of the Lechina Federation Empire. Is ruler is Count POGKPP.
+
+*"Bić kurwy i złodzieji" (beat whores and thieves)* - town motto
 
 The Lechograd skyscraper is built our of seemingly random blocks, and consists of living spaces which appear to be built without any plan. A video documenting the insides of Lechograd has been made by the hermit Willtrix of Viennoslava, then a town in Eurasia, now another town in the Lechina Empire. It portrays the insides of the structure alike to a beehive, only the citizens of which can comfortably navigate in. There appear to be private chests, enchantment tables, farmland and a roller coaster, as well as tens of signs with vulgar and humorous messages written in Polish. There also appears to be a Nether Portal inside.
 
