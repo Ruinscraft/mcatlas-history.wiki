@@ -1,2 +1,0 @@
-alt nation
-'nuff said
