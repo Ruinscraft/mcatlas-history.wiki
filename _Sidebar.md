@@ -48,7 +48,6 @@
  * [Soniaville](Soniaville)
 ### Nations
  * [Aotearoa](Aotearoa)
- * [Atlantic](Atlantic)
  * [Caliphate](Caliphate)
  * [Eurasia](Eurasia)
  * [German Empire](German-Empire)
