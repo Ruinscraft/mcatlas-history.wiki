@@ -65,7 +65,6 @@
  * [Roman Empire](Roman-Empire)
  * [Taiping](Taiping)
  * [Terra Australis](Terra-Australis)
- * [Turkish Republic](Turkish_Republic)
  * [United States](United-States)
 ### Players
  * [\_\_Jesuss__](__Jesuss__)
