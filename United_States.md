@@ -1,1 +1,0 @@
-The first United States to have been made.
