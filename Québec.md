@@ -1,1 +1,0 @@
-I’m too lazy to write a whole page rn since I’m on vacation but I(soverhs) built and redesigned all of Québec then left it with my friend then it fell or smth, alright good day
