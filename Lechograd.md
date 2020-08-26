@@ -2,8 +2,7 @@ Lechograd is town near Warszawa. It consists of nine chunks, eight of which are 
 
 The Lechograd skyscraper is built our of seemingly random blocks, and consists of living spaces which appear to be built without any plan. A video documenting the insides of Lechograd has been made by the hermit Willtrix of Viennoslava, now another town in the Lechina Federation, then a town in Eurasia. It portrays the insides of the structure alike to a beehive, only the citizens of which can comfortably navigate in. There appear to be private chests, enchantment tables, farmland and a roller coaster, as well as tens of signs with vulgar and entertaining messages written in Polish. There also appears to be a Nether Portal inside.
 
-Residents of Warszawa often have unpleasant past experiences with the town. kamiheartlemon, the king of Eurasia and Warszawa, is quoted saying "i wish it was just demolished i hate that town" in the video.
+Residents of Warszawa often have unpleasant past experiences with the town. [kamiheartlemon](https://github.com/Ruinscraft/mcatlas-history/wiki/kamiheartlemon), the king of Eurasia and Warszawa, is quoted saying "i wish it was just demolished i hate that town" regarding Lechograd in Willtrix's video.
 
-![Picture of Lechograd from the outside with our entry structure next to it](https://i.imgur.com/UQWD8Oy.png)
-
-[A video in which the insides of Lechograd are explored](https://www.youtube.com/watch?v=6RP8g0JhwWQ)
+![Picture of the Lechograd skyscraper](https://i.imgur.com/UQWD8Oy.png)
+[Willtrix's documentary on the insides of the skyscraper](https://www.youtube.com/watch?v=6RP8g0JhwWQ)
