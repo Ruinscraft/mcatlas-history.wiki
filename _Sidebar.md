@@ -1,8 +1,6 @@
 # [MCAtlas History](Home)
 ### [Main Wiki](https://github.com/Ruinscraft/mcatlas-wiki/wiki)
-### [Timeline](Timelines)
-
-  [Main Timeline](Timeline)
+### [Main Timeline](Timeline)
 
 ### Towns
  * [Abuja](Abuja)
