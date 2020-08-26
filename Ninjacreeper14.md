@@ -28,5 +28,5 @@ Ninja sneaking into dogbat's bedroom O_O. (8/19/20)
 ![](C:\Users\willj\Desktop\Old Minecraft Stuff\screenshots\2020-08-20_19.34.33.png)
 Ninja lagging the server and plummeting tps down to 3.5. (8/20/20)
 
-![](C:\Users\willj\Desktop\Old Minecraft Stuff\screenshots\St_Helena.PNG)
+![](file:///C:/Users/willj/Desktop/Old%20Minecraft%20Stuff/screenshots/St_Helena.PNG)
 St_Helena as of 8/25/20.
