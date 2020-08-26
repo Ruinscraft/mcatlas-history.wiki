@@ -1,9 +1,32 @@
-Ninjacreeper14 is the current founder and only member of the town St_Helena. St_Helena can be found in the middle of the Atlantic ocean. Fittingly, St_Helena is apart of the Atlantic nation which is run by dogbat and Bunny_Rabbits. Ninjacreeper14 hates living on the mainland because it is filled with disgusting things like trees, mountains, and beautiful landscape. He prefers the calming view of the vast ocean all around him. Ninjacreeper14 also enjoys the privacy and security he feels when he makes his town private. Knowing that no player can simply walk to his town is something that comforts him to this very day.
+uhhhhhhhhhhhhhh....do people even read these?
 
-Ninja originally joined MCAtlas a few days after it's first release. He became the member of a town known as [REDACTED] which is located at the bottom of Greenland on the map. He did some very boring things such as building his own mountain base, breeding turtles, mining gold, and exploring the nether. His fellow town members rarely logged on so Ninja left the server for several months out of boredom. Ninja logged back in to find his entire town raided and his base filled with cobblestone and signs mocking him.
+Hi, I joined Atlas back in July 2019. Then I left for a while and got inactivity kicked. I rejoined in March 2020 for some more epic gaming after quarantine happened. 
 
-Ninjacreeper14 is very excited to be back on the server and has many plans for St_Helena. He has spent the entirety of the spring season and most of summer gathering approximately 16,000 blocks for a map art he is making. Ninja also has plans to convert his town into a PVP arena which promises unadulterated PVP 24/7. He also has many long term goals such as maxing out the Fishing and Alchemy skills in MCMMO. 
+Some epic stuff that I've done? I enjoy the activity of luring unsuspecting players into pvp-towns and killing them. I'm also apart of the Plan. We like to.....murder defenseless children in the end dimension? Sounds about right, praise the plan! I am also a proud member of the Fishing 1000 club including being #1 on the /mctop Fishing leader board. I also once lagged the server by breaking a bunch of double chests full of cobblestone all at once. I brought the tps down to 3.5, a personal record for me! There was lots of tears and baby raging from many players that day. Superiorob approved of my actions :)
 
-Ninja looks forward to what the staff team have planned for the server and cannot wait to meet more people either online or through Discord vc. Feel free to check out his town if you would so desire. Ninjacreeper14 is currently investigating the mysterious occurrence of chickens popping up on his island out of nowhere.
+Ummmm I plan on building a map art of the MCAtlas logo, but I'm extremely lazy and I keep pushing it off.  
 
-p̸̨̢̬̤̖̻͇͓̺̖̥͎̥̺̰̰͈͕̟̭̘̰̥̲̯͉̀̄̋́͐̔̽͘͘̚͜ớ̶̡̨̢̡̨̰̺̫̯̪̱̗̝̻̺̹͙͍̼̺͚̼͎̳̜̪̜͚͚͈͖̖̫̜̜̝̰̹̱̗̞̼̪̞͚͓̝͚́͒̓̑̆̽̋̃̅̃̊̅̂͊̊̓̀͐̍̔̄̈́́̽̀̕͜͝͝͝ģ̷̧̧̨̻̯̥̥͙͍̫͕̳̝̱̪͙͕̜̘̞̭̤͚̖̝̟̱̭̤̟͚̺͓̗̯̪̦͌͌̎͌̀̇̽̌̿̄͛͂̈́͗̈́͐̉́̒̊̽̽̏͂͒̈́͒͒̄̚̚ͅg̴̢̢̨̢̛̙̞̤͇̰͙̳̟͕̰̦̝̪̼͚͈̠̦͎̞͔̼̱̜̭̝͇̉̑̇̓̇͛̈́̇͆̊̃̐̃͊͐̾́̓̒ę̸̡̨̡̞̬̗͔͇̤̣̟̹̥̹͖̬̘̬͈̐̀̍̈́̍r̴̛̼͔͔̗̟̬̳̻̻̝͈̗̣̟̞̩͋̀̂̎̂͐̿̓̏́̓̊̍͛̿͗̔̓͐̓̑̽̎͠ͅṣ̸̛̮̞̫͕͇̘͙̱̰̄̃͂̂͆̿͛͂̾͆̀̇̉̓͊́̃̈́͛̂̀͊͌̾̀̐͆̈́̚͜
+Unfortunately, I will be going a bit inactive for about a month to focus on school and studying for the SAT. This makes me sad because I wanted to apply for staff and keep grinding mcmmo :( Oh well, I'm hoping to be playing a bit more often around October. If I can't get back on when October rolls around then I'll definitely shoot for around December.  
+
+Thanks for reading! If ya want to talk about anything just msg me on Discord @SwedenDuck#9177.
+
+![](C:\Users\willj\Desktop\Old Minecraft Stuff\screenshots\2020-07-21_01.03.11.png)
+Ninja looking sexy at his town, St_Helena. (7/21/20)
+
+![](C:\Users\willj\Desktop\Old Minecraft Stuff\screenshots\2020-07-24_22.54.03.png)
+Ninjacreeper14 standing next to his VERY good friend Ninjacreeper15. (7/24/20)
+
+![](C:\Users\willj\Desktop\Old Minecraft Stuff\screenshots\2020-07-25_00.10.17.png)
+Ninja obtaining Fishing level 1,000 and becoming a cool kid. (7/25/20)
+
+![](C:\Users\willj\Desktop\Old Minecraft Stuff\screenshots\2020-08-19_21.24.55.png)
+Ninja using his epic gaming skills to steal Stalone's dragon egg. (8/8/20)
+
+![](C:\Users\willj\Desktop\Old Minecraft Stuff\screenshots\2020-08-19_22.06.23.png)
+Ninja sneaking into dogbat's bedroom O_O. (8/19/20)
+
+![](C:\Users\willj\Desktop\Old Minecraft Stuff\screenshots\2020-08-20_19.34.33.png)
+Ninja lagging the server and plummeting tps down to 3.5. (8/20/20)
+
+![](C:\Users\willj\Desktop\Old Minecraft Stuff\screenshots\St_Helena.PNG)
+St_Helena as of 8/25/20.
