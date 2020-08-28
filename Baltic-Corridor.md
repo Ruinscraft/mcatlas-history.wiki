@@ -1,5 +1,0 @@
-The Baltic Corridor is a town started on August 11th 2020 by Jengordyn. Its name is derived from its location - in the historical [Polish Baltic Corridor](https://en.wikipedia.org/wiki/Polish_Corridor). It is located on terrirories previously occupied by East Berlin, before its fall. It currently has four citizens. It borders Prague to the West and Southwest and [Warszawa](https://github.com/Ruinscraft/mcatlas-history/wiki/Warszawa) to the Southeast and East.
-
-It was originally called "Korytarz Bałtycki", which is the same name in Polish, but that was changed to its English counterpart shortly after creation due to the server not supporting Polish letters.
-
-The town consists of an unfinished building, serving as the town hall and Jengordyn's house, and a plot with an unfinished building, belonging to a citizen. It also has large fields of farmland. There is also a pathway leading to the city's borders with Prague and Warszawa, as well as trash left by previous builders that is systematically being cleaned up.
