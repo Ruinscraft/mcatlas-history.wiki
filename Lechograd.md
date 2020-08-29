@@ -1,9 +1,11 @@
+##Overview
+
 Lechograd is a town near [Warszawa](https://github.com/Ruinscraft/mcatlas-history/wiki/Warszawa). It consists of nine chunks, eight of which are mined out - some as low as to bedrock level - and surround the Lechograd Tower. The town is the capital of the Lechina Empire. Is ruler is Count POGKPP.
 
 *"Bić kurwy i złodzieji" (beat whores and thieves)* - town motto
 
-The Lechograd Tower is built our of seemingly random blocks, and consists of living spaces which appear to be built without any plan.
-Its citizens call it "Lechite architecture". A [video documenting the insides of the tower](https://www.youtube.com/watch?v=6RP8g0JhwWQ) has been made by the hermit Willtrix of Viennoslava, then a town in Eurasia. It portrayed the insides of the structure alike to a labirynth, only the citizens of which can comfortably navigate in. There appeared to be private chests, enchantment tables, a Nether Portal, unorganied farmland and a roller coaster, as well as tens of signs with vulgar and humorous messages written in Polish. After producing the video, Willtrix and his town joined the Lechina Empire.
+The original Lechograd Tower was built our of seemingly random blocks, and consisted of living spaces which appeared to be built without any plan.
+Its citizens called the style "Lechite architecture". [A video documenting the insides of the tower](https://www.youtube.com/watch?v=6RP8g0JhwWQ) has been made by the hermit Willtrix of Viennoslava, then a town in Eurasia. It portrayed the insides of the structure alike to a labirynth, only the citizens of which could comfortably navigate in. There appeared to be private chests, enchantment tables, a Nether Portal, unorganied farmland and a roller coaster, as well as tens of signs with vulgar and humorous messages written in Polish. After producing the video, Willtrix and his town joined the Lechina Empire.
 
 ![Picture of the Lechograd skyscraper](https://i.imgur.com/UQWD8Oy.png)
 
