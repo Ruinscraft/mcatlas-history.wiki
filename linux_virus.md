@@ -1,1 +1,0 @@
-no seriously im not going to write my entire history on here, i prefer to leave a completely satirical and untrue article here -linux
