@@ -1,4 +1,4 @@
-Adige was a city founded on August 24th 2019 by Adoubs, On July 27th 2020, Adoubs re-founded the city.
+Adige was a city founded on August 24th 2019 by Adoubs. It was refounded on July 27th 2020.
 
 ## Old Adige - (August 24, 2019-February 2020)
 
