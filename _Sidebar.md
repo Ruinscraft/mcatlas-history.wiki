@@ -112,6 +112,7 @@
  * [Caliphate-Arabia Civil War](Caliphate-Arabia-Civil_War)
  * [The Great Rome Raid](The_Great_Rome_Raid)
  * [Dogsday](Dogsday)
+ * [August 2, 2020](August-2,-2020)
 ### Other
 * [The Von Bohema Family](Von-Bohema-Family)
 * [Ink Collection](https://github.com/Ruinscraft/mcatlas-history/wiki/Ink#collection)
