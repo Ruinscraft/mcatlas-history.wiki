@@ -1,4 +1,4 @@
-![The Archives 2020-03-19](https://i.imgur.com/B3jmuTv.png)
+![The Archives 2020-03-19](https://i.imgur.com/s85g8FZ.png)
 
 
 ### Founding
