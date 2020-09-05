@@ -3,4 +3,4 @@
 
 # Post Mortem
 ![](https://i.imgur.com/iovgKtj.png)
-\_\_Jesuss__ currently has a grave and is buried in Ink's _Cave of the Lost_
+\_\_Jesuss__ currently is currently buried in Ink's _Cave of the Lost_
