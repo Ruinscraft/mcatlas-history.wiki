@@ -76,7 +76,7 @@
  * [Jeffster1235](Jeffster1235)
  * [kamiheartlemon](kamiheartlemon)
  * [Kittyt](Kittyt)
- * [linux_virus](linux_virus)
+ * [linux_virus](linux-virus)
  * [Loxures](Loxures)
  * [Malyesa](Malyesa)
  * [MellowJelloh](MellowJelloh)
