@@ -118,5 +118,5 @@
 * [Ink Collection](https://github.com/Ruinscraft/mcatlas-history/wiki/Ink#collection)
 * [E-Bruh](E-Bruh)
 * [Tyranny](Tyranny)
-* [Center Party of Eurasia](Center-Party-of-Eurasia)
+* [Centre Party of Eurasia](Centre-Party-of-Eurasia)
 * [moust4che2's Final Adress](https://github.com/Ruinscraft/mcatlas-history/wiki/moust4che2's-Final-Address)
