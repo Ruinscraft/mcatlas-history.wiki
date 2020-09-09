@@ -41,7 +41,7 @@
  * [Ur](Ur)
  * [Vienna](Vienna)
  * [Wabaskang](Wabaskang)
- * [Warszawa](Warszawa)
+ * [Warszawa(w.i.p)](Warszawa)
  * [Soniaville](Soniaville)
 ### Nations
  * [Aotearoa](Aotearoa)
