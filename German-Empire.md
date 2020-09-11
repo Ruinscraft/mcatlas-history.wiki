@@ -7,4 +7,4 @@ On March 25, 2020, [Prussia](Prussia) (owned by Naltz113) reformed the German Em
 
 ### **The Final Order** (May 14th, 2020 - July 15th 2020)
 The Final German Empire - eventually renamed "Imperium of the Boys" - was created by Crowblers soon after the fall of the second empire. It quickly rose from Land status to Imperium status, shortly boasting over 150 members. Eventually, with the banning of [superiorob](superiorob), the group started to die down. As Crowblers knew he could not get Belgium back, he decided to leave, disbanding the Empire and uniting with the Eternal Eurasia, marking the last ever German Empire.
-The only remnants of the Empire, The Former German Towns Region of Eurasia and the German party have been changed to British due to the request by their citizens.
+The only remnants of the Empire, The Former German Towns Region of Eurasia and the German party have been changed to British due to their location mostly in the British Isles.
