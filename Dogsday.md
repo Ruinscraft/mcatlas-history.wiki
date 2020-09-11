@@ -1,1 +1,0 @@
-Dogsday was an event on August 28th 2020 where multiple spawner towns owned by dogbat's alt accounts rapidly fell, most notably Paris and [Berlin](Berlin). dogbat was banned for using mass alternate accounts earlier that day, after being exposed by Hotlinecorp.
