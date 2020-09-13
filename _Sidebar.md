@@ -14,7 +14,7 @@
  * [Bruh](Bruh)
  * [Brussels](Brussels)
  * [Chiloe](Chiloe)
- * [Eastlik Heaven](Eastlik_Haven)
+ * [Eastlik Heaven](Eastlik Haven)
  * [Forks](Forks)
  * [Fresno](Fresno)
  * [Gdynia](Gdynia)
