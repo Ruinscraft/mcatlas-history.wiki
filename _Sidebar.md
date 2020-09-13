@@ -19,7 +19,7 @@
  * [Fresno](Fresno)
  * [Gdynia](Gdynia)
  * [Graecia](Graecia)
- * [Guyane Francaise](Guyane_Francaise)
+ * [Guyane Francaise](Guyane-Francaise)
  * [Ink](Ink)
  * [Jakarta](Jakarta)
  * [Kristiania](Kristiania)
