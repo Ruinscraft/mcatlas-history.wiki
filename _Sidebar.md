@@ -35,6 +35,7 @@
  * [Samoa](Samoa)
  * [Shamrock](Shamrock)
  * [Shurino](Shurino)
+ * [Soniaville](Soniaville)
  * [Southfield](Southfield)
  * [Tatooine](Tatooine)
  * [Tianjing](Tianjing)
@@ -42,7 +43,6 @@
  * [Vienna](Vienna)
  * [Wabaskang](Wabaskang)
  * [Warszawa(w.i.p)](Warszawa)
- * [Soniaville](Soniaville)
 ### Nations
  * [Aotearoa](Aotearoa)
  * [A.S.A](A.S.A)
