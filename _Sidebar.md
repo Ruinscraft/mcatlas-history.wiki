@@ -26,7 +26,7 @@
  * [Lechograd](Lechograd)
  * [Mecca](Mecca)
  * [Palestine](Palestine)
- * [Platano Power](Platano_Power)
+ * [Platano Power](Platano-Power)
  * [Poopy Droopy](Poopy-Droopy)
  * [Porreria D.C.](Porreria_D.C.)
  * [Prussia](Prussia)
