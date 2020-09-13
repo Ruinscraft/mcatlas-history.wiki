@@ -44,6 +44,7 @@
  * [Vienna](Vienna)
  * [Wabaskang](Wabaskang)
  * [Warszawa(w.i.p)](Warszawa)
+ * [Yagoua](Yagoua)
 ### Nations
  * [Aotearoa](Aotearoa)
  * [A.S.A](A.S.A)
