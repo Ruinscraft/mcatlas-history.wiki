@@ -107,7 +107,7 @@
  * [The 1st Battle of Parnaiba](The-1st-Battle-of-Parnaiba)
  * [Battle of Kolaka](Battle-of-Kolaka)
  * [The Graecia Raid](The-Graecia-Raid)
- * [E Day](E-Day)
+ * [E-Day](E-Day)
  * [The Great Betrayal](The-Great-Betrayal)
  * [Caliphate-Arabia Civil War](Caliphate-Arabia-Civil_War)
  * [The Great Rome Raid](The-Great-Rome-Raid)
