@@ -2,6 +2,10 @@
 
 -german empire (top priority)
 
+-eurasia - history
+
+-warszawa
+
 -caliphate
 
 # Write
