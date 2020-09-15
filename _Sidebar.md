@@ -43,7 +43,7 @@
  * [Ur](Ur)
  * [Vienna](Vienna)
  * [Wabaskang](Wabaskang)
- * [Warszawa(w.i.p)](Warszawa)
+ * [Warszawa](Warszawa)
  * [Yagoua](Yagoua)
 ### Nations
  * [Aotearoa](Aotearoa)
