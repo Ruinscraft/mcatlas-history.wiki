@@ -49,6 +49,7 @@
  * [Aotearoa](Aotearoa)
  * [A.S.A](A.S.A)
  * [Caliphate](Caliphate)
+ * [Columbia](Columbia)
  * [Eurasia](Eurasia)
  * [German Empire](German-Empire)
  * [Idaho](Idaho)
