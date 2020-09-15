@@ -1,7 +1,7 @@
 # [MCAtlas History](Home)
 ### [Main Wiki](https://github.com/Ruinscraft/mcatlas-wiki/wiki)
 ### [Main Timeline](Timeline)
-[Pages which need to be made](Pages-that-need-to-be-made]
+[Pages which need to be made](Pages-which-need-to-be-made]
 ### Towns
  * [Abuja](Abuja)
  * [Adige](Adige)
