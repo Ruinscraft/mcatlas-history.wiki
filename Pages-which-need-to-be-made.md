@@ -1,6 +1,6 @@
 # Rewrite
 
--rewrite german empire!!!!!!!!!!!!
+-german empire (top priority)
 
 -caliphate
 
