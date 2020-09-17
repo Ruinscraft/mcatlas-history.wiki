@@ -6,14 +6,6 @@
 
 -warszawa
 
--holstein
-
--kyiv
-
--iberia
-
--porto
-
 -caliphate
 
 -southfield
@@ -21,6 +13,16 @@
 -pomerian [sic]
 
 # Write
+
+towns:
+
+-holstein
+
+-kyiv
+
+-iberia
+
+-porto
 
 nations:
 
