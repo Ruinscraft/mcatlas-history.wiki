@@ -26,6 +26,8 @@ towns:
 
 -kyiv
 
+-kosovo
+
 -iberia
 
 -porto
