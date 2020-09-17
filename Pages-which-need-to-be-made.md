@@ -16,6 +16,8 @@
 
 towns:
 
+-oil
+
 -tulcea
 
 -stalone
