@@ -1,3 +1,5 @@
+German Empire is the name of multiple nations that existed in the history of McAtlas.
+
 ### **The First Empire** (Sept 14th, 2019 - February 20th, 2020)
 The German Empire was made in November and created by [moust4che2](moust4che2). It quickly became the #1 nation, a streak it maintained for 4 months, reaching a high of up to 600 people. Its spot in #1 was taken by Canada, now the United States. The capital of Germany was [Berlin](Berlin) with other towns including [Saxony](goyya), [Prussia](Prussia), [Rome](Rome), [Auschwitz](Auschwitz), and more. It is still to this day the biggest nation to ever have existed.
 It collapsed on February 20th, 2020. A day before the collapse, moust4che2 gave a [final speech](https://github.com/Ruinscraft/mcatlas-history/wiki/moust4che2's-Final-Address).
