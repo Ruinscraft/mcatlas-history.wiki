@@ -10,9 +10,9 @@ Italia was created on February 19 by Malyesa. Shortly after creation, it became 
 
 _April 12th_
 
-On April 12th, the nation of Italia went through many changes. In the morning, Doggerland's Prague and Malyesa's Rome decided to join a rival nation - the Ottoman Empire. During the day Malyesa decided to disband the nation to merge it with the Ottomans. This idea angered many citizens, who decided to revolt, marking the beginning of the Italian Civil War.
+On April 12th, Doggerland's Prague and Malyesa's Rome decided to join a rival nation - the Ottoman Empire. Malyesa decided to disband Italia and merge it with the Ottomans. This idea angered many citizens, who decided to revolt, marking the beginning of the Italian Civil War.
 
-In an effort to save Italia from the Ottomans, Emperor Soverhs, Pope k0rnel and Ilagwithshaders performed a coup d'etat, which set Soverhs as head of Italia and k0rnel and Ilag as CoKings. They overthrew the Italian throne and threw Rome and Prague out of the nation. The decision hurt the nation, as its population depleted from 260 people to 80. After the Ottomans fell, Malyesa returned to Italia, retaking her throne and setting Rome as the capital once again, although Prague never returned to the nation.
+In an effort to prevent merging, Emperor Soverhs, Pope k0rnel and Ilagwithshaders performed a coup d'etat, which set Soverhs as head of Italia and k0rnel and Ilag as CoKings. They overthrew the Italian throne and threw Rome and Prague out of the nation. The decision hurt the nation, as its population fell from 260 people to 80. After the Ottomans fell, Malyesa returned to Italia, retaking her throne and setting Rome as the capital once again, although Prague never returned to the nation.
 
 _April 14th_
 
