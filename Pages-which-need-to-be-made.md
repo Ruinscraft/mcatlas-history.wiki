@@ -10,8 +10,6 @@
 
 -southfield
 
--pomerian [sic]
-
 # Write
 
 towns:
@@ -27,6 +25,8 @@ towns:
 -kyiv
 
 -kosovo
+
+-pomerian [sic]
 
 -iberia
 
