@@ -10,6 +10,8 @@
 
 -southfield
 
+-pomerian [sic]
+
 # Write
 
 nations:
