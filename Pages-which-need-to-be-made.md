@@ -16,6 +16,8 @@
 
 towns:
 
+-stalone
+
 -holstein
 
 -kyiv
