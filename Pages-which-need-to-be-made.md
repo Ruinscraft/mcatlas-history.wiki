@@ -85,5 +85,3 @@ nations:
 -british empire
 
 -land down under
-
--grosdeutschland
