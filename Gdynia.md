@@ -7,5 +7,5 @@ The town consists of an unfinished building, serving as the town hall and Jengor
 ***
 **History**
 
-It was originally called "Korytarz Bałtycki", with the name derived from its location - in the historical [Polish Baltic Corridor](https://en.wikipedia.org/wiki/Polish_Corridor). That name was changed to its English counterpart (Baltic Corridor) shortly after creation due to the server not supporting Polish letters, and then changed again - to Gdynia - on August 28th 2020.
+It was originally called "Korytarz Bałtycki", with the name derived from its location - in the historical [Polish Baltic Corridor](https://en.wikipedia.org/wiki/Polish_Corridor). That name was changed to its English counterpart (Baltic Corridor) shortly after creation due to the server not supporting Polish letters, and then changed again - to Gdynia - on August 28th 2020. In the following days, it expanded to cover most of the territory left unclaimed between Prague and Warszawa.
 ***
