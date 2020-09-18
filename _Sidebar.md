@@ -23,6 +23,7 @@
  * [Ink](Ink)
  * [Jakarta](Jakarta)
  * [Kristiania](Kristiania)
+ * [Kyiv](Kyiv)
  * [Lechograd](Lechograd)
  * [Mecca](Mecca)
  * [Palestine](Palestine)
