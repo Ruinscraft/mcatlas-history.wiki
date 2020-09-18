@@ -3,7 +3,7 @@ _“I was only an aspiring Dictator, never a real Dictator”_ -  Augusto Pinoch
 ***
 # Overview
 
-**Columbia** is the most recent nation to come from Rapture out of a long strand of nations split into separate eras within McAtlas history. Technically, the second oldest nation in the Americas to still be existing, right behind California. This nation and all before it were founded by Mobcontroll. To some, he is an Eternal Dictator, the Benevolent ruler, founder of the Mcatlas Theory of Economics. To others, he is a friend. 
+**Columbia** is the most recent nation to come from [Rapture](Rapture) out of a long strand of nations split into separate eras within McAtlas history. Technically, it is the second oldest nation in the Americas to still exist, right behind California. This nation and all before it were founded by [Mobcontrol](Mobcontrol). To some, he is an Eternal Dictator, the Benevolent ruler, founder of the Mcatlas Theory of Economics. To others, he is a friend. 
 ***
 # History
 
