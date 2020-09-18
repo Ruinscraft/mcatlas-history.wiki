@@ -45,8 +45,6 @@ nations:
 
 -mughal
 
--hre
-
 -japan
 
 -atlantic
