@@ -13,5 +13,5 @@ Kyiv fought a war against Stalone.
 ***
 # Colonies
 
-Kyiv has many colonies, including ones in the Atlantic (pretty thicc), Latvia (large), the Mediterranean (large),  Turkey (small), Algeria (small), Egypt (small) and Belarus (small).
+Kyiv has many colonies, including ones in the Atlantic (pretty thicc), Latvia (large), the Mediterranean (large), Turkey (small), Algeria (small), Egypt (small) and Belarus (small).
 ***
