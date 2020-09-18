@@ -1,6 +1,6 @@
 ***
 # Overview
-Lechograd is a town near [Warszawa](Warszawa). It consists of nine chunks, eight of which are mined out - some as low as to bedrock level - and surround Lechograd proper, or the Lechograd Tower. The town is the capital of the Lechina Empire. Its ruler is Count POGKPP.
+**Lechograd** is a town near [Warszawa](Warszawa). It consists of nine chunks, eight of which are mined out - some as low as to bedrock level - and surround Lechograd proper, or the Lechograd Tower. The town is the capital of the Lechina Empire. Its ruler is Count POGKPP.
 
 *"Bić kurwy i złodzieji" (beat whores and thieves)* - town motto
 
@@ -14,5 +14,5 @@ On August 28th, a chunk error caused the Lechograd Tower to disappear. Many peop
 
 ***
 # International relations
-Residents of Warszawa often have unpleasant past experiences with the town. [kamiheartlemon](kamiheartlemon), the king of Eurasia and Warszawa, is quoted saying "i wish it was just demolished i hate that town" regarding Lechograd in Willtrix's video.
+Residents of Warszawa often have unpleasant past experiences with the town. [kamiheartlemon](kamiheartlemon), the king of Eurasia and Warszawa, is quoted saying "i wish it was just demolished i hate that town" regarding Lechograd in Willtrix's video. In the past, multiple sieges have been carried out on Lechograd.
 ***
