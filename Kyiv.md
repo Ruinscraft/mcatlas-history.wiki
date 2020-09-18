@@ -3,6 +3,7 @@
 
 Kyiv is an imperial city located on the border of Ukraine and Belarus. It was started by Daffyhat in August 2020 and joined [Eurasia](Eurasia) about two weeks after creation. It is currently at its peak population-wise, at 52 people. It has multiple colonies in various countries.
 
+_"The new imperial domain of kyiv will lead this city to greatness"_ - town motto
 ***
 # Important events
 
