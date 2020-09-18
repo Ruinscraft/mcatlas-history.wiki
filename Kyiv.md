@@ -13,5 +13,5 @@ The villager genocide in Kyiv was the starting point of the Interterrum-Brazil w
 ***
 # Colonies
 
-Kyiv has many colonies, including ones in Latvia (large), the Mediterranean (large), Turkey (small), Algeria (small) and Belarus (small).
+Kyiv has many colonies, including ones in Latvia (large), the Mediterranean (large), Turkey (small), Algeria (small), Egypt (small) and Belarus (small).
 ***
