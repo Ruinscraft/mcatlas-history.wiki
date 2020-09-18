@@ -22,8 +22,6 @@ towns:
 
 -holstein
 
--kyiv
-
 -kosovo
 
 -pomerian [sic]
