@@ -8,7 +8,7 @@ _"The new imperial domain of kyiv[sic] will lead this city to greatness"_ - town
 ***
 # Important events
 
-The villager genocide in Kyiv was the starting point of the Interterrum-Brazil war. Kyiv also fought a war against Stalone.
+Kyiv fought a war against Stalone.
 
 ***
 # Colonies
