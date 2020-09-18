@@ -71,3 +71,4 @@ Reformation, Corporatization, Unity
 * Government Type: Representative Republic / Corporate Federation / Conglomerate
 * Anthem: Hail Columbia
 * States Involved: wip
+***
