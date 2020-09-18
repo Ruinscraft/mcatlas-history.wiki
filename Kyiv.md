@@ -12,4 +12,4 @@ The villager genocide in Kyiv was the starting point of the Interterrum-Brazil w
 ***
 # Colonies
 
-Kyiv has many colonioneswith the closest ones being in Latvia (largel and Belarus (small).
+Kyiv has many colonioneswith the closest ones being in Latvia (large) and Belarus (small).
