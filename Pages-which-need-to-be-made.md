@@ -1,3 +1,5 @@
+this page includes a list of pages that need to be made or remade. if you know anything about these, feel free to help!
+
 # Rewrite
 
 -german empire (top priority)
