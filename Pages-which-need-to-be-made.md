@@ -22,9 +22,15 @@ Peeps:
 
 towns:
 
+-paris
+
 -wessex
 
 -oil
+
+-leningrad
+
+-everyland
 
 -tulcea
 
