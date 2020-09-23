@@ -1,7 +1,7 @@
 ***
 **Overview**
 
-The Roman Republic (not to be confused with Holy Roman Empire and Roman Empire) is a nation created as a result of the Italian Civil War. It is ruled by [Empress Malyesa](Malyesa), serving as the nations head, and [Emperor Soverhs](Soverhs) as CoKing, who helps with the country and day to day decisions. Under them are the Pope and the Senate who also help propose ideas and religious opinions for the nation. Its capital is [Rome](Rome).
+The Roman Republic (not to be confused with [Holy Roman Empire](Holy-Roman-Empire) and Roman Empire) is a nation created as a result of the Italian Civil War. It is ruled by [Empress Malyesa](Malyesa), serving as the nations head, and [Emperor Soverhs](Soverhs) as CoKing, who helps with the country and day to day decisions. Under them are the Pope and the Senate who also help propose ideas and religious opinions for the nation. Its capital is [Rome](Rome).
 ***
 
 **History**
