@@ -107,8 +107,8 @@
  * [xXBeniXxCRAFT](xXBeniXxCRAFT)
  * [ZavidLife](ZavidLife)<br/> 
 ### Events
- * [German-Polish War](German-Polish_War)
  * [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event)
+ * [German-Polish War](German-Polish-War)
  * [The 1st Battle of Parnaiba](The-1st-Battle-of-Parnaiba)
  * [Battle of Kolaka](Battle-of-Kolaka)
  * [The Graecia Raid](The-Graecia-Raid)
