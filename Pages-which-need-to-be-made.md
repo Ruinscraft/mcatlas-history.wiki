@@ -4,9 +4,7 @@ this page includes a dynamic list of pages that need to be made or remade. if yo
 
 -german empire (top priority)
 
--eurasia - history
-
--warszawa
+-eurasia (high priority)
 
 -caliphate
 
@@ -28,7 +26,7 @@ towns:
 
 -tulcea
 
--stalone
+-stalone (high priority)
 
 -holstein
 
