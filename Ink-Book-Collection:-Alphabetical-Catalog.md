@@ -2,12 +2,12 @@
 
 ###  **A** 
  * [a](Written-Book%3A-a)
- * [a short history](Written-Book:-a-short-history)
+ * [a short history](Written-Book%3A-a-short-history)
  * [A criticism](Written-Book%3A-A-criticism)
  * [A Guide To Trees](Written-Book%3A-A-Guide-To-Trees)
- * [Abdication](Written-Book:-Abdication)
+ * [Abdication](Written-Book%3A-Abdication)
  * [African Expe.](Written-Book%3A-African-Expe.)
- * [AGodsRetribution](Written-Book:-AGodsRetribution)
+ * [AGodsRetribution](Written-Book%3A-AGodsRetribution)
  * Albitr
  * [Antifa Gay.](Written-Book%3A-Antifa-Gay.)
  * [Anarchism](Written-Book%3A-Anarchism)
@@ -30,14 +30,14 @@
  * brazil sucks ow
  * Brief Reply
 ### **C** 
- * [Cape in a box](Written-Book:-Cape-in-a-box)
- * [Celtic Tales #1](Written-Book:-Celtic-Tales-%231)
- * [Centrus Imperius](Written-Book:-Centrus-Imperius)
- * [Citizen Papers](Written-Book:-Citizen-Papers)
+ * [Cape in a box](Written-Book%3A-Cape-in-a-box)
+ * [Celtic Tales #1](Written-Book%3A-Celtic-Tales-%231)
+ * [Centrus Imperius](Written-Book%3A-Centrus-Imperius)
+ * [Citizen Papers](Written-Book%3A-Citizen-Papers)
  * Clue #1
- * [CPH's History 1](Written-Book:-CPH's-History-1)
+ * [CPH's History 1](Written-Book%3A-CPH's-History-1)
  * Crumbling
- * [Cum Zone](Written-Book:-Cum-Zone)
+ * [Cum Zone](Written-Book%3A-Cum-Zone)
 ### **D** 
  * Daily Script. #2
  * Daily Tablet #1
@@ -118,9 +118,9 @@
  * Lechograd look:2
  * _Longo Ostrova Rulebook_
  * Lord Ricardo
- * [Lusty Argonian](Written-Book:-Lusty-Argonian)
+ * [Lusty Argonian](Written-Book%3A-Lusty-Argonian)
 ### **M** 
- * [Marseille Starts](Written-Book:-Marseille-Starts)
+ * [Marseille Starts](Written-Book%3A-Marseille-Starts)
  * MDA Ratification (1)
  * MDA Ratification (2)
  * Meepis147 menu
