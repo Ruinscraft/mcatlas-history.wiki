@@ -1,4 +1,4 @@
-this page includes a dynamic list of pages that need to be made or remade. if you know anything about these, feel free to help! if you notice a page is outdated or missing, add it to this list!
+this page includes a dynamic list of pages that need to be made or remade. if you know anything about these, feel free to help! if you notice a page is outdated or missing, add it to this list! once it's completed, feel free to remove it.
 
 # Rewrite
 
