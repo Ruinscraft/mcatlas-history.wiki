@@ -2,12 +2,12 @@
 
 ###  **A** 
  * [a](Written-Book%3A-a)
- * a short history
+ * [a short history](Written-Book:-a-short-history)
  * [A criticism](Written-Book%3A-A-criticism)
  * [A Guide To Trees](Written-Book%3A-A-Guide-To-Trees)
- * Abdication
+ * [Abdication](Written-Book:-Abdication)
  * [African Expe.](Written-Book%3A-African-Expe.)
- * AGodsRetribution
+ * [AGodsRetribution](Written-Book:-AGodsRetribution)
  * Albitr
  * [Antifa Gay.](Written-Book%3A-Antifa-Gay.)
  * [Anarchism](Written-Book%3A-Anarchism)
@@ -30,14 +30,14 @@
  * brazil sucks ow
  * Brief Reply
 ### **C** 
- * Cape in a box
- * Celtic Tales #1
- * Centrus Imperius
- * Citizen Papers
+ * [Cape in a box](Written-Book:-Cape-in-a-box)
+ * [Celtic Tales #1](Written-Book:-Celtic-Tales-%231)
+ * [Centrus Imperius](Written-Book:-Centrus-Imperius)
+ * [Citizen Papers](Written-Book:-Citizen-Papers)
  * Clue #1
- * CPH's History 1
+ * [CPH's History 1](Written-Book:-CPH's-History-1)
  * Crumbling
- * Cum Zone
+ * [Cum Zone](Written-Book:-Cum-Zone)
 ### **D** 
  * Daily Script. #2
  * Daily Tablet #1
@@ -118,9 +118,9 @@
  * Lechograd look:2
  * _Longo Ostrova Rulebook_
  * Lord Ricardo
- * Lusty Argonian
+ * [Lusty Argonian](Written-Book:-Lusty-Argonian)
 ### **M** 
- * Marseille Starts
+ * [Marseille Starts](Written-Book:-Marseille-Starts)
  * MDA Ratification (1)
  * MDA Ratification (2)
  * Meepis147 menu
