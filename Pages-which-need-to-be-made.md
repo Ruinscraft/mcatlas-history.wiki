@@ -40,6 +40,8 @@ towns:
 
 nations:
 
+-ussr
+
 -africa
 
 -pan-asia
