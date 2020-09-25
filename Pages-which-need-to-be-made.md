@@ -111,3 +111,7 @@ nations:
 -british empire
 
 -land down under
+
+Events:
+
+-chunk corruptions (the two at lechograd and the two at wabaskang)
