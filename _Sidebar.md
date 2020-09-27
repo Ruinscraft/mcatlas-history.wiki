@@ -66,6 +66,7 @@
  * [Taiping](Taiping)
  * [Terra Australis](Terra-Australis)
  * [United States](United-States)
+ * [USSR](USSR)
 ### Players
  * [\_\_Jesuss__](__Jesuss__)
  * [catatonicgold372](catatonicgold372)
