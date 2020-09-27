@@ -51,7 +51,7 @@
  * [A.S.A](A.S.A)
  * [Caliphate](Caliphate)
  * [Columbia](Columbia)
- * [Eurasia](Eurasia)
+ * [Eternal Eurasia](Eternal-Eurasia)
  * [German Empire](German-Empire)
  * [Holy Roman Empire](Holy-Roman-Empire)
  * [Idaho](Idaho)
