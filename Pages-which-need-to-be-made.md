@@ -42,8 +42,6 @@ towns:
 
 nations:
 
--ussr
-
 -africa
 
 -pan-asia
@@ -69,8 +67,6 @@ nations:
 -liao
 
 -marathas
-
--lechina empire
 
 -wakanda
 
