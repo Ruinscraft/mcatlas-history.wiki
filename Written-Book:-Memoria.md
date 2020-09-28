@@ -1,9 +1,13 @@
 ### Foreword
 >Throughout my playtime, I have written many logs and texts giving insight into my character and history.
 In my early months during the founding of Ink, I created my first journal, which was intended to serve as full documentation for my time. 
+
 Unfortunately, as that original journal wore out its use, and as I continue to write my journals now, I have realised that they show the full summation of my history and beliefs. 
+
 As such, I have taken it upon myself to write this. 
+
 You may consider this to be an autobiography of sorts, my completed history as I have viewed it. 
+
 My emotions, actions, and reality, scribed onto page. So now, Reader, I welcome you to my story.
 
 ### Acknowledgments
