@@ -1,5 +1,5 @@
 ### Foreword
-Throughout my playtime, I have written many logs and texts giving insight into my character and history.
+>Throughout my playtime, I have written many logs and texts giving insight into my character and history.
 In my early months during the founding of Ink, I created my first journal, which was intended to serve as full documentation for my time. 
 Unfortunately, as that original journal wore out its use, and as I continue to write my journals now, I have realised that they show the full summation of my history and beliefs. 
 As such, I have taken it upon myself to write this. 
