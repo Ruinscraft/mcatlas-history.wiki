@@ -76,8 +76,6 @@ nations:
 
 -france
 
--philipenes [sic]
-
 -republic of ice
 
 -sumer
