@@ -196,4 +196,4 @@
 
 **Sep 8th** Dogbat is banned for alting.
 
-**Sep 29th** Prague falls.
+**Sep 29th** Prague falls. A part of its territories is claimed by Gdynia.
