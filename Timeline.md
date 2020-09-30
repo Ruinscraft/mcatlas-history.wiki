@@ -1,226 +1,199 @@
 ## July 2019
 
-**July 1st:** The server is opened! The first few towns are made ([Fresno](Fresno), [Jeju_Island](Jeju_Island), Draeyae).
+**Jul 1st** The server is opened! The first few towns are made ([Fresno](Fresno), [Jeju_Island](Jeju_Island), Draeyae).
 
-**July 2nd:** The first nation is made: JGodinez009, leader of Sacramento, creates California! [Pyongyang](Pyongyang) and [Korea](Korea) are founded. Tokyo and Japan are founded. [Eldia](Eldia), and its nation Ivoire, are founded by Dubnium. Cairo is founded by [MrGalaxy_](MrGalaxy_).
+**Jul 2nd** The first nation is made: JGodinez009, leader of Sacramento, creates California! [Pyongyang](Pyongyang) and [Korea](Korea) are founded. Tokyo and Japan are founded. [Eldia](Eldia), and its nation Ivoire, are founded by Dubnium. Cairo is founded by [MrGalaxy_](MrGalaxy_).
 
-**July 3rd:** [China](China) is founded by CaptainOfTheSeas. Vienna is founded by [SpektrSoyuz](SpektrSoyuz).
+**Jul 3rd** [China](China) is founded by CaptainOfTheSeas. Vienna is founded by [SpektrSoyuz](SpektrSoyuz). Arstotzka was founded by Bwahh, Krazykrow, and another member in mid Russia.
 
-**July 3rd:** Arstotzka was founded by Bwahh, Krazykrow, and another member in mid russia.
+**Jul 4th** Ivoire emerges as the top nation, with Eldia also growing in population.
 
-**July 4th:** Ivoire emerges as the top nation, with Eldia also growing in population.
+**Jul 5th** Osterreich is founded and becomes the top nation, holding that position for two days.
 
-**July 5th:** Osterreich is founded and becomes the top nation, holding that position for two days.
+**Jul 8th** [Antioch](Antioch) is founded.
 
-**July 8th:** [Antioch](Antioch) is founded.
+**Jul 9th** Eldia hits its peak population, with 37 players.
 
-**July 9th:** Eldia hits its peak population, with 37 players.
+**Mid July** The first nation of [Europa](Europa) is founded by Abraxis_97 and [mijo6000](mijo6000) and grows rapidly, passing Eldia. The capital of California is moved to Fresno.
 
-**Mid July:** The first nation of [Europa](Europa) is founded by Abraxis_97 and [mijo6000](mijo6000) and grows rapidly, passing Eldia. The capital of California is moved to Fresno.
+**Jul 19th** Europa hits its peak population of 191 players.
 
-**July 19th:** Europa hits its peak population of 191 players.
+**Late July** The first iteration of The [United States](United_States) is founded by Dastronaut. UgandianCity is founded and slowly gains players.
 
-**Late July:** The first iteration of The [United States](United_States) is founded by Dastronaut. UgandianCity is founded and slowly gains players.
+**Jul 20th - 28th** The United federation of Towns was founded, and being the first successful peace organization in the server.
 
-**July 20-28th:** The United federation of Towns was founded, and being the first successful peace organization in the server.
+**Jul 21st?** The first major PVP conflict on the server occurs. The [Battle of Kolaka](Battle-of-Kolaka) was fought due to Fouet being AFK in their town, provoking the town members to kill them, and Fouet losing their items. Fouet calls upon their allies, such as BubbleBoi21 (RamenBoy21), and intense fighting occurs afterward, for about 10-40 minutes. Fouet and their allies win this conflict, and even get better items from looting.
 
-**July 21st?** The first major PVP conflict on the server occurs. The [Battle of Kolaka](Battle-of-Kolaka) was fought due to Fouet being AFK in their town, provoking the town members to kill them, and Fouet losing their items. Fouet calls upon their allies, such as BubbleBoi21 (RamenBoy21), and intense fighting occurs afterward, for about 10-40 minutes. Fouet and their allies win this conflict, and even get better items from looting.
+**Jul 23rd** [Wabaskang](Wabaskang), known at this time as Timmins, is founded.
 
-**July 23rd** [Wabaskang](Wabaskang), known at this time as Timmins, is founded
+**Jul 24th** [Ur](Ur) is founded.
 
-**July 24th:** [Ur](Ur) is founded.
+**Jul 25th** [United States](United_States) quickly rises to overtake the decreasing in population Europa.
 
-**July 25th:** [United States](United_States) quickly rises to overtake the decreasing in population Europa.
+**Jul 29th** [Samoa](Samoa) is founded by [MellowJelloh](MellowJelloh).
 
-**July 29th:** [Samoa](Samoa) is founded by [MellowJelloh](MellowJelloh).
-
-**July 31st:** The first company (Rapture) is founded by Mobcontroll and Henrygord.
+**Jul 31st** The first company (Rapture) is founded by Mobcontroll and Henrygord.
 
 ## August 2019
 
-**Early Aug:** The first nation of [Canada](Canada) is founded by Hightech_Caveman.
+**Early August** The first nation of [Canada](Canada) is founded by Hightech_Caveman.
 
-**Aug 2nd:** China overtakes United States as the largest nation.
+**Aug 2nd** China overtakes United States as the largest nation.
 
-**Aug 6th:** Canada quickly takes towns from United States to become the largest nation, overtaking China.
+**Aug 6th** Canada quickly takes towns from United States to become the largest nation, overtaking China.
 
-**Aug 11th:** [Rome](Rome) is founded by bottlecqp.
+**Aug 11th** [Rome](Rome) is founded by bottlecqp.
 
 ## September 2019
 
-**Sep 1st:** Canada hits its peak of 352 players.
+**Sep 1st** Canada hits its peak of 352 players.
 
-**Sep 2nd:** UgandianCity becomes the first town to hit 100 players.
+**Sep 2nd** UgandianCity becomes the first town to hit 100 players. Many towns suddenly leave Canada, creating the new nation of Cascadia.
 
-**Sep 2nd:** Many towns suddenly leave Canada, creating the new nation of Cascadia.
+**Sep 6th** Canada falls! Many former Canadian towns create the NAU, taking away towns from Cascadia.
 
-**Sep 6th:** Canada falls! Many former Canadian towns create the NAU, taking away towns from Cascadia.
+**Sep 7th** United States, still led by Dastronaut, grows again to become #1.
 
-**Sep 7th:** United States, still led by Dastronaut, grows again to become #1.
+**Mid September** [Eureka](Eureka), part of California, becomes the largest town. The great raid of MCAtlas happens, the culprit being none other than geographiaxyz.
 
-**Mid Sep:** [Eureka](Eureka), part of California, becomes the largest town.
+**Sep 14th** [Berlin](Berlin) is founded by [moust4che2](moust4che2), and with it, the [German Empire](German_Empire).
 
-**Mid Sep:** The great raid of MCAtlas happens the culprit being none other than geographiaxyz.
-
-**Sep 14th:** [Berlin](Berlin) is founded by [moust4che2](moust4che2), and with it, the [German Empire](German_Empire).
-
-**Sep 18th:** NAU becomes the largest nation, taking away towns from United States, and hits its peak at 236 players.
+**Sep 18th** NAU becomes the largest nation, taking away towns from United States, and hits its peak at 236 players.
 
 ## October 2019
 
-**Oct 1st:** California becomes the largest nation due to Eureka growth.
+**Oct 1st** California becomes the largest nation due to Eureka growth.
 
-**Oct 5th:** Eureka is sabotaged and crumbles, leading to NAU being the top nation again. Forks becomes the largest town.
+**Oct 5th** Eureka is sabotaged and crumbles, leading to NAU being the top nation again. Forks becomes the largest town.
 
-**Oct 9th:** [Europa](Europa) emerges again, led again by Abraxis_97, becoming the top nation.
+**Oct 9th** [Europa](Europa) emerges again, led again by Abraxis_97, becoming the top nation.
 
-**Oct 14th:** Europa hits its peak of 156 players.
+**Oct 14th** Europa hits its peak of 156 players.
 
-**Oct 22nd:** The [German Empire](German_Empire) quickly grows as Europa falls again, becoming the top nation. They will maintain this position until February 2020.
+**Oct 22nd** The [German Empire](German_Empire) quickly grows as Europa falls again, becoming the top nation. They will maintain this position until February 2020.
 
-**Oct 23rd:** Arstotzka has fallen due to inactivity in the town, and the United Federation of Towns was canceled shortly after. 
+**Oct 23rd** Arstotzka has fallen due to inactivity in the town, and the United Federation of Towns was canceled shortly after. 
 
-**Oct 29th:** Crete (Cyrenaica) is found by, [Loxures](Loxures) as a colony from the German Empire.
+**Oct 29th** Crete (Cyrenaica) is found by, [Loxures](Loxures) as a colony from the German Empire.
 
 ## November 2019
 
-**Early Nov:** New_Eureka is founded where Eureka was by GameGuy2008, becoming one of the top towns.
+**Early November** New_Eureka is founded where Eureka was by GameGuy2008, becoming one of the top towns.
 
-**Mid Nov:** Crete (Cyrenaica) becomes the first town in all of Mcatlas history to have lands in three continents ( Africa, Asia, and Europe ).
+**Mid November** Crete (Cyrenaica) becomes the first town in all of Mcatlas history to have lands in three continents (Africa, Asia, and Europe).
 
-**Nov 19th:** The town of [Abuja](Abuja) is founded at its exact real-world geographical location by [Hafuka101](Hafuka101) with the intention of later making it the capital city of [Nigeria](Nigeria). (Actually the nation was founded as well but got unregistered twice due to lack of funds.) The King of [Nigeria](Nigeria) is _Eze Ukwu_ [Hafuka101](Hafuka101), he rules with the assistance of his prime minister, _Mbu Nwoke_ [xXBeniXxCRAFT](xXBeniXxCRAFT).
+**Nov 19th** The town of [Abuja](Abuja) is founded at its exact real-world geographical location by [Hafuka101](Hafuka101) with the intention of later making it the capital city of [Nigeria](Nigeria). (Actually the nation was founded as well but got unregistered twice due to lack of funds.) The King of [Nigeria](Nigeria) is _Eze Ukwu_ [Hafuka101](Hafuka101), he rules with the assistance of his prime minister, _Mbu Nwoke_ [xXBeniXxCRAFT](xXBeniXxCRAFT).
 
 **Germany Grows in Power, Starting The German Era**
 
-**Aug:** [Adige](Adige) is founded.
-
 ## December 2019
 
-**Early Dec:** [Graecia](Graecia) is founded by [Kittyt](Kittyt). [Floz](Floz), leader of Tampa, becomes leader of the United States.
+**Early December** [Graecia](Graecia) is founded by [Kittyt](Kittyt). [Floz](Floz), leader of Tampa, becomes leader of the United States.
 
-**Dec 1st:** Hightech_Caveman comes back from inactivity to recreate Canada. Adige becomes the largest town.
+**Dec 1st** Hightech_Caveman comes back from inactivity to recreate Canada. Adige becomes the largest town.
 
-**Dec 6th:** [Graecia](Graecia) becomes the largest town.
+**Dec 6th** [Graecia](Graecia) becomes the largest town.
 
-**Late Dec:** [Graecia](Graecia) becomes the largest town ever, with over 160 players. The Roman Empire is founded by [Kittyt](Kittyt), merges with [Nero](Nero)'s Eire (The Once North Sea Nation) and is renamed to Europa, and takes away some German towns.
+**Late December** [Graecia](Graecia) becomes the largest town ever, with over 160 players. The Roman Empire is founded by [Kittyt](Kittyt), merges with [Nero](Nero)'s Eire (The Once North Sea Nation) and is renamed to Europa, and takes away some German towns.
 
-**Late Dec - Early Jan:** [Malyesa](Malyesa) becomes owner of [Rome](Rome).
+**Late December - Early January** [Malyesa](Malyesa) becomes owner of [Rome](Rome).
 
 ## January 2020
 
-**Early Jan:** United States renames itself to United America, and nearly surpasses the German Empire in size.
+**Early January** United States renames itself to United America, and nearly surpasses the German Empire in size.
 
-**Jan 6th:** [Graecia](Graecia) falls! [Kittyt](Kittyt) takes all the gold out of the bank, causing the town to fall. Abraxis_97 becomes the leader of Europa for the 3rd time.
+**Jan 6th** [Graecia](Graecia) falls! [Kittyt](Kittyt) takes all the gold out of the bank, causing the town to fall. Abraxis_97 becomes the leader of Europa for the 3rd time.
 
-**Jan 23rd:** South Africa is founded by Luka_Exquisite (ImABodyBag) in the town of Nekosa.
+**Jan 23rd** South Africa is founded by Luka_Exquisite (ImABodyBag) in the town of Nekosa.
 
-**Jan 24th:** TheTrueMunchkin Founds [The Great Archives of Ink](Ink), within the town of [Ink](Ink)
+**Jan 24th** TheTrueMunchkin Founds [The Great Archives of Ink](Ink), within the town of [Ink](Ink)
 
-**Jan 26th:** Jeffster1235 Founds [Bruh](Bruh)
+**Jan 26th** Jeffster1235 founds [Bruh](Bruh).
 
-**Jan 27th:** The Server has a sudden shift towards the creation of books and historical collections
+**Jan 27th** The Server has a sudden shift towards the creation of books and historical collections.
 
 ## February 2020
 
-**Early Feb:** Germany begins to lose towns and people as the United_States gains population.
+**Early February** Germany begins to lose towns and people as the United_States gains population.
 
-**Feb 18th:** Hightech_Caveman merges Canada into the nation of United_States, and United_States is renamed to Canada.
+**Feb 18th** Hightech_Caveman merges Canada into the nation of United_States, and United_States is renamed to Canada.
 
-**Feb 19th:** [Malyesa](Malyesa) leaves Germany and creates [Italy](Italy) in an act of treason!
+**Feb 19th** [Malyesa](Malyesa) leaves Germany and creates [Italy](Italy) in an act of treason!
 
-**Feb 20th:** Germany falls! The nation with the longest time spent as the top nation slowly loses towns until [moust4che2](moust4che2) decides to pull the plug. Eurasia becomes the largest nation, with Canada close behind.
+**Feb 20th** Germany falls! The nation with the longest time spent as the top nation slowly loses towns until [moust4che2](moust4che2) decides to pull the plug. Eurasia becomes the largest nation, with Canada close behind.
 
 **The German Era ends with the fall of Germany, and The Transitional Era Begins**
 
 ## March 2020
 
-**Early Mar:** Canada renames back to the United States.
+**Early March** Canada renames back to the United States.
 
-**March 10th:** HRE is created after the unconventional merge of Germania and [Franco-Nordica](Nordica) and immediately becomes one of the top nations.
+**Mar 10th** HRE is created after the unconventional merge of Germania and [Franco-Nordica](Nordica) and immediately becomes one of the top nations.
 
-**March 12th:** Dubai is founded by Bidav, and in a week becomes the 2nd largest town, behind [Warszawa](Warszawa).
+**Mar 12th** Dubai is founded by Bidav, and in a week becomes the 2nd largest town, behind [Warszawa](Warszawa).
  
-**Mid Mar:** [Italy](Italy) surpasses the [United States](United-States) to become the 2nd largest nation, with Eurasia still maintaining its size of nearly 500 people. [Warszawa](Warszawa) continues to grow, becoming as large as the former Graecia. 
+**Mid March** [Italy](Italy) surpasses the [United States](United-States) to become the 2nd largest nation, with Eurasia still maintaining its size of nearly 500 people. [Warszawa](Warszawa) continues to grow, becoming as large as the former Graecia. [Atlantic](Atlantic), the [United States](United-States), the HRE, and [Italy](Italy) continue to battle between positions 2-5.
 
-**Mid Mar:** [Atlantic](Atlantic), the [United States](United-States), the HRE, and [Italy](Italy) continue to battle between positions 2-5.
+**Mar 23rd** mijo6000, leader of HRE, kicks all of the towns out to tax Toussaint, effectively disbanding the nation, with 243 members.
 
-**March 23rd:** mijo6000, leader of HRE, kicks all of the towns out to tax Toussaint, effectively disbanding the nation, with 243 members.
+**Late March** UAE is founded with the top town Dubai as its capital. It immediately gets to #4-ish thanks to Dubai's massive size.
 
-**Late March:** UAE is founded with the top town Dubai as its capital. It immediately gets to #4-ish thanks to Dubai's massive size.
-
-**March 28th:** Momont, the well-known underwater town in the Atlantic Ocean, falls due to the only member, jtsauce, being inactive.
+**Mar 28th** Momont, the well-known underwater town in the Atlantic Ocean, falls due to the only member, jtsauce, being inactive.
 
 ## April 2020
 
-**April 7th:**
+**Apr 7th** UAE and the Caliphate merge into the United_Caliphate taking second with 297 people in total beating Italy for second.
 
- UAE and the Caliphate merge into the United_Caliphate taking second with 297 people in total beating Italy for second.
-
-**April 12th:** 
-* United_Caliphate, after changing its name back to Caliphate, now renames to Ottoman_Empire. The new Ottoman_Empire becomes the top nation with 516 people, ending Eurasia's streak.
-
-* [Italia](Italia) goes through a Revolution as Emperor [Soverhs](soverhs) overthrows Empress [Malyesa](Malyesa) and Kaiser Doggerland. Italia loses a lot of Population as a result. The Ottoman Empire is destroyed by Malyesa.
+**Apr 12th** United_Caliphate, after changing its name back to Caliphate, now renames to Ottoman_Empire. The new Ottoman_Empire becomes the top nation with 516 people, ending Eurasia's streak. [Italia](Italia) goes through a Revolution as Emperor [Soverhs](soverhs) overthrows Empress [Malyesa](Malyesa) and Kaiser Doggerland. Italia loses a lot of Population as a result. The Ottoman Empire is destroyed by Malyesa.
 
 **The Transitional Era Ends as many influential nation and town leaders retire as a result of the Ottoman's downfall**
 
-**April 14th:** 
-Because of The Fall of The Ottoman Empire many of its leaders quit leading to a speculation as to who would be the Leader of The Nation. The Canidates were Helsin and Hafixion. Hafixion eventually won starting The "Caliphate-Arabia" Civil War with Helsin Revolting making A New Country named Arabia taking many Caliphate towns.
+**Apr 14th** Because of The Fall of The Ottoman Empire many of its leaders quit leading to a speculation as to who would be the Leader of The Nation. The Canidates were Helsin and Hafixion. Hafixion eventually won starting The "Caliphate-Arabia" Civil War with Helsin Revolting making A New Country named Arabia taking many Caliphate towns.
 
-**April 15th:**
-After The Caliphate declared War on Arabia and Failing to get The Newly [Roman Empire](Roman-Empire) to Support them, Helsin surrendered the Civil War and The Caliphate was Victorious. Although this crippled The Nation and split The population to 158 for Arabia and 162 for The Caliphate. Arabia still lives on.
+**Apr 15th** After The Caliphate declared War on Arabia and Failing to get The Newly [Roman Empire](Roman-Empire) to Support them, Helsin surrendered the Civil War and The Caliphate was Victorious. Although this crippled The Nation and split The population to 158 for Arabia and 162 for The Caliphate, Arabia still lives on.
 
-**April 17th:**
-mijo6000 holds his funeral.
+**Apr 17th** mijo6000 holds his funeral.
 
-**April 20th:**
-At 1PM Est, after Hafixion is caught using X-Ray he is banned, and disbands the Caliphate.
+**Apr 20th** At 1PM Est, after Hafixion is caught using X-Ray he is banned, and disbands the Caliphate.
 
-**April 22nd**
-India surpasses Arabia and Atlantic in 1 day and becomes number 4 nation on nation list.
+**Apr 22nd** India surpasses Arabia and Atlantic in 1 day and becomes number 4 nation on nation list.
 
 ## May 2020
 
-**May 14th**
-Rome is griefed and raided by the Rome raiders, and most of there members are banned for duping or griefing (superiorob, boo_mac, onder, jobelspice) later that day with only mijo6000 and tkalash living to tell the tale. Some of the groups members find ways to dupe and become the first players to be banned because of duping. Soon after many people are muted and banned being one of the most toxic days in mcatlas's history.
+**May 14th** Rome is griefed and raided by the Rome raiders, and most of there members are banned for duping or griefing (superiorob, boo_mac, onder, jobelspice) later that day with only mijo6000 and tkalash living to tell the tale. Some of the groups members find ways to dupe and become the first players to be banned because of duping. Soon after many people are muted and banned being one of the most toxic days in mcatlas's history.
 
-**May 19th**
-Troubles in Ireland, British colonizers in Donegal march through the town of Shamrock, war breaks out, with Shamrock gaining reinforcements from Eurasia, and the British and members of Atlantic are defeated and they retreat for now. Nero starts works on the great wall of Shamrock, to slow a British invasion.
+**May 19th** Troubles in Ireland, British colonizers in Donegal march through the town of Shamrock, war breaks out, with Shamrock gaining reinforcements from Eurasia, and the British and members of Atlantic are defeated and they retreat for now. Nero starts works on the great wall of Shamrock, to slow a British invasion.
 
-**May 26th**
-Hub Build Battle Two begins, hosted by CaptainOfTheSeas and whitetiger131 with over 20 international entries and over ten thousand gold worth of prizes.
+**May 26th** Hub Build Battle Two begins, hosted by CaptainOfTheSeas and whitetiger131 with over 20 international entries and over ten thousand gold worth of prizes.
 
 ## June 2020
 
-**June 11th**
-The Second Battle of Belgium is fought between mostly Eurasian and Atlantic comprised forces, resulting in Eurasian victory and Crowblers being forced to sign a treaty
+**Jun 11th** The Second Battle of Belgium is fought between mostly Eurasian and Atlantic comprised forces, resulting in Eurasian victory and Crowblers being forced to sign a treaty.
 
-**June 15th**
-Atlantic loses over 60 members, as various towns, including their most populous town of Belgium, leave the nation. Belgium goes on to create the new nation of the Belgian_Empire.
+**Jun 15th** Atlantic loses over 60 members, as various towns, including their most populous town of Belgium, leave the nation. Belgium goes on to create the new nation of the Belgian_Empire.
 
-**June 18th**
-AFoodItem (aka OinkerCertified) has a retirement party thrown by whitetiger131
+**Jun 18th** AFoodItem (aka OinkerCertified) has a retirement party thrown by whitetiger131.
 
-**June 20th**
-xDeadpine is banned, causing them to leave the server
+**Jun 20th** xDeadpine is banned, causing them to leave the server.
 
-**June 25th**
-Africa buys Graecia from Atlantic for 2600 gold.
+**Jun 25th** Africa buys Graecia from Atlantic for 2600 gold.
 
-**June 25th**
-Warszawa is griefed and attacked by Loner TheLogicMaster. Approximately 1/4 of the town is affected or completely ruined. Mysteries surround TheLogicMaster, 'he only joined that day, had no town, nothing, but had a diamond suit and diamond sword'?? It'll be known as the 'Great' 2nd Grief of Warszawa.
+**Jun 25th** Warszawa is griefed and attacked by Loner TheLogicMaster. Approximately 1/4 of the town is affected or completely ruined. Mysteries surround TheLogicMaster, 'he only joined that day, had no town, nothing, but had a diamond suit and diamond sword'?? It'll be known as the 'Great' 2nd Grief of Warszawa.
 
 ## July 2020
 
-**July 1st:** Crowblers gives the role of Mayor to TomFarrington, becoming the second Mayor of Belgium.
+**Jul 1st** Crowblers gives the role of Mayor to TomFarrington, becoming the second Mayor of Belgium.
 
-**July 1st - July 8th** To celebrate the 1 year anniversary of mcAtlas, staff organizes a powder hunt around various historical towns on the server. The event gains server-wide traction
+**Jul 1st - 8th** To celebrate the 1 year anniversary of mcAtlas, staff organizes a powder hunt around various historical towns on the server. The event gains server-wide traction
 
-**July 14** The town of Morocco is infiltrated and looted by Luchablekid87 of the Poggers nation. Midnight_Drive defends the city using trench warfare but is eventually outnumbered. He flees to Banatuu-Israel, where he launches a counterattack. Afterward, he is rewarded with his own city and decides to settle in Greece, calling it "Aegean"
+**Jul 14** The town of Morocco is infiltrated and looted by Luchablekid87 of the Poggers nation. Midnight_Drive defends the city using trench warfare but is eventually outnumbered. He flees to Banatuu-Israel, where he launches a counterattack. Afterward, he is rewarded with his own city and decides to settle in Greece, calling it "Aegean"
 
 ## August 2020
 
-**August 11th** [Baltic Corridor](https://github.com/Ruinscraft/mcatlas-history/wiki/Baltic-Corridor) is founded.
+**Aug 11th** [Baltic Corridor](Gdynia) is founded.
 
 ## September 2020
 
-**September 8th** Dogbat is banned for alting
+**Sep 8th** Dogbat is banned for alting.
+
+**Sep 29th** Prague falls.
