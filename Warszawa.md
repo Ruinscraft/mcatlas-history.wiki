@@ -6,7 +6,7 @@ Warszawa is the capital of [Eurasia](Eurasia), ruled by [King Kami the First](ka
 # History
 According to Warszawa's museum, Old Warsaw was started on the first day of McAtlas and was ruled by King Stimar, ruler of the Poland nation. It rapidly grwe thanks to its iron industries. In that period, Warsaw and Krakow were created. After the resignation of the first king, ownership was given to Windows_virus, who was followed by k0rnel. In that time, Warsaw so no growth, so Krakow became the nation's capital. After Krakow fell due to inactivity, the nation followed.
 
-On December 20th 2019, kamiheartlemon left Doha to start a town named Warszawa and joined the [German Empire](German-Empire). The town grew to 30 members shortly, causing Kami to consider secession. In late December, a new nation of Poland was formed. The nation quickly grew, reaching top 10 in little time. This caused Germany to consider Poland a threat, causing the German-Polish War.
+On December 20th 2019, kamiheartlemon left Doha to start a town named Warszawa and joined the [German Empire](German-Empire). The town grew to 30 members shortly, causing Kami to consider secession. In late December, a new nation of Poland was formed. The nation quickly grew, reaching top 10 in little time. This caused Germany to consider Poland a threat, accusing it of stealing towns, claimblocking and allegedly moustache calling Kami the n-word over Discord. As a result, Poland declared Germany an enemy. The conflict ended with the fall of the German Empire.
 
 In mid-January, Warszawa claimed territory previously belonging to Krakow. Later that month, due to falling activity in the nation, Prague left. Soon after, the nation started growing again, gaining about 10 members daily.
 
