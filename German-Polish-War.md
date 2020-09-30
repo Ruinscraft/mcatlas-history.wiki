@@ -1,3 +1,0 @@
-The German-Polish War was a conflict caused by the creation of the nation of Poland and the [German Empire](German_Empire) seeing it as a threat.
-
-The nation of Poland was created after [kamiheartlemon](kamiheartlemon) decided to secede from the German Empire due to lack of connection between a [Warszawa](Warszawa) and the German nation. Germany saw this as a way of stealing towns, since other towns started joining Poland soon. [moust4che2](moust4che2), the leader of the German Empire, accused Kami of town stealing, claimblocking and allegedly called him the N-word. Kami's response was to declare Germany an enemy.
