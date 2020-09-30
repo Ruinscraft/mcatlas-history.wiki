@@ -1,1 +1,3 @@
-[WIP]
+KrazyKroww first joined Ruinscraft back in 2017 and was a big McPlots player. When McAtlas was launched in July 2019, he was one of the first players to join, helping create a town in Central Western Russia, known as [Arstotzka](Arstotzka). He eventually became Mayor of Arstotzka when it was still growing, alongside [Loxures](Loxures) as his Co-Mayor. KrazyKroww went offline at around January 2020, for a long time, therefore Arstotzka fell as well.
+
+KrazyKroww returned July 12 2020, mostly floating around different towns and wandering the world, starting his own cruise business for a few extra gold ingots. He later then restarted Arstotzka, and joined the nation of [Eurasia](Eurasia). He left Eurasia and joined the [USSR](USSR) becoming the Marshal of the nation, leading the military. He is now known as Marshal KrazyKroww.
