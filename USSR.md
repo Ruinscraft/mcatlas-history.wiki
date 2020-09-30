@@ -4,6 +4,6 @@ The Imperium of USSR was started on September 24, 2020. It is ruled by Tovarisch
 
 Despite being named after the [Soviet Union](https://en.wikipedia.org/wiki/Soviet_Union), a real-life country known for its authoritarian rule, the country's constitution ensures democracy.
 ***
-# Eurasia conflict
+# Eurasia - Cold War
 The plan of leaving Eurasia to create USSR was known for some time, creating fear of the future in the #1 nation. With the secession, many Eurasian citizens expressed anger at USSR's questionable practices. They accused the new nation of stealing towns and harassing mayors to leave Eurasia.
 ***
