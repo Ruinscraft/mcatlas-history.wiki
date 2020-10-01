@@ -16,6 +16,14 @@ this page includes a dynamic list of pages that need to be made or remade. if yo
 
 -berlin
 
+-antropatene
+
+-auschwitz
+
+-brussels
+
+-benelux
+
 # Write
 
 towns:
