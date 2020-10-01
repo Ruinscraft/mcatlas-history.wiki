@@ -1,1 +1,0 @@
-Antioch was a town originally created by Linux_Virus. The ownership of the town was eventually passed on to PVP_Builder and it remained that way until the town's eventual deletion.
