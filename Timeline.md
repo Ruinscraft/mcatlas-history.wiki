@@ -197,3 +197,5 @@
 **Sep 8th** Dogbat is banned for alting.
 
 **Sep 29th** Prague falls. A part of its territories is claimed by Gdynia.
+
+**Sept 30th** Ink starts its ultimate advertisement campaign. https://ruinscraft.com/threads/join-nowwww.24182/
