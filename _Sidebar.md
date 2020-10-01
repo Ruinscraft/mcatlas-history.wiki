@@ -6,7 +6,6 @@
  * [Abuja](Abuja)
  * [Adige](Adige)
  * [Arstotzka](Arstotzka)
- * [Atropatene](Atropatene)
  * [Auschwitz](Auschwitz)
  * [Benelux](Benelux)
  * [Berlin](Berlin)
