@@ -1,7 +1,7 @@
 ***
 # Overview
 
-**Holy Roman Empire (HRE)**, occasionally referred to as **Grosdeutschland[sic]**, or **Holy Roman Egirls**, is a nation started on July 10th 2020. Its capital is Stalone, and its head is Kaiser WeeEejit. It includes the towns of Flueelapass, [mijo6000town](Vienna), Copenhagen, [Prussia](Prussia) and Berlin-Centre. It peaked at 198 residents.
+**Holy Roman Empire (HRE)**, occasionally referred to as **Grosdeutschland[sic]**, **Holy Roman Egirls**, or even **Kingdom of SEX**, is a nation started on July 10th 2020. Its capital is Stalone, and its head is Kaiser WeeEejit. It includes the towns of Flueelapass, [mijo6000town](Vienna), Copenhagen, [Prussia](Prussia) and Berlin-Centre. It peaked at 198 residents.
 
 ***
 # History
