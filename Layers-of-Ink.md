@@ -10,4 +10,4 @@ Each layer is denoted by a banner, representing an idea or occupation. Every Ins
 * Main Archives
 * Inner Archives
 * Deep Labs
-* [Cave of The Lost](Cave-Of-The-Lost)(WIP)
+* [Cave of The Lost](The-Cave-Of-The-Lost)(WIP)
