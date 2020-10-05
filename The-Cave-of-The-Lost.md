@@ -1,6 +1,6 @@
 # Summary
 ### General Info
-One of the [layers of Ink](Layers-of_Ink), The Cave of The Lost is the unofficial graveyard for players who have left MCAtlas. It consists of 2 levels placed upon each other. 
+One of the [layers of Ink](Layers-of-Ink), The Cave of The Lost is the unofficial graveyard for players who have left MCAtlas. It consists of 2 levels placed upon each other. 
 
 ### Layer Insignia - Gravekeeper's Seal
 ![](http://www.needcoolshoes.com/banner/thumbnail.png?=aaeiaBeoecavac)
