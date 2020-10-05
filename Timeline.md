@@ -199,3 +199,7 @@
 **Sep 29th** Prague falls. A part of its territories is claimed by Gdynia.
 
 **Sept 30th** Ink starts its ultimate advertisement campaign. https://ruinscraft.com/threads/join-nowwww.24182/
+
+## October 2020
+
+**Oct 4th** USSR passes Eurasia in total residents.
