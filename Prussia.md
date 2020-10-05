@@ -4,7 +4,7 @@
 ![Prussia From High Up - Picture by TheTrueMunchkin](https://i.imgur.com/IpJxeEY.png)
 ***
 # Overview    
-Prussia is a town with spawn located in modern day Western Poland, that was founded on October 13th, 2019 by Naltz113. Prussia's peak resident count was reached in early January 2020 at 37 residents. The town is most notable for being a major town in [The German Empire](German-Empire).
+Prussia was a town with spawn located in modern day Western Poland, that was founded on October 13th, 2019 by Naltz113. Prussia's peak resident count was reached in early January 2020 at 37 residents. The town was most notable for being a major town in [The German Empire](German-Empire). Prussia fell on October 3rd, 2020, due to inactivity of its final citizen.
 ***
 
 # History
@@ -34,3 +34,4 @@ While now a shadow of its former self, Prussia once was at the center of populat
 * Mar 25, 2020 - Prussia forms the 2nd German Empire.
 * Apr 6, 2020 - Prussia for the 1st time since January 2020, has enough residents to claim land.
 * Apr 7, 2020 - Prussia's CoMayor, gearshift48, wins election for Chancellor of the German Empire; Resident Fruitgettis is named Lord Admiral, in charge of nation's maritime affairs.
+* Oct 3, 2020 - Prussia falls.
