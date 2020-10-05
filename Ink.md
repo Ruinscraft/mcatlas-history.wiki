@@ -19,11 +19,6 @@ Ink is the town which contains The Great Archives of Ink, which is a collections
 
 When the town was first founded, it was designed to purely be a library, containing only books, though this view later shifted and the library incorporated flags and artifacts into its walls, only later were maps allowed in as well.
 
-### Collection
- * [Books](Ink-Book-Collection%3A-Alphabetical-Catalog)
- * [Flags](Ink-Flag-Collection)
- * [Maps](Ink-Map-Collection)
- * [Artifacts](Ink-Artifact-Collection)
 
 ### Discord
 
@@ -31,6 +26,13 @@ The Town's/The Archive's Discord Link
 [https://discord.gg/KXyNYKt](https://discord.gg/KXyNYKt)
 
 If you need any information or want to contact, TheTrueMunchkin use that ^
+
+### Old Catalogue
+This is the third iteration of Ink's catalogue. It is no longer being updated and all catalogue info is now located on Ink's Discord
+ * [Books](Ink-Book-Collection%3A-Alphabetical-Catalog)
+ * [Flags](Ink-Flag-Collection)
+ * [Maps](Ink-Map-Collection)
+ * [Artifacts](Ink-Artifact-Collection)
 
 
 
