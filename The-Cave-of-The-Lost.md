@@ -9,6 +9,10 @@ The second level can be accessed from the first level and is made up of a series
 ## Location
 The Cave is situated directly below _The Deep Labs_ and can be reached either via the exit to The Deep Labs Labyrinth, or through Ink's Central Travel Column.
 
+
+
+
+
 # Buried Players
 ### First Layer
  * Abraxis
