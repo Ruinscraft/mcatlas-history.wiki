@@ -19,8 +19,9 @@ Ink is the town which contains The Great Archives of Ink, which is a collections
 
 When the town was first founded, it was designed to purely be a library, containing only books, though this view later shifted and the library incorporated flags and artifacts into its walls, only later were maps allowed in as well.
 
+The town itself is divided into sections, named The [Layers of Ink](Layers-Of-Ink), which each fulfil a specific purpose.
 
-### Discord
+### Contact Info
 
 The Town's/The Archive's Discord Link
 [https://discord.gg/KXyNYKt](https://discord.gg/KXyNYKt)
