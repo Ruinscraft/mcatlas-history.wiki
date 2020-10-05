@@ -69,6 +69,7 @@
  * [USSR](USSR)
 ### Players
  * [\_\_Jesuss__](__Jesuss__)
+ * [aquamarine](https://github.com/Ruinscraft/mcatlas-history/wiki/aquamarine)
  * [catatonicgold372](catatonicgold372)
  * [Crowblers](Crowblers)
  * [death044](death044)
