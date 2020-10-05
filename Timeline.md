@@ -202,4 +202,4 @@
 
 ## October 2020
 
-**Oct 4th** USSR passes Eurasia in total residents.
+**Oct 4th** [USSR]{USSR} passes [Eurasia]{Eternal-Eurasia} in total residents.
