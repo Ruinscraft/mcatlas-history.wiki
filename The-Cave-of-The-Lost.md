@@ -42,4 +42,12 @@ The Cave is situated directly below _The Deep Labs_ and can be reached either vi
  * HailSnickers
  * Callocat
  * Doggerland
- * Stormageddon_Jr
+ * St0rmagedd0n_Jr
+ * Jobelspice
+ * SomeDumbSkrub
+ * Doggerland
+ * Inscribed Name - Skylar
+ * nbfr
+ * Hightech_Caveman
+ * Sunseyki
+ * _Jesuss_
