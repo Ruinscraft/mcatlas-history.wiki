@@ -1,0 +1,1 @@
+The town of Austria is a small central European town. The mayor and co-mayor aquamaarine and onag are both prominent members of the USSR both owning political parties and being high ranking military officers. The town is in a radical transformation with the aim of being the snowiest town in the USSR with all of the town being snow. 
