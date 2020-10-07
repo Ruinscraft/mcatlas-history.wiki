@@ -7,6 +7,7 @@
  * [Adige](Adige)
  * [Arstotzka](Arstotzka)
  * [Auschwitz](Auschwitz)
+ * [Austria](Austria)
  * [Benelux](Benelux)
  * [Berlin](Berlin)
  * [Brazil](Brazil)
