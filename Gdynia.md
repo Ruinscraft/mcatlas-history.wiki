@@ -12,5 +12,5 @@ A popular tourist attraction in the city is a graveyard of Maystar2306's dead to
 ***
 # History
 
-It was originally called "Korytarz Bałtycki", with the name derived from its location - in the historical [Polish Baltic Corridor](https://en.wikipedia.org/wiki/Polish_Corridor). That name was changed to its English counterpart (Baltic Corridor) shortly after creation due to the server not supporting Polish letters, and then changed again - to Gdynia - on August 28th 2020. In the following days, it expanded to cover most of the territory left unclaimed between Prague and Warszawa, until claiming a chunk of Prague after its fall, with intent to expand.
+It was originally called "Korytarz Bałtycki", with the name derived from its location - in the historical [Polish Baltic Corridor](https://en.wikipedia.org/wiki/Polish_Corridor). That name was changed to its English counterpart (Baltic Corridor) shortly after creation due to the server not supporting Polish letters, and then changed again - to Gdynia - on August 28th 2020. In the following days, it expanded to cover most of the territory left unclaimed between Prague and Warszawa. After the fall of Prague, Gdynia exhaused its claims on the town's previous territory.
 ***
