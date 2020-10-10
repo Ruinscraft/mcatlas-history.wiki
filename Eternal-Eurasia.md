@@ -1,4 +1,15 @@
-Eurasia is, one of the largest nations ever seen on the server. Through September and October 2020, it would maintain a position as the biggest and most powerful nation on the server until it was surpassed by [USSR](USSR) on October 4th, although it would regain its position a few days later. It was created through merging of Poland and the Roman Empire. Its cities are located mostly in Europe, but some exist around the whole map. It has over 400 citizens living in 70+ towns, and is still growing. Its capital is [Warszawa](Warszawa).
+***
+# Overview
 
-Eurasia is ruled by [King Kami the First](kamiheartlemon) and the [Centre Party of Eurasia](Centre-Party-of-Eurasia).
+Eurasia is one of the largest nations ever seen on the server and the largest existing currently (as of 10th October 2020). It is ruled by [King Kami the First](kamiheartlemon) and the [Centre Party of Eurasia](Centre-Party-of-Eurasia). Its cities are located mostly in Europe, but some exist around the whole map. It has over 400 citizens living in 70+ towns, and is still growing. Its capital is [Warszawa](Warszawa).
+***
 ![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/117e419e-1894-40ba-81b8-ca932221601e/d8v3yqe-72b3a123-f823-4738-a9d2-ed2c1a34ba9d.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzExN2U0MTllLTE4OTQtNDBiYS04MWI4LWNhOTMyMjIxNjAxZVwvZDh2M3lxZS03MmIzYTEyMy1mODIzLTQ3MzgtYTlkMi1lZDJjMWEzNGJhOWQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.JGcXJ5azuDcemIaCIJkZk8JAz1j341nQYH24Qur_dAw)
+***
+# History
+
+Eurasia was created through merging of Poland and the Roman Empire. It was initially called the Polish Empire. The merging caused a strain in Poland-Germany relations, as the [German Empire](German-Empire) was already afraid of Poland claiming their existing and potential towns. The was ended with the fall of the German Empire.
+
+After reaching 350 members, a vote was held to rename the nation. Initially, the Commomwealth was suggested, but the name ended up being Eurasia. After the fall of the German Empire in February, Eurasia claimed a large part of its member towns, casuing it to grow to over 500 members.
+
+Through September and October 2020, it would maintain a position as the biggest and most powerful nation on the server until it was surpassed by [USSR](USSR) on October 4th, although it would regain its position a few days later.
+***
