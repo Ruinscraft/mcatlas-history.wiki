@@ -100,6 +100,7 @@
  * [oBillions](oBillions)
  * [OinkerCertified](https://github.com/Ruinscraft/mcatlas-history/wiki/OinkerCertified)
  * [onag](onag)
+ * [paleles] https://github.com/Ruinscraft/mcatlas-history/wiki/paleles
  * [RA4](RA4)
  * [r0xANDt0l](r0xANDt0l)
  * [Soverhs](soverhs)
