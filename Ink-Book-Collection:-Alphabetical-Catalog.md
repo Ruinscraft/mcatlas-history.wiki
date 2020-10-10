@@ -203,7 +203,7 @@
  * [The S.E.S.](Written-Book%3A-The-S.E.S.)
  * [The Shadow](Written-Book%3A-The-Shadow)
  * [The Sinai Story](Written-Book%3A-The-Sinai-Story)
- * [The Super Bible.](Written-Book%3A-The-Super-Bible.)
+ * [The Super Bible](Written-Book%3A-The-Super-Bible)
  * [The Torrah](Written-Book%3A-The-Torrah)
  * The v1.01 Affair
  * [The Winter Gods](Written-Book%3A-The-Winter-Gods)
