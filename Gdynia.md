@@ -1,7 +1,7 @@
 ***
 # Overview
 
-**Gdynia** is a town started on August 11th 2020 by Jengordyn. It is named after the [real-life town in Poland](https://en.wikipedia.org/wiki/Gdynia). It is located on terrirories previously occupied by East Berlin, before its fall. It borders Pomerian to the West and [Warszawa](Warszawa) to the East. It used to border Prague, until the town fell, at which point in annexed a large chunk of its territory. Like its neighbours, Gdynia is a member of [Eurasia](Eurasia).
+**Gdynia** is a town started on August 11th 2020 by Jengordyn. It is named after the [real-life town in Poland](https://en.wikipedia.org/wiki/Gdynia). It is located on terrirories previously occupied by East Berlin, before its fall. It borders [Warszawa](Warszawa) to the East. It used to border Prague, until the town fell, at which point in annexed a large chunk of its territory. It also used to border Pomerian (formerly Danzig). Gdynia is a member of [Eurasia](Eurasia) since its founding.
 ***
 # Territory
 The town consists of a town hall, also serving as Jengordyn's house, as well as plots belonging to citizens. It also has large fields of farmland. There is also a pathway leading to the Warszawa border, as well as trash left by previous builders that is systematically being cleaned up.
