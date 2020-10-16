@@ -13,4 +13,20 @@ Ninjacreeper14 did not like the “No killing players in the wild” rule. If on
 On March 26, Ninjacreeper14 founded St_Helena which was named after the real-world location. Existing on an isolated island in the middle of the Atlantic, St_Helena began as a mound of sand and dirt. Ninja began by transporting important resources such as one grass block, a sapling, crops, and some sheep he bought from lkslks001. 
 
 ## Africa
-Later on lkslks001 invited St_Helena to join the Nation of Africa, which Ninjacreeper14 gladly accepted. Ninja went on to meet Benjiii1, rimflakes, and Pontus. St_Helena continued to prosper as Ninja continued to mine gold, expand the island, and breed his sheep. He would go on to communicate with many other players such as whitetiger131, StarWarsNerd0322, 
+Later on lkslks001 invited St_Helena to join the Nation of Africa, which Ninjacreeper14 gladly accepted. Ninja went on to meet Benjiii1, rimflakes, JamessV and Pontus. St_Helena continued to prosper as Ninja continued to mine gold, expand the island, and breed his sheep. He would go on to communicate with many other players such as whitetiger131, StarWarsNerd0322, Crowblers, and paleles. 
+
+## Atlantic
+Afterwards, dog at approached Ninja and invited him to join the Atlantic nation. This was very exciting to Ninja as he recognized dogbat from all the weird stuff he has on his creative plot. After taking a tour of all the spawners, Ninja joined the nation. He met other members of the nation such as Bunny_Rabbits, Hypetalk, Diamond_Digger38, BreakFreePersona, and Y0uStillTrying. Ninja would go on to become trusted within the nation after he defended dogbat on the forums. 
+
+# May 2020
+## Conflict with the Africans
+
+## Lagging the Server Legally
+
+## MCMMO Achievements
+
+## The Plan
+
+## St_Helena Becoming Rich
+
+## Dogban and Trust in Atlantic
