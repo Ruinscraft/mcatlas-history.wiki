@@ -29,10 +29,10 @@ After completing Fishing, Ninja would go on to max out other important MCMMO ski
 
 # August 2020
 ## Lagging the Server Legally
-On August 20, a town known as Alcatraz fell. Alcatraz was a town run by a baritone bot that spent most of its playtime digging and building. After being swiftly banned by Drew for using baritone, the bot’s town was deleted and multiple players showed up to raid it. The town did not have much, only a bunch of double chests filled to the brim with random blocks. With a stroke of genius, Ninjacreeper14 started to break all of the chests. Due to the immense amount of item entities, the TPS crashed as the server began to lag. The TPS dropped to a dreadful 2 TPS as everyone who was in the vicinity experienced zero frames per second. Ninja was reported to the staff for intentionally lagging the server. royalkingkb responded to the situation, “we aren't concerned about the performance loss due to items on the ground.” Thank you royal very cool!
+On August 20, a town known as Alcatraz fell. Alcatraz was a town run by a baritone bot that spent most of its playtime digging and building. After being swiftly banned by Drew for using baritone, the bot’s town was deleted and multiple players showed up to raid it. The town did not have much, only a bunch of double chests filled to the brim with random blocks. With a stroke of genius, Ninjacreeper14 started to break all of the chests. Due to the immense amount of item entities, the TPS crashed as the server began to lag. The TPS dropped to a dreadful 2.1 as everyone who was in the vicinity experienced zero frames per second. Ninja was reported to the staff for intentionally lagging the server. royalkingkb responded to the situation, “we aren't concerned about the performance loss due to items on the ground.” Thank you royal very cool!
 
 ## The Plan
 
 ## St_Helena Becoming Rich
-
+As time passed, Ninjacreeper14 started to devote more of his time to mining. 
 ## Dogban and Trust in Atlantic
