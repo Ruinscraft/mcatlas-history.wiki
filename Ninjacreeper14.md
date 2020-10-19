@@ -1,3 +1,5 @@
+![Skin](https://media.discordapp.net/attachments/767820784441098264/767827839751684107/image0.png)
+
 # July 2019
 ## First Moments
 Ninjacreeper14 joined MCAtlas at its launch. He wandered around the map and then died of hunger. After getting some iron tools and armor, Ninja journeyed to the northern edge of the world and jumped into the void.
@@ -5,6 +7,7 @@ Ninjacreeper14 joined MCAtlas at its launch. He wandered around the map and then
 
 ## Coastal_City
 Ninja decided to join Coastal_City which was created by [REDACTED]. Coastal_City was a community of players living on the southern tip of Greenland. The mines beneath the city had a surprisingly large amount of gold, so Ninja spent the majority of his time getting rich. He also enjoyed breeding turtles in the farm and exploring the Nether. Ninja built an epic base into one of the mountains. After a couple of months Coastal_City fell due to inactivity. The ruins, and what’s left of Ninja’s base, are still present to this day.
+![Coastal](https://media.discordapp.net/attachments/767820784441098264/767826959278800946/image0.png)
 
 # August 2019
 ## First Ban Offense
@@ -17,6 +20,7 @@ Ninjacreeper14 did not like the “No killing players in the wild” rule. If on
 On March 26, Ninjacreeper14 founded St_Helena which was named after the real-world location. Existing on an isolated island in the middle of the Atlantic Ocean, St_Helena began as a mound of sand and dirt. Ninja began by transporting important resources such as one grass block, a sapling, crops, and some sheep he bought from lkslks001. 
 ![Helena](https://media.discordapp.net/attachments/666673627067842560/735015108715216896/2020-07-21_01.03.11.png)
 ![Map](https://media.discordapp.net/attachments/767820784441098264/767821859491151904/image0.png)
+
 ## Africa
 Later on lkslks001 invited St_Helena to join the Nation of Africa, which Ninjacreeper14 gladly accepted. Ninja went on to meet Benjiii1, rimflakes, JamessV and Pontus. St_Helena continued to prosper as Ninja continued to mine gold, expand the island, and breed his sheep. He would go on to communicate with many other players such as whitetiger131, StarWarsNerd0322, Crowblers, and paleles. 
 
@@ -43,8 +47,10 @@ On July 29th, hallucinationman created “The Plan.” The purpose of the Plan w
 On August 20, a town known as Alcatraz fell. Alcatraz was a town run by a baritone bot that spent most of its playtime digging and building. After being swiftly banned by Drew for using baritone, the bot’s town was deleted and multiple players showed up to raid it. The town did not have much, only a bunch of double chests filled to the brim with random blocks. With a stroke of genius, Ninjacreeper14 started to break all of the chests. Due to the immense amount of item entities, the TPS crashed as the server began to lag. The TPS dropped to a dreadful 2.1 as everyone who was in the vicinity experienced zero frames per second. Ninja was reported to the staff for intentionally lagging the server. royalkingkb responded to the situation, “we aren't concerned about the performance loss due to items on the ground.” Thank you royal very cool!
 ![Chests](https://media.discordapp.net/attachments/595501802074406932/746164050638930001/2020-08-20_19.29.19.png)
 ![Demadunk](https://media.discordapp.net/attachments/328204269931069441/746175870640717924/2020-08-20_19.35.16.png)
+
 ## Dogban and Trust in Atlantic
 When Ninja initially defended dogbat on the forums, there still hadn’t been enough evidence to prove that mass alting took place. This is the main reason why Ninja defended in favor of Atlantic. On August 28th, new evidence from mijo6000 surfaced of dogbat taking ownership of hotlinecorps’s town with an alternate account. This confused Ninja because the evidence was clear, and no longer thought he could trust dogbat. His doubts were further cemented when other accounts such as Tramposa contacted Ninja about their towns being deleted. The fact that all of these accounts appeared to come back after almost no activity, and the timing of everything, caused Ninja to decide not to support dogbat. Ninja would go on to make this clear in the Atlantic discord. For the next month multiple threads would be created relating to the dogbat situation. New forum accounts would claim that their town deletion was a mistake. Then a massive argument would ensue between MCAtlas players and the Atlantic defenders and would go on for multiple pages. Ninja would not respond on the situation because no matter what either side said, it is very difficult to prove who is using what account. This still makes Ninja very sad as he was excited for the progression of the Atlantic nation. Nevertheless, Ninja plans on leaving the nation, as it is now a mere husk of what it once was.
+![Dogban](https://media.discordapp.net/attachments/767820784441098264/767826569389408276/image0.png)
 
 ## St_Helena Becoming Rich
 As time passed, Ninjacreeper14 started to devote more of his time to mining. Ninja looked up some real-world gold deposits and tested out a few locations until he found one which yielded massive returns. Contrary to the popular mining method of using haste potions, Ninja would only strip mine with one pickaxe, and he would dig five blocks sideways in hopes of exposing more ores. Whenever he dug up two gold deposits a once he would use his super breaker. Ninja would also mine coal and redstone to repair his pickaxe when he could. As of October 17th, St_Helena has 66k gold in the bank!
