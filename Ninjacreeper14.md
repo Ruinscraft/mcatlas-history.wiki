@@ -11,7 +11,7 @@ Ninja decided to join Coastal_City which was created by [REDACTED]. Coastal_City
 
 # August 2019
 ## First Ban Offense
-Ninjacreeper14 did not like the “No killing players in the wild” rule. If only there was a way to get around the PVP protection. Ninja proceeded to take a lava bucket and go around the server pouring it on unsuspecting players. He would search the dynmap for any player who would be stupid enough to stand outside of their town claim. Ninjacreeper14 even caught Hightech_Caveman while they were AFK in a slime chunk. Ninja poured the lava on Caveman and took all of his god gear and weapons. Enraged by Ninja’s actions, the victims got the attention of the staff team. Ninjacreeper14 was quickly banned for killing in no-pvp zones on August 5th, 2019.
+Ninjacreeper14 did not like the “No killing players in the wild” rule. Ninja proceeded to take a lava bucket and go around the server pouring it on unsuspecting players. He would search the dynmap for any player who would be stupid enough to stand outside of their town claim. Ninjacreeper14 even caught Hightech_Caveman while they were AFK in a slime chunk. Ninja poured the lava on Caveman and took all of his god gear and weapons. Enraged by Ninja’s actions, the victims got the attention of the staff team. Ninjacreeper14 was quickly banned for killing in no-pvp zones on August 5th, 2019.
 ![Report](https://media.discordapp.net/attachments/328204269931069441/607946209151418378/image0.jpg)
 ![Ban](https://media.discordapp.net/attachments/767820784441098264/767820991208095774/image0.png)
 
