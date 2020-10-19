@@ -34,5 +34,6 @@ On August 20, a town known as Alcatraz fell. Alcatraz was a town run by a barito
 ## The Plan
 
 ## St_Helena Becoming Rich
-As time passed, Ninjacreeper14 started to devote more of his time to mining. 
+As time passed, Ninjacreeper14 started to devote more of his time to mining. Ninja looked up some real-world gold deposits and tested out a few locations until he found one which yielded massive returns. Contrary to the popular mining method of using haste potions, Ninja would only strip mine with one pickaxe, and he would dig five blocks sideways in hopes of exposing more ores. Whenever he dug up two gold deposits a once he would use his super breaker. Ninja would also mine coal and redstone to repair his pickaxe when he could. As of October 17th, St_Helena has 66k gold in the bank!
+
 ## Dogban and Trust in Atlantic
