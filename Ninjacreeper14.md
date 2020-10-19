@@ -20,7 +20,8 @@ Afterwards, dogbat approached Ninja and invited him to join the Atlantic nation.
 
 # May 2020
 ## Conflict with the Africans
-On [REDACTED] Benjiii1 and rimflakes were transporting villagers across the Atlantic Ocean. Ninjacreeper14 noticed this on the dynmap and decided to kill their villager before they could reach Africa. Angry with my attempt to assassinate their brown man, rimflakes traveled to St_Helena to exact revenge. With the help of his epic PVP skills (and a strength potion), Ninja fought rimflakes and caused him to combat log. Later that evening Ninja and rimflakes would have a duel at St_Helena. Due to the lag from the x-ray plugin, Ninja’s game ended up crashing. Ashamed that he logged during a duel, Ninja allowed the army of players to slaughter him as punishment. This death caused the first skull of Ninjacreeper14 to enter the market.
+On May 25th, Benjiii1 and rimflakes were transporting villagers across the Atlantic Ocean. Ninjacreeper14 noticed this on the dynmap and decided to kill their villager before they could reach Africa. Angry with my attempt to assassinate their brown man, rimflakes traveled to St_Helena to exact revenge. With the help of his epic PVP skills (and a strength potion), Ninja fought rimflakes and caused him to combat log. Later that evening Ninja and rimflakes would have a duel at St_Helena. Due to the lag from the x-ray plugin, Ninja’s game ended up crashing. Ashamed that he logged during a duel, Ninja allowed the army of players to slaughter him as punishment. This death caused the first skull of Ninjacreeper14 to enter the market.
+
 ## Lagging the Server Legally
 
 ## MCMMO Achievements
