@@ -14,18 +14,18 @@ Ninja decided to join Coastal_City which was created by [REDACTED]. Coastal_City
 ## First Ban Offense
 Ninjacreeper14 did not like the “No killing players in the wild” rule. Ninja proceeded to take a lava bucket and go around the server pouring it on unsuspecting players. He would search the dynmap for any player who would be stupid enough to stand outside of their town claim. Ninjacreeper14 even caught Hightech_Caveman while they were AFK in a slime chunk. Ninja poured the lava on Caveman and took all of his god gear and weapons. Enraged by Ninja’s actions, the victims got the attention of the staff team. Ninjacreeper14 was quickly banned for killing in no-pvp zones on August 5th, 2019.
 
-<img src="https://media.discordapp.net/attachments/328204269931069441/607946209151418378/image0.jpg" width="471.4" height="391"/>
-<img src="https://media.discordapp.net/attachments/767820784441098264/767820991208095774/image0.png" width="387.5" height="391"/>
+![Report](https://media.discordapp.net/attachments/328204269931069441/607946209151418378/image0.jpg)
+![Ban](https://media.discordapp.net/attachments/767820784441098264/767820991208095774/image0.png)
 
 # March 2020
 ## St_Helena
 On March 26, Ninjacreeper14 founded St_Helena which was named after the real-world location. Existing on an isolated island in the middle of the Atlantic Ocean, St_Helena began as a mound of sand and dirt. Ninja began by transporting important resources such as one grass block, a sapling, crops, and some sheep he bought from lkslks001. 
-<img src="https://media.discordapp.net/attachments/666673627067842560/735015108715216896/2020-07-21_01.03.11.png" height="361" width="575.5"/>
-<img src="https://media.discordapp.net/attachments/767820784441098264/767821859491151904/image0.png" height="361" width="234.5"/>
+![Town](https://media.discordapp.net/attachments/666673627067842560/735015108715216896/2020-07-21_01.03.11.png)
+![Map](https://media.discordapp.net/attachments/767820784441098264/767821859491151904/image0.png)
 
 ## Africa
 Later on lkslks001 invited St_Helena to join the Nation of Africa, which Ninjacreeper14 gladly accepted. Ninja went on to meet Benjiii1, rimflakes, JamessV and Pontus. St_Helena continued to prosper as Ninja continued to mine gold, expand the island, and breed his sheep. He would go on to communicate with many other players such as whitetiger131, StarWarsNerd0322, Crowblers, and paleles. 
-<img src="https://cdn.discordapp.com/attachments/767820784441098264/767902228005781534/2020-06-02_20.56.42.png"/>
+![Walter](https://cdn.discordapp.com/attachments/767820784441098264/767902228005781534/2020-06-02_20.56.42.png)
 
 # May 2020
 ## Atlantic
@@ -38,9 +38,9 @@ On May 25th, Benjiii1 and rimflakes were transporting villagers across the Atlan
 ## MCMMO Achievements
 In the beginning of the summer, Ninjacreeper14 decided to fish his MCMMO skill all the way to level 1,000. Ninja would spend three hours per day fishing in his town. He caught many epic things such as prismarine shards, ghast tears, and totems of undying. Ninja also caught some rare tools such as a Mending/Infinity bow and a diamond pickaxe with fortune and silk touch on it. Hungry for more fishing, Ninja joined the official fishing MCMMO party which was created by imnyrsik. The party would fish in one big group because shared EXP leveled up the skill faster. Finally, on July 25th, Ninjacreeper14 caught the raw cod that pushed him past fishing level 1,000. Additionally, Ninja ended up being on the top of the /mctop of Fishing. The MCMMO leaderboards are determined by how early a player joins the server. The earlier you joined, the higher up on the leaderboard your name appears. Since he joined on the day of the server’s launch, Ninja took the top spot on the leaderboard.
 After completing Fishing, Ninja would go on to max out other important MCMMO skills. Ninja first maxed out Mining and Repair. This would automatically max out the child-skills, Smelting and Salvage. Later on he would reach Excavation 1,000 and Acrobatics 1,000. Ninja is currently focusing his grinding towards the farming skills such as herbalism and woodcutting.
-<img src="https://media.discordapp.net/attachments/595501802074406932/736455211605950464/w.PNG"/>
-<img src="https://cdn.discordapp.com/attachments/767820784441098264/767891577611223070/2020-07-28_20.13.21.png" width="327" height="184"/>
-<img src="https://cdn.discordapp.com/attachments/767820784441098264/767890914097102878/2020-07-25_00.10.17.png" width="490.5" height="276"/>
+![Leaderboard](https://media.discordapp.net/attachments/595501802074406932/736455211605950464/w.PNG)
+![Pickaxe](https://cdn.discordapp.com/attachments/767820784441098264/767891577611223070/2020-07-28_20.13.21.png)
+![1,000](https://cdn.discordapp.com/attachments/767820784441098264/767890914097102878/2020-07-25_00.10.17.png)
 
 
 ## The Plan
