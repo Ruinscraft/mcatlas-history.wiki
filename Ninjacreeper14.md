@@ -20,9 +20,9 @@ Ninjacreeper14 did not like the “No killing players in the wild” rule. Ninja
 ![Report](https://media.discordapp.net/attachments/328204269931069441/607946209151418378/image0.jpg)
 ![Ban](https://media.discordapp.net/attachments/767820784441098264/767820991208095774/image0.png)
 
-# March 2020
+# May 2020
 ## St_Helena
-On March 26, Ninjacreeper14 founded St_Helena which was named after the real-world location. Existing on an isolated island in the middle of the Atlantic Ocean, St_Helena began as a mound of sand and dirt. Ninja began by transporting important resources such as one grass block, a sapling, crops, and some sheep he bought from lkslks001. 
+On May 12, Ninjacreeper14 founded St_Helena which was named after the real-world location. Existing on an isolated island in the middle of the Atlantic Ocean, St_Helena began as a mound of sand and dirt. Ninja began by transporting important resources such as one grass block, a sapling, crops, and some sheep he bought from lkslks001. 
 ![Town](https://media.discordapp.net/attachments/666673627067842560/735015108715216896/2020-07-21_01.03.11.png)
 ![Map](https://media.discordapp.net/attachments/767820784441098264/767821859491151904/image0.png)
 
@@ -37,7 +37,6 @@ Afterwards, dogbat approached Ninja and invited him to join the Atlantic nation.
 ## Conflict with the Africans
 On May 25th, Benjiii1 and rimflakes were transporting villagers across the Atlantic Ocean. Ninjacreeper14 noticed this on the dynmap and decided to kill their villager before they could reach Africa. Angry with my attempt to assassinate their brown man, rimflakes traveled to St_Helena to exact revenge. With the help of his epic PVP skills (and a strength potion), Ninja fought rimflakes and caused him to combat log. Later that evening Ninja and rimflakes would have a duel at St_Helena. Due to the lag from the x-ray plugin, Ninja’s game ended up crashing. Ashamed that he logged during a duel, Ninja allowed the army of players to slaughter him as punishment. This death caused the first skull of Ninjacreeper14 to enter the market.
 
-# July 2020
 ## MCMMO Achievements
 In the beginning of the summer, Ninjacreeper14 decided to fish his MCMMO skill all the way to level 1,000. Ninja would spend three hours per day fishing in his town. He caught many epic things such as prismarine shards, ghast tears, and totems of undying. Ninja also caught some rare tools such as a Mending/Infinity bow and a diamond pickaxe with fortune and silk touch on it. Hungry for more fishing, Ninja joined the official fishing MCMMO party which was created by imnyrsik. The party would fish in one big group because shared EXP leveled up the skill faster. Finally, on July 25th, Ninjacreeper14 caught the raw cod that pushed him past fishing level 1,000. Additionally, Ninja ended up being on the top of the /mctop of Fishing. The MCMMO leaderboards are determined by how early a player joins the server. The earlier you joined, the higher up on the leaderboard your name appears. Since he joined on the day of the server’s launch, Ninja took the top spot on the leaderboard.
 After completing Fishing, Ninja would go on to max out other important MCMMO skills. Ninja first maxed out Mining and Repair. This would automatically max out the child-skills, Smelting and Salvage. Later on he would reach Excavation 1,000 and Acrobatics 1,000. Ninja is currently focusing his grinding towards the farming skills such as herbalism and woodcutting.
