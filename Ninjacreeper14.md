@@ -6,8 +6,11 @@ Ninjacreeper14 joined MCAtlas at its launch. He wandered around the map and then
 ![Edge](https://media.discordapp.net/attachments/156115452563685376/595470568485158932/2019-07-01_23.26.24.png)
 
 ## Coast_City
-Ninja decided to join Coast_City which was created by [REDACTED]. Coast_City was a community of players living on the southern tip of Greenland. The mines beneath the city had a surprisingly large amount of gold, so Ninja spent the majority of his time getting rich. He also enjoyed breeding turtles in the farm and exploring the Nether. Ninja built an epic base into one of the mountains. After a couple of months Coast_City fell due to inactivity. The ruins, and what’s left of Ninja’s base, are still present to this day.
-
+Ninja decided to join Coast_City which was created by moons0910. Coast_City was a community of players living on the southern tip of Greenland. The mines beneath the city had a surprisingly large amount of gold, so Ninja spent the majority of his time getting rich. He also enjoyed breeding turtles in the farm and exploring the Nether. Ninja built an epic base into one of the mountains. After a couple of months Coast_City fell due to inactivity. The ruins, and what’s left of Ninja’s base, are still present to this day.
+![Town](https://media.discordapp.net/attachments/767820784441098264/767970160517972008/2020-10-19_22.47.50.png)
+![Landscape](https://media.discordapp.net/attachments/767820784441098264/767970137738575882/2020-10-19_22.55.22.png)
+![Mountain](https://media.discordapp.net/attachments/767820784441098264/767970182807159854/2020-10-19_22.46.54.png)
+![Base](https://media.discordapp.net/attachments/767820784441098264/767970226650087424/2020-10-19_22.46.40.png)
 ![Coastal](https://media.discordapp.net/attachments/767820784441098264/767826959278800946/image0.png)
 
 # August 2019
@@ -40,6 +43,7 @@ In the beginning of the summer, Ninjacreeper14 decided to fish his MCMMO skill a
 After completing Fishing, Ninja would go on to max out other important MCMMO skills. Ninja first maxed out Mining and Repair. This would automatically max out the child-skills, Smelting and Salvage. Later on he would reach Excavation 1,000 and Acrobatics 1,000. Ninja is currently focusing his grinding towards the farming skills such as herbalism and woodcutting.
 ![Leaderboard](https://media.discordapp.net/attachments/595501802074406932/736455211605950464/w.PNG)
 ![1,000](https://cdn.discordapp.com/attachments/767820784441098264/767890914097102878/2020-07-25_00.10.17.png)
+![Fish](https://media.discordapp.net/attachments/767820784441098264/767970117870157854/2020-10-19_23.13.39.png)
 ![Excavation](https://cdn.discordapp.com/attachments/767820784441098264/767924826403766292/2020-08-13_22.41.37.png)
 ![Acrobatics](https://media.discordapp.net/attachments/767820784441098264/767925121863778314/2020-08-20_12.30.40.png?width=878&height=494)
 
@@ -64,3 +68,4 @@ When Ninja initially defended dogbat on the forums, there still hadn’t been en
 
 ## St_Helena Becoming Rich
 As time passed, Ninjacreeper14 started to devote more of his time to mining. Ninja looked up some real-world gold deposits and tested out a few locations until he found one which yielded massive returns. Contrary to the popular mining method of using haste potions, Ninja would only strip mine with one pickaxe, and he would dig five blocks sideways in hopes of exposing more ores. Whenever he dug up two gold deposits a once he would use his super breaker. Ninja would also mine coal and redstone to repair his pickaxe when he could. As of October 17th, St_Helena has 66k gold in the bank!
+![Stats](https://media.discordapp.net/attachments/767820784441098264/768171100403138580/image0.png)
