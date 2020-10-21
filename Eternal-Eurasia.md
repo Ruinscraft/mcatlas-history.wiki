@@ -9,6 +9,8 @@ Eurasia is one of the largest nations ever seen on the server and the largest ex
 
 Eurasia was created through merging of Poland and the Roman Empire. It was initially called the Polish Empire. The merging caused a strain in Poland-Germany relations, as the [German Empire](German-Empire) was already afraid of Poland claiming their existing and potential towns. The was ended with the fall of the German Empire.
 
+
+CAPPP!!!! THIS POST IS CAP!!!!!!!! NO FACTS!!!!!!!!!
 After reaching 350 members, a vote was held to rename the nation. Initially, _The Commonwealth_ was suggested, but the name ended up being Eurasia. After the fall of the German Empire in February, Eurasia claimed a large part of its member towns, causing it to grow to over 500 members.
 
 Through September and October 2020, it would maintain a position as the biggest and most powerful nation on the server until it was surpassed by [USSR](USSR) on October 4th, although it would regain its position a few days later.
