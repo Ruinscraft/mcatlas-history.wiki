@@ -9,3 +9,5 @@ On March 25, 2020, [Prussia](Prussia) (owned by Naltz113) reformed the German Em
 
 ### **The Final Order** (May 14th, 2020 - May 14th 2020)
 The Final German Empire - eventually renamed "Imperium of the Boys" - was created by Boo_Mac and the rest of the Rome Raiders soon after the fall of the second empire. It quickly rose from Land status to Imperium status, shortly boasting over 150 members. Eventually, with the banning of [superiorob](superiorob), the group started to die down. This nation lasted about 4 minutes.
+
+DID MAD SHIT!!!!!!!!!!!! DID ALOT OF SHIT!!!!!!!!! PISSED!!!!!!!!!!!! FUCKED!!!!!!!!!!!!!! 
