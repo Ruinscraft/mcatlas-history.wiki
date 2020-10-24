@@ -124,9 +124,10 @@
  * [August 2, 2020](August-2,-2020)
  * [Dogban](Dogban)
 ### Landmarks
+ * [The Great Korean Clock](The-Great-Korean-Clock)
 ### Other
-* [The Von Bohema Family](Von-Bohema-Family)
-* [Ink Collection](https://github.com/Ruinscraft/mcatlas-history/wiki/Ink#collection)
-* [E-Bruh](E-Bruh)
-* [Tyranny](Tyranny)
-* [Centre Party of Eurasia](Centre-Party-of-Eurasia)
+ * [The Von Bohema Family](Von-Bohema-Family)
+ * [Ink Collection](https://github.com/Ruinscraft/mcatlas-history/wiki/Ink#collection)
+ * [E-Bruh](E-Bruh)
+ * [Tyranny](Tyranny)
+ * [Centre Party of Eurasia](Centre-Party-of-Eurasia)
