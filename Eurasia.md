@@ -7,7 +7,7 @@ Eurasia is one of the largest nations ever seen on the server. It is ruled by [K
 ***
 # History
 
-Old map of the Eurasian continent created by Kamiheartlemon (as od 01.01.2020)
+Old map of the Europe created by Kamiheartlemon (as od 01.01.2020)
 ![](https://cdn.discordapp.com/attachments/660302816429998080/662120491770970147/Nations-2.png)
 
 Eurasia was created through merging of Poland and the Roman Empire. It was initially called the Polish Empire. The merging caused a strain in Poland-Germany relations, as the [German Empire](German-Empire) was already afraid of Poland claiming their existing and potential towns. The was ended with the fall of the German Empire.
