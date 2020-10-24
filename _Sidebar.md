@@ -64,10 +64,10 @@
  * [Polynesia](Polynesia)
  * [Portugal](Portugal)
  * [Roman Republic](Roman-Republic)
+ * [Soviet Union](Soviet-Union)
  * [Taiping](Taiping)
  * [Terra Australis](Terra-Australis)
  * [United States](United-States)
- * [USSR](USSR)
 ### Players
  * [\_\_Jesuss__](__Jesuss__)
  * [CalebPlaysGames](CalebPlaysGames)
