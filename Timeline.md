@@ -202,5 +202,6 @@
 
 ## October 2020
 
-**Oct 4th** [USSR](USSR) passes [Eurasia](Eternal-Eurasia) in total residents.
-**Oct 23th**  [USSR](USSR) is the only nation with 120 claim bonus, as other  nations that used to be huge are in a decline.
+**Oct 4th** [Soviet Union](Soviet-Union) passes [Eurasia](Eternal-Eurasia) in total residents.
+
+**Oct 23th**  [Soviet Union](Soviet-Union) is the only nation with 120 claim bonus, as other  nations that used to be huge are in a decline.
