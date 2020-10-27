@@ -15,3 +15,5 @@ With these statements in mind, we hope to encourage a nation of unorthodox towns
 ***
 
 Towns include Preston, Hupperdook, The_Commonwealth, Norfolk, Zaqistan, BeanLand, the capital Yardsale, Tyrone, and canader.
+
+Update: Nation is mostly inactive now, town of Tyrone is now the nation of Alaskan Kekistan, nation was renamed to "Aindaho" to better represent its purpose on the server.
