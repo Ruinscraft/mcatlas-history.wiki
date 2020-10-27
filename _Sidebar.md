@@ -97,7 +97,6 @@
  * [MrBobBoy](MrBobBoy)
  * [Naltz113](Naltz113)
  * [Nero](Nero)
- * [Ninjacreeper14](Ninjacreeper14)
  * [OGChriss](OGChriss)
  * [oBillions](oBillions)
  * [OinkerCertified](https://github.com/Ruinscraft/mcatlas-history/wiki/OinkerCertified)
