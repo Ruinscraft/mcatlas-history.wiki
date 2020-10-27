@@ -13,7 +13,7 @@ You can browse the wiki by using the right-hand sidebar, or by clicking [Blue Co
 
 ### [Timeline](Timeline)
 
-See an ongoing timeline of the server as it has progressed!!
+See an ongoing timeline of the server as it has progressed!
 
 If you want to add to the timeline, please make sure you use correct dates, and that that event is relevant to server history.
 
