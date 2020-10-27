@@ -70,3 +70,6 @@ When Ninja initially defended dogbat on the forums, there still hadn’t been en
 ## St_Helena Becoming Rich
 As time passed, Ninjacreeper14 started to devote more of his time to mining. Ninja looked up some real-world gold deposits and tested out a few locations until he found one which yielded massive returns. Contrary to the popular mining method of using haste potions, Ninja would only strip mine with one pickaxe, and he would dig five blocks sideways in hopes of exposing more ores. Whenever he dug up two gold deposits a once he would use his super breaker. Ninja would also mine coal and redstone to repair his pickaxe when he could. As of October 17th, St_Helena has 66k gold in the bank!
 ![Stats](https://media.discordapp.net/attachments/767820784441098264/768171100403138580/image0.png)
+
+## Name Change
+On October 25, Ninjacreeper14 got tired of his old username and decided to change it. His new username is now topaz__ which was inspired from an music artist that he listens to. He now prefers to be addressed as “topaz” instead of “ninja”. Topaz plans on trying this name out for a few months and possibly changing it later.
