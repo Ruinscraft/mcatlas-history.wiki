@@ -1,0 +1,1 @@
+New Gelderland was a town made by player Zankerwous. It was located in India and was in the nation called India. Zankerwous and other players wanted to break free from India so Zankerwous made a nation called Dutch-east, which many players joined. New Gelderland fell sometime in August when Zankerwous decided to make a new town called Birdville (renamed to Tianguo) in China.
