@@ -12,7 +12,6 @@
  * [Berlin](Berlin)
  * [Brazil](Brazil)
  * [Bruh](Bruh)
- * [Brussels](Brussels)
  * [Chiloe](Chiloe)
  * [Eastlik Heaven](Eastlik-Haven)
  * [Forks](Forks)
