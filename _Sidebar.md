@@ -26,7 +26,6 @@
  * [Lechograd](Lechograd)
  * [Leningrad](Leningrad)
  * [Mecca](Mecca)
- * [New_Gelderland](New_Gelderland)
  * [Palestine](Palestine)
  * [Platano Power](Platano-Power)
  * [Poopy Droopy](Poopy-Droopy)
