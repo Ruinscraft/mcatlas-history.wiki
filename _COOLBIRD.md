@@ -1,1 +1,0 @@
-Coolbird is simply the greatest player on Mcatlas.
