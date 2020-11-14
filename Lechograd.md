@@ -1,6 +1,6 @@
 ***
 # Overview
-**Lechograd** is a town near [Warszawa](Warszawa). It consists of nine chunks, eight of which are mined out - some as low as to bedrock level - and surround Lechograd proper, or the Lechograd Tower. The town is the capital of the Lechina Empire.
+**Lechograd** is a town near [Warszawa](Warszawa). It consists of nine chunks, eight of which are mined out - some as low as to bedrock level - and surround Lechograd proper, or the Lechograd Tower. The town used to be the capital of the Lechina Empire, until the nation's fall.
 
 *"Bić kurwy i złodzieji" (beat whores and thieves)* - town motto
 
