@@ -129,5 +129,5 @@
  * [The Von Bohema Family](Von-Bohema-Family)
  * [Ink Collection](https://github.com/Ruinscraft/mcatlas-history/wiki/Ink#collection)
  * [E-Bruh](E-Bruh)
- * [Tyranny](Tyranny)
+ * [Tyranny](TRANNY!)
  * [Centre Party of Eurasia](Centre-Party-of-Eurasia)
