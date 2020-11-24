@@ -124,6 +124,7 @@
  * [The Great Rome Raid](The-Great-Rome-Raid)
  * [August 2, 2020](August-2,-2020)
  * [Dogban](Dogban)
+ * [2020 election name change](2020-election-name-change)
 ### Landmarks
  * [The Great Korean Clock](The-Great-Korean-Clock)
 ### Other
