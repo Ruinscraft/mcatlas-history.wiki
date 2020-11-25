@@ -98,9 +98,9 @@
  * [Nero](Nero)
  * [OGChriss](OGChriss)
  * [oBillions](oBillions)
- * [OinkerCertified](https://github.com/Ruinscraft/mcatlas-history/wiki/OinkerCertified)
+ * [OinkerCertified](OinkerCertified)
  * [onag](onag)
- * [paleles](https://github.com/Ruinscraft/mcatlas-history/wiki/paleles)
+ * [paleles](paleles)
  * [RA4](RA4)
  * [r0xANDt0l](r0xANDt0l)
  * [Soverhs](soverhs)
@@ -112,7 +112,6 @@
  * [whitetiger131](whitetiger131)
  * [xXBeniXxCRAFT](xXBeniXxCRAFT)
  * [ZavidLife](ZavidLife)
- * [YummyLuv](YummyLuv)<br/> 
 ### Events
  * [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event)
  * [The 1st Battle of Parnaiba](The-1st-Battle-of-Parnaiba)
