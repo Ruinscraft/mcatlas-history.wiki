@@ -4,7 +4,7 @@
 ![Prussia From High Up - Picture by TheTrueMunchkin](https://i.imgur.com/IpJxeEY.png)
 ***
 # Overview    
-Prussia was a town with spawn located in modern day Western Poland, that was founded on October 13th, 2019 by Naltz113. Prussia's peak resident count was reached in early January 2020 at 37 residents. The town was most notable for being a major town in [The German Empire](German-Empire). Prussia fell on October 3rd, 2020, due to inactivity of its final citizen.
+Prussia was a town with spawn located in modern day Western Poland, that was founded on October 13th, 2019 by Naltz113. Prussia's peak resident count was reached in early January 2020 at 37 residents. The town was most notable for being a major town in [The German Empire](German-Empire). Prussia fell on October 3rd, 2020, due to inactivity of its final citizen, and its territory was reset.
 ***
 
 # History
@@ -12,7 +12,21 @@ Initially named Gorzow (possibly after [Gorzów Wielkopolski](https://en.wikiped
 
 While now a shadow of its former self, Prussia once was at the center of population for most of the nations it has been a member of. With an active town base, its interests used to dominate the politics of whatever nation it was a part of. Prussian residents have filled out positions of Assistant, CoKing, 2nd in Command, and Leader of a number of nations. Many ex-Prussians now rule their new towns; notable ex-Prussians include TheTrueMunchkin (Keeper of [Ink](Ink)), Elegantt_ (Assistant in Yunkai Island), and DubDoesGams (Owner of South Africa).
 ***
+## Prussian Royal Ensign
+
 ![Prussian Royal Ensign](https://cdn.discordapp.com/attachments/615719589841731625/697960841479323648/atlasprussia.png)
+
+## A message adressed to [goyya](goyya), found on a prussian board
+
+![1](https://i.ma.ga/K4qnk.png)
+
+## A Monument to the [Rome Raiders](TRANNY!)
+
+![2](https://i.ma.ga/kmDQz.png)
+
+## A Monument to [moust4che2](moust4che2)
+
+![](https://i.ma.ga/Atvbr.png)
 ***
 # Timeline
 * Oct 13, 2019 - Gorzow founded by Naltz113; Gorzow joins Europa.
