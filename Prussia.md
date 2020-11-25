@@ -52,5 +52,5 @@ While now a shadow of its former self, Prussia once was at the center of populat
 ***
 
 # Legacy
-Since the fall of Prussia, another town, created by onder, used the name for itself. Said town existed on German land, near the German-Polish border. It was a part of the [Soviet Union](Soviet-Union). After onder's town fell, yet another one was created on the territories of original prussia, this time made by FreezableWaters. That town, however, changed its name to Szczecin, but continues to use the Prussia name for the nation it is the capital of.
+Since the fall of Prussia, another town, created by onder, used the name for itself. Said town existed on German land, near the German-Polish border. It was a part of the [Soviet Union](Soviet-Union). After onder's town was disbanded, yet another one was created on the territories of original prussia, this time made by FreezableWaters. That town, however, changed its name to Szczecin, but continues to use the Prussia name for the nation it is the capital of.
 ***
