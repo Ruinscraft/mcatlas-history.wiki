@@ -49,3 +49,8 @@ While now a shadow of its former self, Prussia once was at the center of populat
 * Apr 6, 2020  - Prussia for the 1st time since January 2020, has enough residents to claim land.
 * Apr 7, 2020  - Prussia's CoMayor, gearshift48, wins election for Chancellor of the German Empire; Resident Fruitgettis is named Lord Admiral, in charge of nation's maritime affairs.
 * Oct 3, 2020  - Prussia falls.
+***
+
+# Legacy
+Since the fall of Prussia, another town, created by onder, used the name for itself. Said town existed on German land, near the German-Polish border. It was a part of the [Soviet Union](Soviet-Union). After onder's town fell, yet another one was created on the territories of original prussia, this time made by FreezableWaters. That town, however, changed its name to Szczecin, but continues to use the Prussia name for the nation it is the capital of.
+***
