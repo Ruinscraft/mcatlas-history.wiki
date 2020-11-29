@@ -12,6 +12,6 @@ The destruction of the Caliphate would then lead to a great instability in the g
 
 To regain order, elections were quickly held, filling in any empty positions
 
-Wip
+The Caliphate was disbanded late July 2020, and Meereen now occupies the former capital.
 
 
