@@ -6,7 +6,7 @@
 # Territory
 The town consists of a town hall, also serving as Jengordyn's house, as well as plots belonging to citizens. It also has large fields of farmland. There is also a pathway leading to the border with Warszawa and West_Warszawa, as well as trash left by previous builders that is systematically being cleaned up.
 
-After the Prague annexation (29-09-20), it also includes many of its buildings, including the Aquarium, the Austrian Embassy and the Kaiser Memorial. These building are being rebuilt from the devastated state they were claimed in, as well as to fit Gdynia's aesthetic. The changing of all flags to Gdynia's is planned.
+After the Prague annexation (29-09-20), it also includes many of its buildings, including the Aquarium, the Austrian Embassy and the Kaiser Memorial. These building are being renovated from the devastated state they were claimed in, as well as to fit Gdynia's aesthetic. The changing of all flags to Gdynia's is planned.
 
 A popular tourist attraction in the city is a graveyard of Maystar2306's dead towns.
 ***
