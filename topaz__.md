@@ -6,7 +6,7 @@ Ninjacreeper14 joined MCAtlas at its launch. He wandered around the map and then
 ![Edge](https://media.discordapp.net/attachments/156115452563685376/595470568485158932/2019-07-01_23.26.24.png)
 
 ## Coastal_City
-Ninja decided to join Coastal_City which was created by [REDACTED]. Coastal_City was a community of players living on the southern tip of Greenland. The mines beneath the city had a surprisingly large amount of gold, so Ninja spent the majority of his time getting rich. He also enjoyed breeding turtles in the farm and exploring the Nether. Ninja built an epic base into one of the mountains. After a couple of months Coastal_City fell due to inactivity. The ruins, and what’s left of Ninja’s base, are still present to this day.
+Ninja decided to join Coastal_City which was created by ███████. Coastal_City was a community of players living on the southern tip of Greenland. The mines beneath the city had a surprisingly large amount of gold, so Ninja spent the majority of his time getting rich. He also enjoyed breeding turtles in the farm and exploring the Nether. Ninja built an epic base into one of the mountains. After a couple of months Coastal_City fell due to inactivity. The ruins, and what’s left of Ninja’s base, are still present to this day.
 
 ![Coastal](https://media.discordapp.net/attachments/767820784441098264/767826959278800946/image0.png)
 
