@@ -1,7 +1,7 @@
 ***
 # Overview
 
-Eurasia is one of the largest nations ever seen on the server. It is ruled by [King Kami the First](kamiheartlemon) and the [Centre Party of Eurasia](Centre-Party-of-Eurasia). Its cities are located mostly in Europe, but some exist around the whole map. It has over 400 citizens living in 70+ towns. Its capital is [Warszawa](Warszawa).
+Eurasia was one of the largest nations ever seen on the server. It is ruled by [King Kami the First](kamiheartlemon) and the [Centre Party of Eurasia](Centre-Party-of-Eurasia). Its cities are located mostly in Europe, but some exist around the whole map. It has over 200+ citizens living in 40+ towns. Its capital is [Warszawa](Warszawa).
 ***
 ![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/117e419e-1894-40ba-81b8-ca932221601e/d8v3yqe-72b3a123-f823-4738-a9d2-ed2c1a34ba9d.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzExN2U0MTllLTE4OTQtNDBiYS04MWI4LWNhOTMyMjIxNjAxZVwvZDh2M3lxZS03MmIzYTEyMy1mODIzLTQ3MzgtYTlkMi1lZDJjMWEzNGJhOWQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.JGcXJ5azuDcemIaCIJkZk8JAz1j341nQYH24Qur_dAw)
 ***
@@ -16,4 +16,8 @@ After reaching 350 members, a vote was held to rename the nation. Initially, _Th
 Source: Warszawa's museum.
 
 Through September and October 2020, it would maintain a position as the biggest and most powerful nation on the server until it was surpassed by [USSR](Soviet-Union) on October 4th, although it would regain its position a few days later, and lose it for good when London and [Bruh](Bruh) left it.
+
+Ever since the creation of the Soviet Union, Eurasia has been on a steady decline, dropping from 400+ people, and over 70 towns, to 230 residents, and 42 towns, the nation currently is losing more people then it is gaining.
+
+The Worker's Republic of the Soviet Union has been stunting the growth of Eurasia, as the new state is currently growing at an alarming rate, many fear that the Soviet Union might overtake the Kingdom, and one day might take it down.
 ***
