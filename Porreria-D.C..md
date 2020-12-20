@@ -17,3 +17,13 @@ In one single night, when it was thought that Porreria_D.C. couldn't get more la
 These images were seen by admins, and he got banned permanently for using hacks and inflating a town with so many alts. His last will, was a threat upon now called Toussaint; he claimed a plot next to the town and threatened Troncatcomfy with a giant building supposedly to tactically throw TNTs to his town spawn. After CreateAlex's ban, admins deleted his town to let others make towns in that space.
 # Porreria nowadays
 The site of what it was Porreria is now claimed as Reborria, the main buildings are conserved as well.
+# Photos of Reborria
+Reborria was owned by WinderXP (CreateAlex's alt account) until the owner got banned and the town capitulated. The photos shown here denote also the usage of cheats by WinderXP (who took these photos, as you can see there are yellow boxes around the buildings)
+
+![](https://i.ibb.co/rprg9nB/2020-04-04-19-34-32.png)
+![](https://i.ibb.co/nrJxB11/2020-04-05-01-07-03.png)
+![](https://i.ibb.co/mvhzJKM/2020-04-05-23-48-15.png)
+![](https://i.ibb.co/PWWn2RN/2020-05-06-19-31-54.png)
+![](https://i.ibb.co/Gsx3SrX/2020-05-06-19-31-44.png)
+![](https://i.ibb.co/Q9c5YF0/2020-04-06-23-48-09.png)
+![](https://i.ibb.co/LpxCZXY/2020-04-06-19-34-55.png)
