@@ -205,3 +205,7 @@
 **Oct 4th** [Soviet Union](Soviet-Union) passes [Eurasia](Eurasia) in total residents.
 
 **Oct 23th**  [Soviet Union](Soviet-Union) is the only nation with 120 claim bonus, as other  nations that used to be huge are in a decline.
+## December 2020
+Kamiheartlemon quits MCATLAS until Early 2021, putting death044 in charge as de-facto temporary king.
+
+**Dec 20th**  [Eurasia](Eurasia) Hypes up tension between Soviet Union, war has been discussed between both sides.
