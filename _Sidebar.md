@@ -125,6 +125,7 @@
  * [August 2, 2020](August-2,-2020)
  * [Dogban](Dogban)
  * [2020 election name change](2020-election-name-change)
+ * [Eurasia Soviet War](Eurasia Soviet War)
 ### Landmarks
  * [The Great Korean Clock](The-Great-Korean-Clock)
 ### Other
