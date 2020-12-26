@@ -23,3 +23,4 @@ alt="Sumer" width="240" height="180" border="10" /></a> (click for video)
 
 ![Ur](https://i.imgur.com/Mtj1Tgl.jpg)
 
+![](https://cdn.discordapp.com/attachments/328204269931069441/790840823209656320/2020-12-21_23.41.31.png)
