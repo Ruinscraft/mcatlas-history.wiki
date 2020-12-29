@@ -1,7 +1,7 @@
 ***
 # Overview
 
-Warszawa is the capital of [Eurasia](Eurasia), ruled by [King Kami the First](kamiheartlemon). It is named after [the real-life capital of Poland](https://en.m.wikipedia.org/wiki/Warsaw). Its number of citizens usually varies between 100-130. It takes up a large portion of Poland's map, and is located in central to eastern Poland as well as the Kalingrad Oblast, with single chunks reaching Slovakia and Lithuana. It does not, however, reach Poland's eastern border. It borders [Gdynia](Gdynia) and West_Warszawa to the West and [Lechograd](Lechograd) to the East. It is connected to Bialystok, Romania, [Kyiv](Kyiv) and Leningrad through a series of roads.
+Warszawa is the capital of [Eurasia](Eurasia), ruled by [King Kami the First](kamiheartlemon). It is named after [the real-life capital of Poland](https://en.m.wikipedia.org/wiki/Warsaw). Its number of citizens usually varies between 100-130. It takes up a large portion of Poland's map, and is located in central to eastern Poland as well as the Kaliningrad Oblast, with single chunks reaching Slovakia and Lithuana. It does not, however, reach Poland's eastern border. It borders [Gdynia](Gdynia) and West_Warszawa to the West and [Lechograd](Lechograd) to the East. It is connected to Romania, [Kyiv](Kyiv) and Leningrad through a series of roads.
 
 ***
 # History
