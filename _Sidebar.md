@@ -53,7 +53,6 @@
  * [Caliphate](Caliphate)
  * [Columbia](Columbia)
  * [Eurasia](Eurasia)
- * [France](France)
  * [German Empire](German-Empire)
  * [Holy Roman Empire](Holy-Roman-Empire)
  * [Idaho](Idaho)
