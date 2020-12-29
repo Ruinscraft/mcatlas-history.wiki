@@ -1,5 +1,5 @@
 ***
-_“I was only an aspiring Dictator, never a real Dictator”_ -  Augusto Pinochet
+_“I was only an aspiring Dictator, never a real Dictator”_ -  Augusto Pinochet, a dictator
 ***
 # Overview
 
