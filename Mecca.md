@@ -6,7 +6,7 @@ After JoeytheSteve was permanently banned for spamming the server with bots, Pol
 
 Mecca fell in early May as a result of Polyyp's inactivity.
 
-It was recreated by Jacksoncraft457 soon after its downfall and is currently part of the nation of Mughal, and haD 4 members, until it fell in late June, 2020.
+It was recreated by Jacksoncraft457 soon after its downfall and was apart of the nation of Mughal, and had 4 members, until it fell in late June, 2020.
 
 Mecca sits abandoned. 
 
