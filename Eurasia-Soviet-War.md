@@ -10,9 +10,9 @@ Eurasian Coalition:
 • The Kingdom of Romania
 
 Soviet Union:
-• Union of Soviet Socialist Republics
-• Caucasian S.S.R
+*• Union of Soviet Socialist Republics
+*• Caucasian S.S.R
 
 Timeline:
-• 20th December: War is declared by Co-King death044
-• 23rd December: France withdraws from the war, with Emperor Pumfee declaring the nation to be officially neutral and forever now peaceful.
+*• 20th December: War is declared by Co-King death044
+*• 23rd December: France withdraws from the war, with Emperor Pumfee declaring the nation to be officially neutral and forever now peaceful.
