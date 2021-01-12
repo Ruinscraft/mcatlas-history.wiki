@@ -2,3 +2,5 @@ Korea is one of the first nations in MCAtlas, initially called North Korea, foun
 
 The famous missile of Pyongyang:
 ![The famous missile of Pyongyang](https://i.imgur.com/HI7xHox.jpg)
+
+In the beginning, Asia was dominated by China, Japan, North Korea, and South Korea. Later on, South Korea fell and joined with North Korea and became Korea.
