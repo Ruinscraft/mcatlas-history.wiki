@@ -134,6 +134,7 @@
  * [The Great Korean Clock](The-Great-Korean-Clock)
 ### Other
  * [The Von Bohema Family](Von-Bohema-Family)
+ * [The Veuzemont Dynasty](Veuzemont-Dynasty)
  * [Ink Collection](https://github.com/Ruinscraft/mcatlas-history/wiki/Ink#collection)
  * [E-Bruh](E-Bruh)
  * [Tyranny](TRANNY!)
