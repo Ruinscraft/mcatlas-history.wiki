@@ -1,12 +1,14 @@
 ***
 # Overview
 
-**Holy Roman Empire (HRE)**, occasionally referred to as **Grosdeutschland[sic]**, **Holy Roman Egirls**, or even **Kingdom of SEX**, is a nation started on July 10th 2020. Its capital was Stalone, and its head Kaiser WeeEejit. It used to include the towns of Flueelapass, [Viennagrad](Vienna), Copenhagen, [Prussia](Prussia), before their departure to join the [USSR](USSR) (or fall in the case of Prussia). Its current capital is Isola_dElba, and it consists of Berlin-Centre, Liverpool and JoeBoneyTown2. It peaked at 198 residents.
+**The Holy Roman Empire (HRE)**, occasionally referred to as **Grosdeutschland[sic]**, **Holy Roman Egirls**, or even **Kingdom of SEX**, is a general Central-European nation. Its latest capital was Stalone, and its last leader, Kaiser WeeEejit. It last included the towns of Flueelapass, [Viennagrad](Vienna), [Copenhagen](Copenhagen), [Prussia](Prussia), before their departure to join the [USSR](USSR) (or fall in the case of Prussia). Its current capital is Isola_dElba, and it consists of Berlin-Centre, Liverpool and JoeBoneyTown2. It peaked at 198 residents.
 
 ***
-# History
+## The First HRE
+The First HRE was created through Vienna and Copenhagen by Mijo6000. It is important to MCAtlas History and was historically a large nation.
 
-The SPQR, a nation considered a predecessor of the HRE, was founded on July 24th 2020 and deleted on July 10th 2020. After being shut down, it was quickly recreated and renamed.
+## The Second HRE
+The SPQR, a nation considered a predecessor of the second HRE, was founded on July 24th 2020 and deleted on July 10th 2020. After being shut down, it was quickly recreated and renamed.
 
 On October 6th, Kaiser WeeEejit announced leaving the nation to "defeat Eurasia". Like many other towns, Stalone joined the USSR.
 
