@@ -1,0 +1,1 @@
+Copenhagen is a town based around the Island of Sjaelland and the city of Copenhagen started by AkselHolmsted on July 6th, 2019. It is sistered with Vienna and it is currently in the Soviet Union. It is a very significant town and region to the more ancient history of MCAtlas, especially for Europe.
