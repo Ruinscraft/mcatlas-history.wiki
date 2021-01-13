@@ -18,5 +18,5 @@ The French Empire currently officially also refers to itself as a or the Holy Ro
 ***
 # Important events
 
-The HRE took part in a conflict between Stalone and [Belgium](Belgium), Stalone and [Kyiv](Kyiv) and a [Lechograd](Lechograd) siege.
+The Second HRE took part in a conflict between Stalone and [Belgium](Belgium), Stalone and [Kyiv](Kyiv) and a [Lechograd](Lechograd) siege.
 ***
