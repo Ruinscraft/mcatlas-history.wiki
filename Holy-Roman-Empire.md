@@ -12,6 +12,9 @@ The SPQR, a nation considered a predecessor of the second HRE, was founded on Ju
 
 On October 6th, Kaiser WeeEejit announced leaving the nation to "defeat Eurasia". Like many other towns, Stalone joined the USSR.
 
+## Further Notes:
+The French Empire currently officially also refers to itself as a or the Holy Roman Empire (albeit, saying of French Veuzemont). And just like Germany, the lands of central Europe remain divided between nations.
+
 ***
 # Important events
 
