@@ -2,4 +2,4 @@
 
 On 20th December 2019, he created [Warszawa](Warszawa). It was a part of [the German Empire](German-Empire). Later on, he seceded from Germant and formed the nation of Poland, which quickly grew to be the biggest nation on the server. This resulted in a war between Poland and Germany (a national tradition for both of these nations). Poland later grew to become Eurasia, after merging with the Roman Empire.
 
-On 16th January 2021, Warszawa is deleted by accident. Kami uses this opportunity to resign from the Eurasian throne for good.
+On 16th January 2021, Warszawa was deleted by accident. Kami uses this opportunity to resign from the Eurasian throne for good.
