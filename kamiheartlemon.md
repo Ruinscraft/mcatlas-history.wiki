@@ -1,5 +1,5 @@
 **Kamiheartlemon** is a server helper and previous king of [Eurasia](Eurasia). He joined the server on 11th November 2019, and created the Middle Eastern town of Doha. The town was a member of Italy.
 
-On 20th December 2019, he created [Warszawa](Warszawa). It was a part of [the German Empire](German-Empire). Later on, he seceded from Germant and formed the nation of Poland, which quickly grew to be the biggest nation on the server. This resulted in a war between Poland and Germany (a national tradition for both of these nations). Polish Empire later grew to become Eurasia, after merging with the Roman Empire.
+On 20th December 2019, he created [Warszawa](Warszawa). It was a part of [the German Empire](German-Empire). Later on, he seceded from Germant and formed the nation of Poland, which quickly grew to be the biggest nation on the server. This resulted in a war between Poland and Germany (a national tradition for both of these nations). Poland later grew to become Eurasia, after merging with the Roman Empire.
 
 On 16th January 2021, Warszawa is deleted by accident. Kami uses this opportunity to resign from the Eurasian throne for good.
