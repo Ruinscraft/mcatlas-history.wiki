@@ -140,4 +140,3 @@
  * [Ink Collection](https://github.com/Ruinscraft/mcatlas-history/wiki/Ink#collection)
  * [E-Bruh](E-Bruh)
  * [Tyranny](TRANNY!)
- * [Centre Party of Eurasia](Centre-Party-of-Eurasia)
