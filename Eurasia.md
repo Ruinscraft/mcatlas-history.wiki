@@ -7,10 +7,10 @@ Eurasia is a nation located mostly in Europe. It is famous for being one of the 
 ***
 # History
 
-Old map of the Europe created by Kamiheartlemon (as od 01.01.2020)
+Old map of the Europe created by Kamiheartlemon (as of 01.01.2020)
 ![](https://cdn.discordapp.com/attachments/660302816429998080/662120491770970147/Nations-2.png)
 
-Eurasia was created through merging of Poland and the Roman Empire. Its capital was [Warszawa](Warszawa). It was initially called the Polish Empire. The merging caused a strain in Poland-Germany relations, as the [German Empire](German-Empire) was already afraid of Poland claiming their existing and potential towns. The conflict ended with the fall of the German Empire.
+Eurasia was created through merging of Poland and the Roman Empire. Its capital was [Warszawa](Warszawa), and king - [King Kami the First](kamiheartlemon). It was initially called the Polish Empire. The merging caused a strain in Poland-Germany relations, as the [German Empire](German-Empire) was already afraid of Poland claiming their existing and potential towns. The conflict ended with the fall of the German Empire.
 
 After reaching 350 members, a vote was held to rename the nation. Initially, _The Commonwealth_ was suggested, but the name ended up being Eurasia. After the fall of the German Empire in February, Eurasia claimed a large part of its member towns, causing it to grow to over 500 members. 
 
