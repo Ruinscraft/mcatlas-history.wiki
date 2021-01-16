@@ -16,4 +16,6 @@ In mid-January, Warszawa claimed territory previously belonging to Krakow. Its n
 
 ## Sudden end
 On midnight, 16th of January 2021 Kami accidentally deleted the town by typing /t delete instead of /t spawn. The fall of the city gathered crowds to a raid. The king quickly reclaimed most important chunks of the city, and had his riches (~500k gold) given back to him by admins. The reclaimed chunks were part of the [Soviet Union](Soviet-Union). Due to the fall, Kami announced his departure from Eurasia and crowned Gamer of Croatia its next king.
+
+The southernmost territories of the city were claimed by k0rnel, starting a new Krakow. The new town is part of the Soviet Union.
 ***
