@@ -1,6 +1,5 @@
-Kamiheartlemon joined the server on **November 11th 2019** and upon joining created the Middle Eastern town of Doha which joined Italy
-After about a month of playing kamiheartlemon got bored of Doha as there was not much to do for him.
+**Kamiheartlemon** is a server helper and previous king of [Eurasia](Eurasia). He joined the server on 11th November 2019, and created the Middle Eastern town of Doha. The town was a member of Italy.
 
-On December 20th created the town of **Warszawa** and joined the German Empire, the town grew quickly to up to 30 members and it was time for something different.In late December he formed the nation of Poland and quickly reached /n list 1 with over 60 members. This caused Poland to have conflict with German_Empire as they saw us a threat.
+On 20th December 2019, he created [Warszawa](Warszawa). It was a part of [the German Empire](German-Empire). Later on, he seceded from Germant and formed the nation of Poland, which quickly grew to be the biggest nation on the server. This resulted in a war between Poland and Germany (a national tradition for both of these nations). Polish Empire later grew to become Eurasia, after merging with the Roman Empire.
 
-In about January the nation was inactive for a while with many people leaving, however in early Febuary kamiheartlemon came back to revive Poland and made it active again, in Febuary 9th he became King alongside windows_virus in the merged nation with Roman_Empire known today as Eurasia,the nation reaches huge success and remains at #1 for about 3months
+On 16th January 2021, Warszawa is deleted by accident. Kami uses this opportunity to resign from the Eurasian throne for good.
