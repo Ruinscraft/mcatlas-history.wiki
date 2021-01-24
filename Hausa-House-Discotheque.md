@@ -8,7 +8,7 @@
 ***
 
 
-**Hausa House** has its complete collection of the musik discs, but apart from those, you can request the following songs from the DJ to be played:
+**Hausa House** has its complete collection of the music discs, but apart from those, you can request the following songs from the DJ to be played for you:
 
 * 1812 Overture
 * 7th Element
