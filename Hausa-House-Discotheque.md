@@ -1,4 +1,4 @@
-**Hausa House** is an atmospheric music and dance club in [Abuja](Abuja), [Nigeria](Nigeria), located near the village of Kwali, right next to Mgbafor Bush Market, you can't miss it. Ideal place for celebrating New Year's Eve, birthdays, other memorable events or for just random partying. All visitors are welcome!
+**Hausa House** is an atmospheric music and dance club in [Abuja](Abuja), [Nigeria](Nigeria), located near the **village of Kwali**, right next to **Mgbafor Bush Market**, you can't miss it. Ideal place for celebrating New Year's Eve, birthdays, other memorable events or for just random partying. All visitors are welcome!
 
 ![Location ot the club](https://user-images.githubusercontent.com/67900941/105632624-6fbf3d80-5e54-11eb-88c8-7cd3778297e6.jpg)
 
