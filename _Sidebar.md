@@ -140,4 +140,4 @@
  * [Ink Collection](https://github.com/Ruinscraft/mcatlas-history/wiki/Ink#collection)
  * [E-Bruh](E-Bruh)
  * [Tyranny](TRANNY!)
- * [Museum of Classic Movie Monsters](Museum of Classic Movie Monsters)
+ * [Museum of Classic Movie Monsters](Museum-of-Classic-Movie-Monsters)
