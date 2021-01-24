@@ -133,6 +133,7 @@
  * [2020 election name change](2020-election-name-change)
  * [Eurasia Soviet War](Eurasia-Soviet-War)
 ### Landmarks
+ * [Abuja City Gate](Abuja-City-Gate)
  * [The Great Korean Clock](The-Great-Korean-Clock)
 ### Other
  * [The Von Bohema Family](Von-Bohema-Family)
