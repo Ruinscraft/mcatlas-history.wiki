@@ -1,4 +1,4 @@
-The **Museum of Classic Movie Monsters** is a unique collection of artefacts mostly from the Golden Age of sci-fi, horror and monster movies, located in [Abuja](Abuja), [Nigeria](Nigeria). It can be found in Millenium Park, behind the clock tower. All visitors are welcome!
+The **Museum of Classic Movie Monsters** is a unique collection of artefacts mostly from the Golden Age of sci-fi, horror and monster movies, located in [Abuja](Abuja), [Nigeria](Nigeria). It can be found in **Millenium Park**, behind the **Clock Tower**. All visitors are welcome!
 
 ![Location of the museum](https://user-images.githubusercontent.com/67900941/105632624-6fbf3d80-5e54-11eb-88c8-7cd3778297e6.jpg)
 
