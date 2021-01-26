@@ -132,14 +132,14 @@
  * [Dogban](Dogban)
  * [2020 election name change](2020-election-name-change)
  * [Eurasia Soviet War](Eurasia-Soviet-War)
-### Landmarks
+### Buildings
  * [Abuja City Gate](Abuja-City-Gate)
+ * [Museum of Classic Movie Monsters](Museum-of-Classic-Movie-Monsters)
+ * [Hausa House Discotheque](Hausa-House-Discotheque)
  * [The Great Korean Clock](The-Great-Korean-Clock)
+ * [E-Bruh](E-Bruh)
 ### Other
  * [The Von Bohema Family](Von-Bohema-Family)
  * [The Veuzemont Dynasty](Veuzemont-Dynasty)
  * [Ink Collection](https://github.com/Ruinscraft/mcatlas-history/wiki/Ink#collection)
- * [E-Bruh](E-Bruh)
  * [Tyranny](TRANNY!)
- * [Museum of Classic Movie Monsters](Museum-of-Classic-Movie-Monsters)
- * [Hausa House Discotheque](Hausa-House-Discotheque)
