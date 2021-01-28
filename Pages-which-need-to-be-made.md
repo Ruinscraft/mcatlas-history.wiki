@@ -67,8 +67,7 @@ TBD
 * Iberia
 * Porto
 * Antioch
-* Warsaw (not to be confused with [Warszawa](Warszawa))
 ## Players:
-* linux_virus
+* linux_virus/windows_virus
 ## Events:
 * Chunk corruptions (the two at lechograd and the two at wabaskang)
