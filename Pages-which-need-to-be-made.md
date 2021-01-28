@@ -1,123 +1,74 @@
 this page includes a dynamic list of pages that need to be made or remade. if you know anything about these, feel free to help! if you notice a page is outdated or missing, add it to this list! once it's completed, feel free to remove it.
 
-# Rewrite
-
--german empire (top priority)
-
--caliphate
-
--vienna
-
--bruh
-
--onag
-
--berlin
-
--antropatene
-
--auschwitz
-
--brussels
-
--benelux
-
-# Write
-
-towns:
-
--paris
-
--wessex
-
--oil
-
--leningrad
-
--everyland
-
--tulcea
-
--stalone (high priority)
-
--holstein
-
--kosovo
-
--pomerian [sic]
-
--iberia
-
--porto
-
-nations:
-
--africa
-
--pan-asia
-
--united americas
-
--mughal
-
--japan
-
--atlantic
-
--new zealand
-
--transcaucasia
-
--italy
-
--yugoslavia
-
--arctic union
-
--liao
-
--marathas
-
--wakanda
-
--china
-
--california
-
--france
-
--republic of ice
-
--sumer
-
--columbia sc
-
--templars
-
--new world
-
--communist empire
-
--united towns
-
--indochina
-
--east russia
-
--hungary
-
--turkey
-
--antarctic union
-
--african union
-
--catharge
-
--british empire
-
--land down under
-
-Events:
-
--chunk corruptions (the two at lechograd and the two at wabaskang)
+# Rewrite:
+## Nations
+* German empire (Top priority)
+* Caliphate
+## Towns:
+* Vienna
+* bruh
+* Berlin
+* Atropatene
+* Auschwitz
+* Brussels
+* Benelux
+## Players:
+* Malyesa
+* onag
+## Events:
+TBD
+# Write:
+## Nations:
+* Africa
+* Pan-asia
+* United Americas
+* Mughal
+* Japan
+* Atlantic
+* New Zealand
+* Transcaucasia
+* Italy
+* Yugoslavia
+* Arctic Union
+* Liao
+* Marathas
+* Wakanda
+* China
+* California
+* France
+* Republic of Ice
+* Sumer
+* Columbia sc
+* Templars
+* New world
+* Communist empire
+* United towns
+* Indochina
+* East russia
+* Hungary
+* Turkey
+* Antarctic union
+* African union
+* Carthage
+* British empire
+* Land down under
+* Roman empire
+## Towns:
+* Paris
+* Wessex
+* OIL
+* Leningrad
+* Everyland
+* Tulcea
+* Stalone (high priority)
+* Holstein
+* Kosovo
+* Pomerian [sic]
+* Iberia
+* Porto
+* Antioch
+* Warsaw (not to be confused with [Warszawa](Warszawa))
+## Players:
+* linux_virus
+## Events:
+* Chunk corruptions (the two at lechograd and the two at wabaskang)
