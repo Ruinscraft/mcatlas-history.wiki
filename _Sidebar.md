@@ -142,4 +142,3 @@
 ### Families/groups
  * [The Von Bohema Family](Von-Bohema-Family)
  * [The Veuzemont Dynasty](Veuzemont-Dynasty)
- * [Tyranny](TRANNY!)
