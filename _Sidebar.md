@@ -139,8 +139,7 @@
  * [Hausa House Discotheque](Hausa-House-Discotheque)
  * [The Great Korean Clock](The-Great-Korean-Clock)
  * [E-Bruh](E-Bruh)
-### Other
+### Families/groups
  * [The Von Bohema Family](Von-Bohema-Family)
  * [The Veuzemont Dynasty](Veuzemont-Dynasty)
- * [Ink Collection](https://github.com/Ruinscraft/mcatlas-history/wiki/Ink#collection)
  * [Tyranny](TRANNY!)
