@@ -97,6 +97,7 @@
  * [mijo6000](mijo6000)
  * [Mobcontrol](Mobcontrol)
  * [moust4che2](moust4che2)
+ * [dogbat] (dogbat)
  * [MrGalaxy_](MrGalaxy_)
  * [MrBobBoy](MrBobBoy)
  * [Naltz113](Naltz113)
