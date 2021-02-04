@@ -91,6 +91,7 @@
  * [Kittyt](Kittyt)
  * [KrazyKroww](KrazyKroww)
  * [Loxures](Loxures)
+https://github.com/Ruinscraft/mcatlas-history/wiki/dogbat
  * [MarszpaceSK143](MarszpaceSK143)
  * [Malyesa⠀](Malyesa⠀)
  * [MellowJelloh](MellowJelloh)
