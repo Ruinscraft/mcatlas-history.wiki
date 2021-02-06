@@ -1,4 +1,4 @@
-# The French Soviet Socialist Republic
+# The French People's Republic
 **France**, commonly referred to as **The Femboy Empire, The Catboy Empire;** however officially both **The F.P.R.** as well as **The French People's Republic;** is a large nation originally started by Pumfee Progettovich de Veuzemont on September 8, 2020; centralized from the city of Paris. It is in the top 10 largest nations on the nation list, usually from 7th to 5th on the list. The President of the French Communist Party is Pumfee of the Veuzemont Dynasty. The position for the current Prime Minister of parliament is unoccupied.
 
 ### Further Information
