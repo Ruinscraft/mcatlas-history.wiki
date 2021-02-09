@@ -1,0 +1,1 @@
+The Free City of Hamburg is a City Region created by PurpleP00 on January 3rd. It is currently within the French People's Republic. PurpleP00 is the Deputy Secretary of the French Communist Party.
