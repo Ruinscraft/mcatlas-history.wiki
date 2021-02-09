@@ -1,0 +1,1 @@
+A sales operation made up of multiple people, headed by GH5T and Demadunk. Selling primarily God Armor, God Tools, Sponsor Heads, Player Heads, Beacons amongst several other things as well.
