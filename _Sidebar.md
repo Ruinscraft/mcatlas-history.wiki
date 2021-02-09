@@ -140,6 +140,11 @@
  * [Hausa House Discotheque](Hausa-House-Discotheque)
  * [The Great Korean Clock](The-Great-Korean-Clock)
  * [E-Bruh](E-Bruh)
-### Families/groups
+### Dynasties/Families
  * [The Von Bohema Family](Von-Bohema-Family)
  * [The Veuzemont Dynasty](Veuzemont-Dynasty)
+### Companies
+ * [GH5T-Demadunk](Winnipeg)
+ * [E-Bruh](E-Bruh)
+ * [Francomin](Francomin)
+ * [Placeholder](Placeholder)
