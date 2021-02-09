@@ -1,0 +1,1 @@
+Amazon is a company that sells god gear based in Astapor, New Zealand. Headed by LEGENDS_NVR_DIE.
