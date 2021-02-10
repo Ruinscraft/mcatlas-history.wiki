@@ -144,7 +144,7 @@
  * [The Von Bohema Family](Von-Bohema-Family)
  * [The Veuzemont Dynasty](Veuzemont-Dynasty)
 ### Companies
- * [GH5T-Demadunk](Winnipeg)
+ * [Dipshits-United](Dipshits-United)
  * [E-Bruh](E-Bruh)
  * [Francomin](Francomin)
  * [Amazon](Amazon)
