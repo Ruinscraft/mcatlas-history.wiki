@@ -1,6 +1,6 @@
 ### Origins and Heads
 
-The Veuzemont Royal Family is a prestigious family made up of Italian, French, German, and Russian descent. The current head of the Family in terms of rank is Emperor Pumfee of the French. However, in view of the family, albeit a now more religious view, the head is Empress Progetto of the All (2nd) Russia. The Veuzemont name has actually unknown origins, yet it is assumed that the name originates from Lombardy, where the ancestors of Progetto and Pumfee, including themselves, settled into. The first person to bear the name was Emperor Pumfee Progettovich of the French. The name has found its way to significant people and significant history on MCAtlas.
+The Veuzemont Royal Family, also known by the more over-arching name, Progettovich Dynasty, is a prestigious family made up of Italian, French, German, and Russian descent. The current head of the Family in terms of rank is Emperor Pumfee of the French. However, in view of the family, albeit a now more religious view, the head is Empress Progetto of the All (2nd) Russia. The Veuzemont name has actually unknown origins, yet it is assumed that the name originates from Lombardy, where the ancestors of Progetto and Pumfee, including themselves, settled into. The first person to bear the name was Emperor Pumfee Progettovich of the French. The name has found its way to significant people and significant history on MCAtlas.
 
 ### Ancestry
 
