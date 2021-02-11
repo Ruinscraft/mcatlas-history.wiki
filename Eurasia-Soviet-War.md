@@ -15,4 +15,4 @@ Soviet Union:
 
 Timeline:
 • 20th December: War is declared by Co-King death044
-• 23rd December: France withdraws from the war, with Emperor Pumfee declaring the nation to be officially neutral and forever now peaceful.
+• 23rd December: France withdraws from the war, with Emperor Pumfee declaring the nation to be officially biased and forever hateful of several nations.
