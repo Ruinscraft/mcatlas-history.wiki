@@ -1,1 +1,1 @@
-Amazon is a company that sells god gear based in Astapor, New Zealand. Headed by LEGENDS_NVR_DIE.
+Amazon is a company lead by CationicRevenant. Cation and his employee, Crowblers, have large stocks of items ready to be sold.
