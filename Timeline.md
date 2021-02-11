@@ -209,3 +209,7 @@
 Kamiheartlemon quits MCATLAS until Early 2021, putting death044 in charge as de-facto temporary king.
 
 **Dec 20th**  [Eurasia](Eurasia) Hypes up tension between Soviet Union, war has been discussed between both sides.
+
+## January 2021
+
+**Mid-January** kamiheartlemon accidentally deletes Warszawa, players quickly rush to loot it of it's riches and it's items. Afterwards kamiheartlemon moves to South America to make the town of Colombia, gamer552233 becomes the new king as death044 flees to the Soviets.
