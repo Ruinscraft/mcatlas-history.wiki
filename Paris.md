@@ -1,2 +1,0 @@
-Paris is a world-class Soviet City created by Pumfee on September 7th, 2020. It is the capital of the French People's Socialist Republic, also created by Pumfee and his homies. It has been claimed a few times before by different people in the long past, but never to this great of an extent with this many people. Nor has it ever been developed to this extent either. It is the heart of France and an important city currently in MCAtlas.
-The official language of Paris (legislatively and infrastructure development), is French.
