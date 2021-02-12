@@ -1,1 +1,1 @@
-A sales operation made up of multiple people, headed by GH5T and Demadunk. Selling primarily God Armor, God Tools, Sponsor Heads, Player Heads, Beacons amongst several other things as well.
+A sales operation made up of multiple people, headed by GH5T and Demadunk and based in Winnipeg. Selling primarily God Armor, God Tools, Sponsor Heads, Player Heads, Beacons amongst several other things as well.
