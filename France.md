@@ -1,1 +1,0 @@
-France was a nation created by Pumfee.
