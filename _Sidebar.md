@@ -146,5 +146,5 @@
 ### Companies
  * [Dipshits-United](Dipshits-United)
  * [E-Bruh](E-Bruh)
- * [Francomin](Francomin)
+ * [Sovmunal](Sovmunal)
  * [Amazon](Amazon)
