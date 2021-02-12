@@ -1,1 +1,1 @@
-a
+Sovmunal (Советская национальная корпорация полезных ископаемых и коммунальных услуг), formerly Francomin (Société Nationale de Minéraux et Utilitaires de France) is a State-Owned Enterprise of the Soviet Union. It is headquartered in Paris and Latvia. It is headed by Pumfee Progettovich and owned/managed by the Bolshevik Coalition of the Soviet Union.
