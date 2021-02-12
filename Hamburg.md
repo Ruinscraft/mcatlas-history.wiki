@@ -1,0 +1,1 @@
+A town in northern Germany created by Comrade PurpleP00. It's known for its well established Workers Council as well as its communal farms and nice forests. The official languages of the Free Region of Hamburg are German and Danish.
