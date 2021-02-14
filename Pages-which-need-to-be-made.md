@@ -12,10 +12,12 @@ this page includes a dynamic list of pages that need to be made or remade. if yo
 * Auschwitz
 * Brussels
 * Benelux
+* Bruh (E-Bruh as well)
 ## Players:
 * Khruschovno
 * 4014
 * Crowblers
+* Jengordyn
 ## Events:
 TBD
 # Write:
@@ -68,6 +70,7 @@ TBD
 * Iberia
 * Porto
 * Antioch
+* Nyrolonkin / G. Floyd island
 ## Players:
 * linux_virus/windows_virus
 ## Events:
