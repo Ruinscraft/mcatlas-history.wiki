@@ -6,13 +6,13 @@ this page includes a dynamic list of pages that need to be made or remade. if yo
 * Caliphate
 ## Towns:
 * Vienna
-* bruh
 * Berlin
 * Atropatene
 * Auschwitz
 * Brussels
 * Benelux
 * Bruh (E-Bruh as well)
+* Paris
 ## Players:
 * Khruschovno
 * 4014
@@ -57,7 +57,6 @@ TBD
 * Land down under
 * Roman empire
 ## Towns:
-* Paris
 * Wessex
 * OIL
 * Leningrad
