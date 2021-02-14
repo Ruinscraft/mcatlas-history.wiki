@@ -1,0 +1,1 @@
+Malyesa is an ex-staff member and has a negative reputation among players. She quit after getting demoted, but rejoined in February 2021 and joined Krakow, owned by k0rnel (what a surprise). 
