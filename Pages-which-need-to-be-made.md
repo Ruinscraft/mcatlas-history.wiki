@@ -1,10 +1,12 @@
 This is a dynamic list of pages that need to be made or remade. If you want a page created, but are missing info, write it down here. If you know anything about these, feel free to help! If you notice a page is outdated or missing, add it to this list! Once a page is up-to-date, feel free to remove it.
 
-# Rewrite:
-## Nations
+# BIG TODO: Reorganise the sidebar according to the current stage of political affairs
+
+## Rewrite:
+### Nations
 * German empire (Top priority)
 * Caliphate
-## Towns:
+### Towns:
 * Vienna
 * Berlin
 * Atropatene
@@ -13,10 +15,8 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Benelux
 * Bruh (E-Bruh as well)
 * Paris
-## Events:
-n/a
-# Write:
-## Nations:
+## Write:
+### Nations:
 * Africa
 * Pan-asia
 * United Americas
@@ -51,7 +51,7 @@ n/a
 * British empire
 * Land down under
 * Roman empire
-## Towns:
+### Towns:
 * Wessex
 * OIL
 * Leningrad
@@ -65,11 +65,11 @@ n/a
 * Porto
 * Antioch
 * Nyrolonkin / G. Floyd island
-## Players:
+### Players:
 * Khruschovno
 * 4014
 * Crowblers
 * Jengordyn
 * linux_virus/windows_virus
-## Events:
+### Events:
 * Chunk corruptions (the two at lechograd and the two at wabaskang)
