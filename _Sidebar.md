@@ -1,10 +1,10 @@
 # MCATLAS
 
-### [Main wiki](https://github.com/Ruinscraft/mcatlas-wiki/wiki)
+## [Main wiki](https://github.com/Ruinscraft/mcatlas-wiki/wiki)
 
-### [Main Timeline](Timeline)
+## [Main Timeline](Timeline)
 
-## [Pages which need to be made](Pages-which-need-to-be-made)
+### [Pages which need to be made](Pages-which-need-to-be-made)
 
 ### Current state of political affairs:
 
