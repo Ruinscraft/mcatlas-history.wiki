@@ -3,7 +3,6 @@
 ### [Main Timeline](Timeline)
 [Pages which need to be made](Pages-which-need-to-be-made)
 ### Towns
- * [Seattle] (Pacifica)
  * [Abuja](Abuja)
  * [Adige](Adige)
  * [Arstotzka](Arstotzka)
