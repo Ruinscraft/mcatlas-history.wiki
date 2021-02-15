@@ -3,6 +3,6 @@
 ###  Genre
 Miscellaneous
 ### Author
-Majestatisch
+Majestatisch (Pumfee)
 ###  Details
 A thoroughly descriptive book on the different types of wood, and their uses
