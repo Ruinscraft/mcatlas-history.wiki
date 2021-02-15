@@ -1,4 +1,6 @@
-[Main wiki]
+# MCATLAS
+
+### [Main wiki](https://github.com/Ruinscraft/mcatlas-wiki/wiki)
 
 [Main Timeline]
 
