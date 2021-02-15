@@ -12,7 +12,7 @@ Joined 13-July-2019  (KenNyK -> Diec0 -> Dieco -> Diecoceid -> Dieco)
 
  +He made his town flag with a enchanted golden apple.
 
- During 2020, she joined Caliphate, one of the greatest nation on the server, but after Malyesa deleted it. He joined Dutch-east (Pan-asia) but also left for bored.
+ During 2020, he joined Caliphate, one of the greatest nation on the server, but after Malyesa deleted it. He joined Dutch-east (Pan-asia) but also left for bored.
 
  He made Afghanistan twice and enemied all the nations for fun. And now, He claimed his town from Afghanistan to Greenland for a bigger project.
 
