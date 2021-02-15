@@ -2,18 +2,16 @@
 
 ### [Main wiki](https://github.com/Ruinscraft/mcatlas-wiki/wiki)
 
-[Main Timeline]
+### [Main Timeline]
 
-[Pages which need to be made]
+### [Pages which need to be made]
 
-Current state of political affairs:
->
-    >
+### Current state of political affairs:
 
-Historical nations:
+### Historical nations:
 
-Historical towns:
+### Historical towns:
 
-Events:
+### Events:
 
-Players:
+### Players:
