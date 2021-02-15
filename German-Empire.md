@@ -12,3 +12,8 @@ The Final German Empire - eventually renamed "Imperium of the Boys" - was create
 
 ### **The German Confederation** (October 27th, 2020 - not long later)
 The German Confederation was declared on the 27th of October, 2020 by Önder en onag. It was an autonomous region of the Soviet Union. It has since died.
+
+The screenshot was taken by 19zb spying on the German Empire for United America.
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/xLR13V0/spy.png" alt="spy" border="0"></a>
+
+
