@@ -1,4 +1,4 @@
-this page includes a dynamic list of pages that need to be made or remade. if you know anything about these, feel free to help! if you notice a page is outdated or missing, add it to this list! once it's completed, feel free to remove it.
+This is a dynamic list of pages that need to be made or remade. If you want a page created, but are missing info, write it down here. If you know anything about these, feel free to help! If you notice a page is outdated or missing, add it to this list! Once a page is up-to-date, feel free to remove it.
 
 # Rewrite:
 ## Nations
@@ -19,7 +19,7 @@ this page includes a dynamic list of pages that need to be made or remade. if yo
 * Crowblers
 * Jengordyn
 ## Events:
-TBD
+n/a
 # Write:
 ## Nations:
 * Africa
