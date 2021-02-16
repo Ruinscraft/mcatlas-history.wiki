@@ -17,40 +17,26 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Paris
 ## Write:
 ### Nations:
+* Pan-Asia
+* North America
 * Africa
-* Pan-asia
-* United Americas
-* Mughal
-* Japan
+* Portugal
 * Atlantic
+* Bavaria
+* Romania
+* Nordica
+* Terra Australis
+* Alaska
+* Italia
+* Grand-Est
+* Indonesia
+* Japan
 * New Zealand
-* Transcaucasia
-* Italy
-* Yugoslavia
-* Arctic Union
-* Liao
-* Marathas
-* Wakanda
-* China
-* California
-* France
-* Republic of Ice
-* Sumer
-* Columbia sc
-* Templars
-* New world
-* Communist empire
-* United towns
-* Indochina
-* East russia
-* Hungary
-* Turkey
-* Antarctic union
-* African union
-* Carthage
-* British empire
-* Land down under
-* Roman empire
+* Central America
+* Mughal
+* United States
+* Melon Empire
+* British Empire (historical)
 ### Towns:
 * Wessex
 * OIL
