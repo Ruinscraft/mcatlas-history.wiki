@@ -13,13 +13,10 @@ On March 25, 2020, [Prussia](Prussia) (owned by Naltz113) reformed the German Em
 ### **The Final Order** (May 14th, 2020 - May 14th 2020)
 The Final German Empire - eventually renamed "Imperium of the Boys" - was created by Boo_Mac and the rest of the Rome Raiders soon after the fall of the second empire. It quickly rose from Land status to Imperium status, shortly boasting over 150 members. Eventually, with the banning of [superiorob](superiorob), the group started to die down. This nation lasted about 4 minutes.
 
-
-### **The German Confederation** (October 27th, 2020 - not long later)
-The German Confederation was declared on the 27th of October, 2020 by Önder en onag. It was an autonomous region of the Soviet Union. It has since died.
-
-
 The screenshot was taken by 19zb spying on the German Empire for United America.
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/xLR13V0/spy.png" alt="spy" border="0"></a>
 
+###**Imperial Gaymany** 
+[Crowblers](Crowblers), an alt of onag, created Bavaria in Germany. Bavaria quickly rose to Empire status and on the 18th-19th of February he renamed it to Imperial Gaymany.
 
 
