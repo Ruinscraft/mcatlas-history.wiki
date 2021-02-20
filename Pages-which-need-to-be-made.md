@@ -60,3 +60,5 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * linux_virus/windows_virus
 ### Events:
 * Chunk corruptions (the two at lechograd and the two at wabaskang)
+### Others:
+* List of largest towns by residents
