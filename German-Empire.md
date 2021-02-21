@@ -16,7 +16,6 @@ The Final German Empire - eventually renamed "Imperium of the Boys" - was create
 The screenshot was taken by 19zb spying on the German Empire for United America.
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/xLR13V0/spy.png" alt="spy" border="0"></a>
 
-### **Imperial Germany** 
-[Crowblers](Crowblers) created Bavaria in Germany. Bavaria quickly rose to Empire status and on the 18th-19th of February he renamed it to Imperial Germany.
-
+### **Imperial Gaymany** 
+[Crowblers](Crowblers), an alt of [onag](onag), created Bavaria in Germany. Bavaria quickly rose to Empire status and on the 18th-19th of February he renamed it to Imperial Gaymany.
 
