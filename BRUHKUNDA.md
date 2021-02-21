@@ -1,0 +1,1 @@
+The BRUHKUNDA Civilization is a 1st world country, disguised as a 3rd world country behind trees and grass. BRUHKUNDA was created on February 18th, 2021, based off the famous African American youtuber Twomad's words and thought. Despite BRUHKUNDA and Africa's 6 million year headstart, it is still one of the most uncivilized continents in the world.
