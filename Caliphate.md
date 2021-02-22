@@ -1,6 +1,6 @@
 ## History
 
-The Caliphate was a nation founded with the merging of Syria and Sumer
+The Caliphate, later the Ottoman Empire, was a nation founded with the merging of Syria and Sumer.
 
 For the first half of it's life it was led by the veteran players Boo_mac and Tkalash.
 
