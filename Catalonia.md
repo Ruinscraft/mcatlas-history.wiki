@@ -1,0 +1,2 @@
+## Revolutionary Catalonia
+A town in North-Eastern Iberia created by Comrade Colonel PurpleP00. It's known for its well-established Workers Council, Vineyards, as well as its communal farms, forests, and nice beaches. The official languages of the Free Region of Catalonia are Catalan and French.
