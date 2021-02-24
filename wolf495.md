@@ -1,4 +1,3 @@
-# wolf495
 **Join Date:** 2/20/2021 <br>
 **Friends:** Bloop991 <br>
 **Mayor of:** [Stafford](Stafford)
