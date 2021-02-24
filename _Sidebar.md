@@ -13,7 +13,7 @@
  * [Brazil](Brazil)
  * [Bruh](Bruh)
  * [Chiloe](Chiloe)
- * [Catalonia](Catalunya)
+ * [Catalunya](Catalonia)
  * [Copenhagen](Copenhagen)
  * [Eastlik Heaven](Eastlik-Haven)
  * [Forks](Forks)
