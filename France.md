@@ -2,7 +2,7 @@
 
 France, commonly referred to as **The Femboy Empire**, **The Catboy Empire**; however currently officially now The **French People's Soviet Federative Socialist Republic** is (was) a large nation originally started by Pumfee Progettovich de Veuzemont on September 8, 2020; centralized from the city of Paris. It was in the top 10 largest nations on the nation list, usually from 6th to 4th on the list. The Marshal of the France and Chairman of the French Communist Party is Pumfee Progettovich de Veuzemont. The position for the current Prime Minister of the French People's Federal Parliament is unoccupied.
 
-Khruschovno and Daffyhat are the Grand Advisors of the Union of Soviet Socialist Republics. Onag is Prime Minister of the USSR as well as Veldmaarschalk of the Red Army. Pumfee is Fransmaarschalk/Brigadier General of the Red Army (of the FP-SFSR) and Chairman of the FCP. PurpleP00 and SaroChild are Colonels of the French Red Army.
+Khruschovno and Daffyhat are the Grand Advisors of the Union of Soviet Socialist Republics. Onag is Prime Minister of the USSR as well as the Veldmaarschalk of the Red Army. Pumfee is Fransmaarschalk/Brigadier General of the Red Army (of the FP-SFSR) and Chairman of the FCP. PurpleP00 and SaroChild are Colonels of the French Red Army.
 
 ## Further Information
 
