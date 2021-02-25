@@ -1,7 +1,10 @@
 # The French People's Republic
 
-France, commonly referred to as **The Femboy Empire**, **The Catboy Empire**; however officially both The **F.P.R.** as well as T**he French People's Republic;** was a large nation originally started by Pumfee Progettovich de Veuzemont on September 8, 2020; centralized from the city of Paris. It is in the top 10 largest nations on the nation list, usually from 7th to 5th on the list. The President of the French Communist Party is Pumfee of the Veuzemont Dynasty. The position for the current Prime Minister of parliament is unoccupied.
-Further Information
+France, commonly referred to as **The Femboy Empire**, **The Catboy Empire**; however currently officially now The **French People's Soviet Federative Socialist Republic** is (was) a large nation originally started by Pumfee Progettovich de Veuzemont on September 8, 2020; centralized from the city of Paris. It was in the top 10 largest nations on the nation list, usually from 6th to 4th on the list. The Marshal of the France and Chairman of the French Communist Party is Pumfee Progettovich de Veuzemont. The position for the current Prime Minister of the French People's Federal Parliament is unoccupied.
+
+Khruschovno and Daffyhat are the Grand Advisors of the Union of Soviet Socialist Republics. Onag is Prime Minister of the USSR as well as Veldmaarschalk of the Red Army. Pumfee is Fransmaarschalk/Brigadier General of the Red Army (of the FP-SFSR) and Chairman of the FCP. PurpleP00 and SaroChild are Colonels of the French Red Army.
+
+## Further Information
 
 Notable state-companies and organizations originating from France include Femboy-Hooters and Sovmunal (originally Francomin), and both of which are state-owned enterprises. France was at its peak as the 4th largest nation in MCAtlas and had over 90 people. Most mayors/governors were granted party representative status by the Senate. The former Royal Dynasty of France (The Veuzemont Dynasty) had 8 total members but only 5 current ones with 3 ancestral members.
 
