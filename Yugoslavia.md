@@ -1,1 +1,2 @@
 Yugoslavia is a common nation in the Balkans of Europe. There have historically been 3 Yugoslavia nations. The first, with the Greatest legacy, was the Federal Socialist, later the Kingdom of, Yugoslavia under Awsomebuilder23. The Second was the new Kingdom of Yugoslavia under aaquamarine. The Third Yugoslavia, the current one, is the Kingdom of Yugoslavia under Jeffster1235.
+> "Jeffster makes Belgrade look much nicer than it actually is :3" -Pumfee
