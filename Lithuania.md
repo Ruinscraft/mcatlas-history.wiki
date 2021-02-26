@@ -1,1 +1,1 @@
-A based baltic town currently of [onag](onag). Historically, previous Lithuania was the Grand Duchy of Lithuania which separated from the [German_Empire](German Empire) .
+A based baltic town currently of [onag](onag). Historically, previous Lithuania was the Grand Duchy of Lithuania which separated from the [German Empire](German_Empire) .
