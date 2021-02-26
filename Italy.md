@@ -1,1 +1,2 @@
-.
+# The Italian Republic
+Italy, officially the Italian Republic, is a small nation on MCAtlas created by King ender_dude1 and President freddy2988 with Sicilia as the Capitol. Gained independence from the [French Empire](France).
