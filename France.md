@@ -1,15 +1,15 @@
 # Imperial France
 
-France, officially now The **Imperial France** is a large nation originally started by Pumfee de Progettovich on September 8, 2020; centralized from the city of Paris. It was in the top 10 largest nations on the nation list, usually from 6th to 4th on the list. The Marshal of the France and Chairman of the French Communist Party is Comrade Catboy Pumfee Progettovich de Veuzemont. The position for the current Prime Minister of the French People's Federal Parliament is unoccupied. France by many is considered 'occupied' under the Soviets and considered 'liberated' by others.
+France, officially now The **Imperial France** is a large nation originally started by Pumfee de Progettovich on September 8, 2020; centralized from the city of Paris. It is in the top 10 largest nations on the nation list, usually from 6th to 4th on the list. The Emperor of the French is Catboy Pumfee Progettovich. The position for the current Prime Minister of the French People's Federal Parliament is unoccupied. France was by many is considered 'occupied' under the Soviets and considered 'liberated' by others. 
 
-Khruschovno and Daffyhat are traitors to the French People. [Pumfee](Pumfee) of Progettovich is the Emperor of France; [Onag](onag) is the Marshal of France. PurpleP00 and SaroChild are both Counts and Colonels of the French Imperial Army.
+[Pumfee](Pumfee) of Progettovich is the Emperor of France; [Onag](onag) is the Marshal of France. PurpleP00 and SaroChild are both Counts and Colonels of the French Imperial Army.
 
 ## Further Information
 
 Notable state-companies and organizations originating from France include Femboy-Hooters and France-Mineral, and both of which are state-owned enterprises. France was at its peak as the 4th largest nation in MCAtlas and has over 80 people. Most mayors/governors were granted party representative status by the Senate. The former Royal Dynasty of France has 4 members.
 ## Nation Structures
 
-The Government is originally classified as a Unitary Parliamentary Semi-Constitutional Monarchy, in which the Emperor and Royal Family have some executive control and function. Later, France was officially a Unitary One-Party Marxist-Leninist Soviet Socialist Republic. It has a high degree of cooperative state-control yet as well as an extremely progressive amount of rights. The people had full control over the economy and any productive enterprises are only allowed to exist as state-managed cooperatives. France experiences a good quality standard of living along with a high degree of rapid human development as well as steady growth in Purchasing Power Parity. The Official governmental language of France is French. However several regional minority languages have official recognition status, including; Dutch, German, Occitan/Catalan, and Lithuanian.
+The Government is originally classified as a Unitary Parliamentary Semi-Constitutional Monarchy, in which the Emperor and Royal Family have some executive control and function. Later, France was officially a Unitary One-Party Marxist-Leninist Soviet Socialist Republic. It has a high degree of cooperative state-control yet as well as an extremely progressive amount of rights. The people have full control over the economy and any productive enterprises are only allowed to exist as state-managed cooperatives. France experiences a good quality standard of living along with a high degree of rapid human development as well as steady growth in Purchasing Power Parity. The Official governmental language of France is French. However several regional minority languages have official recognition status, including; Dutch, German, Occitan/Catalan, and Lithuanian.
 
 ## History
 
