@@ -216,4 +216,5 @@ Kamiheartlemon quits MCATLAS until Early 2021, putting death044 in charge as de-
 
 ## February 2021
 
-**Early-Mid Fevbruary** Pumfee agrees to merge with the Soviet Union, ending the French SSR. As a result of this the Soviet Union passes 250 members after having dipped below it.
+**Early-Mid February** Pumfee agrees to merge with the Soviet Union, ending the French SSR. As a result of this the Soviet Union passes 250 members after having dipped below it.
+**27th February** [Pumfee](Pumfee) gets kicked from the [Soviet Union](Soviet-Union)and creates Imperial [France](France). It immediately gains Realm status and reaches 80 citizens.
