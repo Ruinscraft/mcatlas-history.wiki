@@ -5,8 +5,9 @@ The Union of Soviet Socialist Republics was started on September 24, 2020. It is
 Despite being named after the [Soviet Union](https://en.wikipedia.org/wiki/Soviet_Union), a real-life country well known for its heavy paranoia, and state-control, the country's constitution ensures an obviously much more socially liberal, albeit more bureaucratic, government system.
 The Soviet Union is currently number 2 in the server, with under 250 people. 
 
-The Soviet Union Contains the Russian SFSR, the [French SFSR](France), the Baltic SFSR, the Spanish SSR, the Ukrainian SSR, the Mesopotamian SSR, the Caucasian SSR, and the Central Asian SSR.
+The Soviet Union Contained the Russian SFSR, the [French SFSR](France), the Baltic SFSR, the Spanish SSR, the Ukrainian SSR, the Mesopotamian SSR, the Caucasian SSR, and the Central Asian SSR.
 ***
 # Eurasian crisis
 The plan of leaving Eurasia to create USSR was known for some time, creating fear of the future in the formerly #1 nation. With the secession, many Eurasian citizens expressed anger at USSR's questionable practices. They accused the new nation of stealing towns and harassing mayors to leave Eurasia. Crowblers, Catatonic, and Jengordyn entered the Union's Discord server for espionage reasons, which quickly turned into a spam-fest provocation by perq, leading to the USSR mistakenly claiming it a raid.
 ***
+France splits from the diminishing Soviet Union and restores domestic imperial rule.
