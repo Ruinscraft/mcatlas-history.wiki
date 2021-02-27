@@ -150,9 +150,8 @@
  * [E-Bruh](E-Bruh)
 ### Dynasties/Families
  * [The Von Bohema Family](Von-Bohema-Family)
- * [The Veuzemont Dynasty](Veuzemont-Dynasty)
 ### Companies
  * [Dipshits-United](Dipshits-United)
  * [E-Bruh](E-Bruh)
- * [Sovmunal](Sovmunal)
+ * [France-Mineral](France-Mineral)
  * [Amazon](Amazon)
