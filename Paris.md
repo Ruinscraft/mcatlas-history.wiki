@@ -2,4 +2,5 @@ Paris is a world-class Soviet City created by Pumfee on September 7th, 2020. It 
 
 Currently, Paris is one of the wealthiest cities on MCAtlas and overall is the second-largest city on MCAtlas. Near-future projects include; the Eiffel Tower, the Louvre, and l'Arc de Triomphe, as well as many new factories.
 
+### Quotes from platers
 > Paris is by far the nicest looking town in MCAtlas -onag
