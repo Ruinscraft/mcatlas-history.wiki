@@ -1,0 +1,1 @@
+Tehran was an old town of [onag](onag). It lasted 7 months from 27th February 2020 to 27th September 2020. It had the largest wheat farm of MCAtlas and peaked at 7 residents.
