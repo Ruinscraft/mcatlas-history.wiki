@@ -1,1 +1,2 @@
 A based baltic town currently of [onag](onag). Historically, previous Lithuania was the Grand Duchy of Lithuania, created by [Pumfee](Pumfee) and TheMuricanEagle, which was a Vassal of Mobcontrol's America and gained independence from the [German Empire](German_Empire).
+onag's Lithuania was founded on the 31st of January 2021 and lasted a little over a month, to the 4th of March 2021 when onag decided to move to Alsace.
