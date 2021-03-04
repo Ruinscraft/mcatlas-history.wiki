@@ -6,7 +6,7 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 ### Nations
 * German empire (Top priority)
 * Caliphate
-* France (Topper priority)
+* France
 ### Towns:
 * Vienna
 * Berlin
