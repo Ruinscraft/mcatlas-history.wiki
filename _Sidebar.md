@@ -155,5 +155,5 @@
 ### Companies
  * [Dipshits United](Dipshits-United)
  * [E-Bruh](E-Bruh)
- * [France Mineral](Devos-Lemmens)
+ * [Devos Lemmens](Devos-Lemmens)
  * [Amazon](Amazon)
