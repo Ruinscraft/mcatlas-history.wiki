@@ -153,7 +153,7 @@
 ### Dynasties/Families
  * [The Von Bohema Family](Von-Bohema-Family)
 ### Companies
- * [Dipshits-United](Dipshits-United)
+ * [Dipshits United](Dipshits-United)
  * [E-Bruh](E-Bruh)
- * [France-Mineral](France-Mineral)
+ * [France Mineral](Devos-Lemmens)
  * [Amazon](Amazon)
