@@ -4,7 +4,7 @@ Paris is a world-class imperial city created by Pumfee on September 7th, 2020. I
 Currently, Paris is one of the wealthiest cities on MCAtlas and overall is the second-largest city on MCAtlas. Near-future projects include; the Eiffel Tower, the Louvre, and l'Arc de Triomphe, as well as many new factories.
 
 ### History
-Needs to be filled
+Paris was a major city of the Soviet Union before breaking off.
 
 ### Quotes from players
 > Paris is by far the nicest looking town in MCAtlas -onag
