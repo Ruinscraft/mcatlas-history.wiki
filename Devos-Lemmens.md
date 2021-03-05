@@ -1,0 +1,1 @@
+Devos Lemmens is a food manufacturing corporation headquartered in Bruxelles-Paris by Pumfee, Onag, and SaroChild. Common items sold are all Minecraft foodstuffs, wood, stones, iron, and diamonds. Subsidiaries like Pumfee's Goodshit sell God Bows and God Pickaxes; and Carrefour sells food and basic utilities such as wood, stone, and coal.
