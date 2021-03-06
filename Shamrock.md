@@ -5,6 +5,8 @@ The town was founded by Nero back in November after he was funded 250 gold by Ra
 
 The town quickly became the largest town in Ireland as most of the other towns didn't have a large nation claim bonus. The town stayed at 8 population for quite some time, before Nero started to build plots and recruiting players, and the town quickly grew in populus.
 
+In the autumn of 2020, Nero became less active and the town began to lose residents, falling to its present day number of 2. Shamrock continues to exist as of March 2021 but sees little player activity with infrequent logins by Nero to preserve the town. 
+ 
 **Land Claiming**
 Galway quickly claimed all of what in real life Ireland is county Galway, Clare, Roscommon, and half of both Westmeath and Offaly along with the North of both Limerick and Tipperary. Once the town Belmullet fell, Galway claimed Mayo, Sligo, and Donegal.
 
