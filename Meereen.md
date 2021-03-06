@@ -40,8 +40,8 @@ alt="Sumer" width="240" height="180" border="10" /></a> (click for video)
 ![Ur](https://i.imgur.com/Mtj1Tgl.jpg)
 
 
-! [Meereen](https://cdn.discordapp.com/attachments/815121668359323671/817616618204823582/2021-01-29_19.21.49.png)
+(https://cdn.discordapp.com/attachments/815121668359323671/817616618204823582/2021-01-29_19.21.49.png)
 
-! [Meereen](https://cdn.discordapp.com/attachments/815121668359323671/817616436230619146/2021-02-27_19.29.02.png)
+(https://cdn.discordapp.com/attachments/815121668359323671/817616436230619146/2021-02-27_19.29.02.png)
 
-! [Meereen](https://cdn.discordapp.com/attachments/815121668359323671/817616715457888266/2021-01-30_01.10.40.png)
+(https://cdn.discordapp.com/attachments/815121668359323671/817616715457888266/2021-01-30_01.10.40.png)
