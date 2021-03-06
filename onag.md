@@ -8,7 +8,10 @@ He stayed inactive for the rest of 2019 and most of the winter. He started playi
 
 
 ### Austria
-In late september, after months of boredom, Tehran had fallen to 1 resident and onag decided to disband it and joined Austria, then ruled by [aaquamarine](aaquamarine). He left because he was far away from Leningrad and the overclaim was too high.
+In late september, after months of boredom, Tehran had fallen to 1 resident and onag decided to disband it and joined Austria, later renamed to Austrograd, then ruled by [aaquamarine](aaquamarine). He left because he was far away from Leningrad and the overclaim was too high.
 
 ### Lithuania
 onag moved to Lithuania to be closer to Leningrad.
+
+### Alsace
+onag disbanded Lithuania and created the town of Alsace after leaving the Soviet Union to join the newly created nation of France. He is an assistant in the nation, with the title of Grand Duke.
