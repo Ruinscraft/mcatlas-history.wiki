@@ -15,3 +15,5 @@ Other sections of Tatooine include Atlas Avenue, which currently houses its vill
 Many aspects of Tatooine are based in real life research of the surrounding real-life area, including Dihya as well as the regional flag. I would very much recommend reading up on the true history of this region, as I personally found it very interesting to learn about. 
 
 Tatooine is still under construction to this day, as JamessV is trying to heed the advice of master builder gaareth (garethisweird) and make the town stand out more as its own style of metropolis.
+
+Tatooine has become inactive after the mayor, JamessV moved to another earth server, but survives as a result of a large town bank balance and occasional logins from the Mayor.
