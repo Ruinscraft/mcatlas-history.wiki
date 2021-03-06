@@ -19,4 +19,4 @@ moust4che2 gave his final speech to citizens of the German Empire on February 19
 # His Return
 
 
-moust4che2 came back to MCAtlas in late 2020. He sold his head to various players for large amounts and made the town of Uruguay.
+moust4che2 came back to MCAtlas in late 2020. He sold his head to various players for large amounts and made the town of Uruguay.In late February, he disbanded Uruguay abd reclaimed his original town of Santa Catarina, also creating the nation of Brazil. moust4che2 is currently restoring Santa Catarina to its former glory, aiming to replicate the original build.
