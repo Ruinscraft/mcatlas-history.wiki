@@ -19,3 +19,5 @@ The screenshot was taken by 19zb spying on the German Empire for United America.
 ### **Greater Bavaria** 
 [Crowblers](Crowblers) created Bavaria in the land of Germany, lead by the town of Ingolstadt. Bavaria quickly rose to Imperial status with 130+ residents making it the second largest nation on MCAtlas. Crowblers plans to build up Germany and settle all of it just like it was during moust4che2's rule over Europe. When the nation was created many towns were created in Germany within 2 weeks of the nation being created. One of the main few goals of Bavaria was to destroy the nation of France and to create a new empire that will dominate Europe for the coming months.
 
+Late in the night on March 6th, 2021, the Soviet Union fell, bringing many new residents to Greater Bavaria. Crowblers has changed the nation name to German Empire as he continues to make a plan for how to get the rest of the Soviet towns.
+
