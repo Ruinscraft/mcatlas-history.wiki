@@ -17,5 +17,5 @@ The screenshot was taken by 19zb spying on the German Empire for United America.
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/xLR13V0/spy.png" alt="spy" border="0"></a>
 
 ### **Greater Bavaria** 
-[Crowblers](Crowblers) created Bavaria in the land of Germany, lead by the town of Ingolstadt. Bavaria quickly rose to Imperial status with 130+ residents making it the second largest nation on MCAtlas.
+[Crowblers](Crowblers) created Bavaria in the land of Germany, lead by the town of Ingolstadt. Bavaria quickly rose to Imperial status with 130+ residents making it the second largest nation on MCAtlas. Crowblers plans to build up Germany and settle all of it just like it was during moust4che2's rule over Europe. When the nation was created many towns were created in Germany within 2 weeks of the nation being created. One of the main few goals of Bavaria was to destroy the nation of France and to create a new empire that will dominate Europe for the coming months.
 
