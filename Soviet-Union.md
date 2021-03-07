@@ -14,3 +14,5 @@ France splits from the diminishing Soviet Union and restores domestic imperial r
 ***
 # Bavaria Soviet War
 Greater Bavaria declares war on the Soviet Union. During the war Greater Bavaria steals 5+ towns from the Soviet Union and overtakes them on /n list. Crowblers and Daffyhat after 3 weeks make peace as long as the Soviet Union enemies France. The two nations are now at peace.
+***
+The Soviet Union, was officially disbanded, by Daffyhat, on the 7th of March, 2021, an era of Soviet dominance is over, this is large fact to, Khrusch, the most prominent figure in the nation, quitting permanently from MCATLAS.
