@@ -20,5 +20,5 @@ On midnight, 16th of January 2021 Kami accidentally deleted the town by typing /
 
 # Revival
 
-The central areas of the city were claimed by charliver, starting a new Warszawa. The southernmost territories of the city were claimed by k0rnel, starting a new Krakow. The new towns are part of Eurasia.
+The central areas of the city were claimed by charliver, starting a new Warszawa. The southernmost territories of the city were claimed by k0rnel, starting a new Krakow. The new towns are part of Greater Bavaria.
 ***
