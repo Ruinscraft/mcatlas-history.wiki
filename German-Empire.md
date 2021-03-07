@@ -16,6 +16,6 @@ The Final German Empire - eventually renamed "Imperium of the Boys" - was create
 The screenshot was taken by 19zb spying on the German Empire for United America.
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/xLR13V0/spy.png" alt="spy" border="0"></a>
 
-### **The New Imperial Germany** 
-[Crowblers](Crowblers) created Bavaria in the land of Germany, lead by the town of Ingolstadt. Bavaria quickly rose to Imperial status and on the 18th-19th of February, Crowblers declared Imperial Germany.
+### **Greater Bavaria** 
+[Crowblers](Crowblers) created Bavaria in the land of Germany, lead by the town of Ingolstadt. Bavaria quickly rose to Imperial status with 130+ residents making it the second largest nation on MCAtlas.
 
