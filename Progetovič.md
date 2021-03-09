@@ -1,4 +1,4 @@
-## Namesake and lands
+## Namesake and Lands
 Russian-Ukrainian-based royal dynasty. The name of the ruling dynasty of the [French Empire](France), but not limited to France. The House was named in honor and succession to Progetto, who was the Tsarina of the second Russian Empire.
 
 ### Current Members
