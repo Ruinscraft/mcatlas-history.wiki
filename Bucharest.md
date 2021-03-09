@@ -1,1 +1,1 @@
-Town by AlfredoLuigi.
+A town in Wallachian Romania created by AlfredoFettucine. It is the capital of the Kingdom of Romania.
