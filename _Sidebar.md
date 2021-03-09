@@ -153,6 +153,7 @@
 ### Dynasties/Families
  * [The Von Bohema](Von-Bohema)
  * [Progetovič](Progetovič)
+ * [Lothringen](Lothringen)
 ### Companies
  * [Dipshits United](Dipshits-United)
  * [E-Bruh](E-Bruh)
