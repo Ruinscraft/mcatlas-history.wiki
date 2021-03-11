@@ -30,3 +30,8 @@ The dual towers were two large autofarms that would produce so much melon and pu
 ### Taco Bell
 The taco bell was built early on as a joke, the taco bell was in fact taken from Illinois in the United States, it had no use but was built where the Winnipeg museum is today, was also torn down in the Winnipeg reconstruction efforts.
 
+## Current Builds
+### Town Hall
+The centerpiece of the town, the town hall was the first building built on Winnipeg and contains the villager trading hall within the basement, as of now it is a barren build lacking much internal decoration and will be touched up upon once construction efforts have finished for the most part.
+
+## 
