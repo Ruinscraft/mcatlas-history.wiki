@@ -2,9 +2,6 @@
 ### General Info
 One of the [layers of Ink](Layers-of-Ink), The Cave of The Lost is the unofficial graveyard for players who have left MCAtlas. It consists of 2 levels placed upon each other. 
 
-### Layer Insignia - Gravekeeper's Seal
-![](http://www.needcoolshoes.com/banner/thumbnail.png?=aaeiaBeoecavac)
-
 ### The First Layer
 The first level consists of a large grass platform surrounded by water. This platform is divided into different, colour coded sections denoted by flowers.
 
@@ -17,6 +14,9 @@ The second level can be accessed from the first level and is made up of a series
 
 ## Location
 The Cave is situated directly below _The Deep Labs_ and can be reached either via the exit to The Deep Labs Labyrinth, or through Ink's Central Travel Column.
+
+### Layer Insignia - Gravekeeper's Seal
+![](http://www.needcoolshoes.com/banner/thumbnail.png?=aaeiaBeoecavac)
 
 
 
@@ -51,3 +51,5 @@ The Cave is situated directly below _The Deep Labs_ and can be reached either vi
  * Hightech_Caveman
  * Sunseyki
  * \_Jesuss\_
+
+
