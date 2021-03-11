@@ -14,6 +14,7 @@ On October 6th, Kaiser WeeEejit announced leaving the nation to "defeat Eurasia"
 
 ## Further Notes:
 The French Empire also referred to itself as a or the Holy Roman Empire (albeit, saying of French Veuzemont). And just like Germany, the lands of central Europe remain divided between nations.
+As of now, Europe is generally split between the German Empire and French Empire. Quite a transformations since the HRE.
 
 ***
 # Important events
