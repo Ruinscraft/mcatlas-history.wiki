@@ -26,14 +26,7 @@ The town itself is divided into sections, named The [Layers of Ink](Layers-Of-In
 The Town's/The Archive's Discord Link
 [https://discord.gg/KXyNYKt](https://discord.gg/KXyNYKt)
 
-If you need any information or want to contact, TheTrueMunchkin use that ^
-
-### Old Catalogue
-This is the third iteration of Ink's catalogue. It is no longer being updated and all catalogue info is now located on Ink's Discord
- * [Books](Ink-Book-Collection%3A-Alphabetical-Catalog)
- * [Flags](Ink-Flag-Collection)
- * [Maps](Ink-Map-Collection)
- * [Artifacts](Ink-Artifact-Collection)
+If you are looking for historical information, go here and we'll try to help you.
 
 
 
