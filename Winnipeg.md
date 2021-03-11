@@ -32,6 +32,14 @@ The taco bell was built early on as a joke, the taco bell was in fact taken from
 
 ## Current Builds
 ### Town Hall
-The centerpiece of the town, the town hall was the first building built on Winnipeg and contains the villager trading hall within the basement, as of now it is a barren build lacking much internal decoration and will be touched up upon once construction efforts have finished for the most part.
+The centerpiece of the town, the town hall was the first building built on Winnipeg, built by AkeYamni, and contains the villager trading hall within the basement built by Demadunk, as of now it is a barren build lacking much internal decoration and will be touched up upon once construction efforts have finished for the most part. 
 
-## 
+### Town Spawn
+The second thing built into Winnipeg that still stands, the spawn is a Gazebo built by AkeYamni that originally had a short chime that'd play when spawning in, however for now it is out of commission and will come back later more complex. 
+
+### Town Storage
+A complicated story, as when it was first found out to be a rather large spruce box dug underground, AkeYamni turned it into a small cactus autofarm in addition to starting the town storage, and even after that the super smelter array used to this day. Demadunk built upon this and added the armory, potion storage, and carved out the minecart path from the town hall to the storage, which was then built upon by AkeYamni and more recently by Just_Perq. As of 2021 it is a surface build featuring further developments, and as of March is under construction. 
+
+### Museum
+The museum built by Demadunk has the goal to showcase many of the original books they had come across through their time played on the server. It also plans to host maparts, artifacts, and keepsakes.
+
