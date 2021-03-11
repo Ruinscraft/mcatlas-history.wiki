@@ -6,7 +6,6 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 ### Nations
 * German empire (Top priority)
 * Caliphate
-* France
 ### Towns:
 * Vienna
 * Berlin
@@ -15,7 +14,6 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Brussels
 * Benelux
 * Bruh (E-Bruh as well)
-* Paris
 ## Write:
 ### Nations:
 * Pan-Asia
@@ -28,7 +26,7 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Nordica
 * Terra Australis
 * Alaska
-* Italia
+* Malyesa's Italy
 * Grand-Est
 * Indonesia
 * Japan
