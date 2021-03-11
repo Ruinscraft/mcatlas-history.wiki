@@ -1,7 +1,7 @@
 ***
 # Overview
 
-**The Holy Roman Empire (HRE)**, occasionally referred to as **Grosdeutschland[sic]**, **Holy Roman Egirls**, or even **Kingdom of SEX**, is a general Central-European nation. Its latest capital was Stalone, and its last leader, Kaiser WeeEejit. It last included the towns of Flueelapass, [Viennagrad](Vienna), [Copenhagen](Copenhagen), [Prussia](Prussia), before their departure to join the [USSR](USSR) (or fall in the case of Prussia). Its current capital is Isola_dElba, and it consists of Berlin-Centre, Liverpool and JoeBoneyTown2. It peaked at 198 residents.
+**The Holy Roman Empire (HRE)**, occasionally referred to as **Grosdeutschland[sic]**, **Holy Roman Egirls**, or even **Kingdom of SEX**, was a general Central-European nation. Its latest capital was Stalone, and its last leader, Kaiser WeeEejit. It last included the towns of Flueelapass, [Viennagrad](Vienna), [Copenhagen](Copenhagen), [Prussia](Prussia), before their departure to join the [USSR](USSR) (or fall in the case of Prussia). Its current capital is Isola_dElba, and it consists of Berlin-Centre, Liverpool and JoeBoneyTown2. It peaked at 198 residents.
 
 ***
 ## The First HRE
