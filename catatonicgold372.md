@@ -1,3 +1,5 @@
+[Name History](https://namemc.com/profile/CationicGolf385.3)
+
 CationicGolf385 (also known as catatonicgold372 and CationicAllah385) first joined the server on May 3rd, 2020. Upon joining the server for the first time, he accepted an invite from the town of Romania. It wasn't long before he was promoted to Trusted, and later to Landlord. During his time in the town, he didn't do anything very significant.
      On June 6th, 2020, CationicGolf385 left Romania, founded the town Yaounde, and joined the nation Cameroon. This town only amounted to five residents, and only lasted about a month and a half. Some time in July (date not remembered), he sold Yaounde for 1000g and headed north to create a new town named Courland. 
      During the moving process, one of CationicGolf385's former residents stole all his items. CationicGolf385 took temporary residence in female cat for the day. The thief was eventually tricked into giving all of the items back.
