@@ -1,3 +1,5 @@
+[Name History](https://namemc.com/profile/superiorob.3)
+
 # Summary
 
 superiorob is a player of MCAtlas who joined July 1st. He joined / created 100+ towns over his time, in all continents. His most notable nation was the German Empire of 5/14, which rose from a Federation to an Imperium in minutes, due to a plethora of reasons. He was set to become the Kaiser of the largest and best nation ever, following in the past Germany's footsteps, however he was banned on 5/14/2020 due to griefing and malicious activity (duping, botting, Rome Raid grief, etc.)
