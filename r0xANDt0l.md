@@ -1,3 +1,5 @@
+[Name History](https://namemc.com/profile/r0xANDt0l.4)
+
 r0xANDt0l is a player who joined on the 31st of August of 2019, he's known for owning the town [[Cairn|Cairn]] and being the de facto leader of [[Terra Australis|Terra Australis]].
 He was a resident of various towns until the 11th of December when he became mayor of FarFarAway, later named [[Cairn|Cairn]]. He used to be a resident on the following towns:
 * Budapest
