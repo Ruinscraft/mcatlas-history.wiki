@@ -151,7 +151,7 @@
  * [The Great Korean Clock](The-Great-Korean-Clock)
  * [E-Bruh](E-Bruh)
 ### Dynasties/Families
- * [The Von Bohema](Von-Bohema)
+ * [Von Bohema](Von-Bohema)
  * [Progetovič](Progetovič)
  * [Lothringen](Lothringen)
 ### Companies
