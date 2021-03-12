@@ -21,6 +21,11 @@ Correct: The nation of France fell on November 8th, 2019 (example).
 
 Incorrect: Bob_69 made a dirt hut and planted carrots near it on November 8th, 2019 (example).
 
+
+***
+
+### Towns
+
 | First Header  | Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
