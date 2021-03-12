@@ -1,6 +1,6 @@
-# Imperial France
+# The French Empire
 
-France, officially now **Imperial France** is a large nation originally started by Pumfee de Progettovich and Ender_Dude1 on September 8, 2020; centralized from the city of Paris. It is in the top 10 largest nations on the nation list, usually from 6th to 4th on the list. The Emperor of the French is Catboy Pumfee Progettovich. The position for the current Prime Minister of the French People's Federal Parliament is unoccupied. France was by many is considered 'occupied' under the Soviets and considered 'liberated' by others. 
+France, officially now The **French Empire** is a large nation originally started by Pumfee de Progettovich and Ender_Dude1 on September 8, 2020; centralized from the city of Paris. It is in the top 10 largest nations on the nation list, usually from 6th to 4th on the list. The Emperor of the French is Catboy Pumfee Progettovich. The position for the current Prime Minister of the French People's Federal Parliament is unoccupied. France was by many is considered 'occupied' under the Soviets and considered 'liberated' by others. 
 
 [Pumfee](Pumfee) of Progettovich is the Emperor of France; [Onag](onag) is the Marshal of France. PurpleP00 and SaroChild are both Counts and Colonels of the French Imperial Army.
 
