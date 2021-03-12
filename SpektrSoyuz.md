@@ -1,3 +1,5 @@
+[Name History](https://namemc.com/profile/SpektrSoyuz.1)
+
 SpektrSoyuz is a staff member on ruinscraft. They are a co-king of [Eurasia](Eurasia) and are the leader of the town Armenia. He was also one of the founding members of the [Roman Empire](Roman_Empire) and the United Nations.
 
 # History
