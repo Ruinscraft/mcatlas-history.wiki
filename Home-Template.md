@@ -28,7 +28,7 @@ Incorrect: Bob_69 made a dirt hut and planted carrots near it on November 8th, 2
 
 | [Abuja](https://github.com/Ruinscraft/mcatlas-history/wiki/Abuja)  | [Abuja](https://github.com/Ruinscraft/mcatlas-history/wiki/Abuja)  | Second Header | Second Header |
 | ------------- | ------------- | ------------- | ------------- |
-| ![https://github.com/Ruinscraft/mcatlas-history/wiki/Abuja](https://user-images.githubusercontent.com/67900941/105641607-32bf6f00-5e85-11eb-8539-cb613446ad12.png)| ![https://github.com/Ruinscraft/mcatlas-history/wiki/Abuja](https://user-images.githubusercontent.com/67900941/105641607-32bf6f00-5e85-11eb-8539-cb613446ad12.png)  | Second Header | Second Header |
+| ![https://github.com/Ruinscraft/mcatlas-history/wiki/Abuja](https://user-images.githubusercontent.com/67900941/105641607-32bf6f00-5e85-11eb-8539-cb613446ad12.png)| ![https://github.com/Ruinscraft/mcatlas-history/wiki/Abuja](https://user-images.githubusercontent.com/67900941/105641607-32bf6f00-5e85-11eb-8539-cb613446ad12.png)  | ![https://github.com/Ruinscraft/mcatlas-history/wiki/Abuja](https://user-images.githubusercontent.com/67900941/105641607-32bf6f00-5e85-11eb-8539-cb613446ad12.png) | ![https://github.com/Ruinscraft/mcatlas-history/wiki/Abuja](https://user-images.githubusercontent.com/67900941/105641607-32bf6f00-5e85-11eb-8539-cb613446ad12.png) |
 | Content Cell  | Content Cell  | Second Header | Second Header |
 | Content Cell  | Content Cell  | Second Header | Second Header |
 | Content Cell  | Content Cell  | Second Header | Second Header |
