@@ -26,7 +26,11 @@ Incorrect: Bob_69 made a dirt hut and planted carrots near it on November 8th, 2
 
 ### Towns
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| First Header  | Second Header | Second Header | Second Header |
+| ------------- | ------------- | Second Header | Second Header |
+| Content Cell  | Content Cell  | Second Header | Second Header |
+| Content Cell  | Content Cell  | Second Header | Second Header |
+| Content Cell  | Content Cell  | Second Header | Second Header |
+| Content Cell  | Content Cell  | Second Header | Second Header |
+| Content Cell  | Content Cell  | Second Header | Second Header |
+| Content Cell  | Content Cell  | Second Header | Second Header |
