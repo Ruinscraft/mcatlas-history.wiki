@@ -1,1 +1,3 @@
+[Name History](https://namemc.com/profile/ZavidLife.2)
+
 A ruinscraft staff member and original creator of the [Roman Empire](Roman_Empire), now known as [Eurasia](Eurasia). ZavidLife’s first town to join was [Fresno](Fresno), then he moved to Dunedin in New Zealand, and finally would create Lutetia as the heart of the [Roman Empire](Roman_Empire). He now resides in another town he’s created [Atropatene](Atropatene), and a King of [Eurasia](Eurasia). ZavidLife is the original founder of the UN, before ownership was ceded to [SpektrSoyuz](SpektrSoyuz).
