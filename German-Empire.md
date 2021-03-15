@@ -21,4 +21,4 @@ The screenshot was taken by 19zb spying on the German Empire for United America.
 
 Late in the night on March 6th, 2021, the Soviet Union fell, bringing many new residents to Greater Bavaria. Crowblers has changed the nation name to German Empire as he continues to make a plan for how to get the rest of the Soviet towns.
 
-The German Empire is currently in conflict with the French Empire.
+The German Empire is currently enemies with the French Empire, but the French Empire will not fight the Germans, which disappoints many living in the German Empire.
