@@ -2,8 +2,7 @@
 
 France, officially now The **French Empire** is a large nation originally started by Pumfee de Progettovich and Ender_Dude1 on September 8, 2020; centralized from the city of Paris. It is in the top 10 largest nations on the nation list, usually from 6th to 4th on the list. The Emperor of the French is Catboy Pumfee Progettovich. The position for the current Prime Minister of the French People's Federal Parliament is unoccupied. France was by many is considered 'occupied' under the Soviets and considered 'liberated' by others. 
 
-[Pumfee](Pumfee) of Progettovich is the Emperor of France; [Onag](onag) is the Marshal of France. PurpleP00 and SaroChild are both Counts and Colonels of the French Imperial Army.
-
+[Pumfee](Pumfee) of Progettovich is the Emperor of France; [Onag](onag) is the Marshal of France. Ender_Dude1 is the Prince of the French, and King of French-Sicily.
 ## Further Information
 
 Notable state-companies and organizations originating from France include Femboy-Hooters and France-Mineral, and both of which are state-owned enterprises. France was at its peak as the 4th largest nation in MCAtlas and has over 80 people. Most mayors/governors were granted party representative status by the Senate. The former Royal Dynasty of France has 4 members.
