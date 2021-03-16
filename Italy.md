@@ -10,9 +10,10 @@ Italy remained divided amongst many nations after Malyesa's departure. In late 2
 * Motto: Order, Justice
 * Religion: Harpy, Allah, Fishin, Roman Catholicism
 * Denonyms: Sicilian, Italian, French
+* Official Languages: English, French, Italian
 * Anthem: God Save the King
 * King: His Majesty, Ender-Dude I de Progetovich-Altavilla
-* Towns: 1
+* Towns: 2
 * Largest City: Sicilia
 * Political System: Constitutional Monarchy
 * Economic System: Capitalism
