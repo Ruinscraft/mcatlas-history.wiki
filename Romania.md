@@ -6,7 +6,7 @@ Romania, officially the Kingdom of Romania, is a nation in South-Eastern Europe 
 * Religion: Allah, Fishin, Eastern Orthodoxy
 * Denonyms: Romanians
 * Anthem: God Save the King
-* King: AlfredoFettucine
+* King: His Majesty, AlfredoFettucine
 * Towns: 3
 * Largest City: Bucharest
 * Political System: Semi-Constitutional Monarchy
