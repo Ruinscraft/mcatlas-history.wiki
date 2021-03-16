@@ -20,3 +20,15 @@ Through September and October 2020, it would maintain a position as the biggest 
 
 Under Gamer, Further stagnation arose and eventually he realized major changes had to be made. On March 3rd, 2021, Gamer renamed what was the old, Grand Kingdom of Eurasia, to the Kingdom of Illyria.
 ***
+* Nation Name: Kingdom of Illyria
+* Capital: Croatia
+* Motto: -
+* Religion: Harpy, Allah, Roman Catholicism, Eastern Orthodoxy
+* Denonyms: Illyrians, Croats, Eurasians
+* Anthem: God Save the King?
+* King: His Majesty, Gamer552233
+* Towns: 22
+* Largest City: 
+* Political System: Semi-Constitutional Monarchy
+* Economic System: Capitalism
+* Alliances: None~ Friendly Neutrality
