@@ -6,6 +6,7 @@ Yugoslavia is a common nation in the Balkans of Europe. There have historically 
 * Motto: -
 * Religion: Allah, Harpy, Eastern Orthodoxy, Roman Catholicism
 * Denonyms: Yugoslavs, Bosniaks, Bosnians, Serbs, Serbians
+* Official Languages: English, Serbo-Croatian
 * Anthem: Hej Slaveni
 * Leader: Alija Tkalash
 * Towns: 5
