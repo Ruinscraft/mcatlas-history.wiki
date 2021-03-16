@@ -1,6 +1,6 @@
-# The French Empire
+1. # The French Empire
 
-France, officially now The **French Empire** is a large nation originally started by Pumfee de Progettovich and Ender_Dude1 on September 8, 2020; centralized from the city of Paris. It is in the top 10 largest nations on the nation list, usually from 6th to 4th on the list. The Emperor of the French is Catboy Pumfee Progettovich. The position for the current Prime Minister of the French People's Federal Parliament is unoccupied. France was by many is considered 'occupied' under the Soviets and considered 'liberated' by others. 
+France, officially The **French Empire** (l'Empire français) is a large nation originally started by Pumfee de Progettovich and Ender_Dude1 on September 8, 2020; centralized from the city of Paris. It is in the top 10 largest nations on the nation list, usually from 6th to 4th on the list. The Emperor of the French is Catboy Pumfee Progettovich. The position for the current Prime Minister of the French People's Federal Parliament is unoccupied. France was by many is considered 'occupied' under the Soviets and considered 'liberated' by others. 
 
 [Pumfee](Pumfee) of Progettovich is the Emperor of France; [Onag](onag) is the Marshal of France. Ender_Dude1 is the Prince of the French, and King of French-Sicily.
 ## Further Information
@@ -16,4 +16,28 @@ The first France was the short-lived and small nation of the French Empire in Br
 As stated, France and Paris were created by Pumfee and EnderDude1 from September 7th-8th, 2020. Rapid development and growth came to fruition throughout. Early on, France's first conflict was against the cringeful self-declared pope and his posse. After that, not much happened besides development. In late November, tensions between France, Eurasia, and the Soviet Union were arising. Then a short conflict between the Eurasia Coalition (Originally, Eurasia, Romania, and France) and the USSR (the Soviet Union and the Caucasian SSR). However soon the decision became very regrettable and France pulled out declaring it to be universally neutral and forever now peaceful. The French Empire was then currently peaceful and prosperous and is open to trade with any nation. Later on, the monarchy was abolished and the FSSR was established. The land of France will always remain internally peaceful and the French Communist Party obligates itself to keep the citizens of France, Caucasia, and the whole Soviet Union happy, safe, and at peace.
 Later on at some point, France officially disbanded and integrated into the Union of Soviet Socialist Republics. However, only the Regions of Belgium, Île-de-France (Greater Paris), and Greater-Catalonia remained in the France-PSFSR. Conflict later arose in the diminishing Soviet Union, France could no longer retain peace with rising threats. And on February 27th, Pumfee's Birthday, the Pumfee's Final Order of Imperial France was restored, including Alsace-Lorraine.
 
-The French Empire is currently in conflict with the German Empire.
+The French Empire is currently in conflict with the German Empire
+
+* Nation Name: French Empire
+
+Capital: Paris
+
+Motto: Justice, Ordre, Fraternité
+
+Religion: Fishin, Allah, Roman Catholicism, Eastern Orthodoxy, Lutheranism
+
+Denonyms: French (Regionally: Poles, Italians, Dutch...)
+
+Anthem: God Save the Emperor (Боже, Царя храни!)
+
+Emperor: His Imperial Majesty, Pumfee de Progetovich
+
+Towns: 10
+
+Largest City: Paris
+
+Political System: Anocratic Semi-Constitutional Monarchy
+
+Economic System: Capitalism and Imperialism
+
+Alliances: Melons
