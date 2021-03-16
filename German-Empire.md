@@ -1,4 +1,4 @@
-**German Empire** is the name of multiple nations that existed in the history of McAtlas.
+**German Empire** (Deutsches Kaiserreich) is the name of multiple nations that existed in the history of McAtlas.
 
 
 ### **The First Empire** (Sept 14th, 2019 - February 20th, 2020)
@@ -22,3 +22,16 @@ The screenshot was taken by 19zb spying on the German Empire for United America.
 Late in the night on March 6th, 2021, the Soviet Union fell, bringing many new residents to Greater Bavaria. Crowblers has changed the nation name to German Empire as he continues to make a plan for how to get the rest of the Soviet towns.
 
 The German Empire is currently enemies with the French Empire, but the French Empire will not fight the Germans, which disappoints many living in the German Empire.
+
+* Nation Name: German Empire 
+* Capital: Ingolstadt
+* Motto: Got mit uns
+* Religion: Fishin, Allah, Crowblers, Roman Catholicism, Lutheranism
+* Denonyms: German, Bavarian
+* Anthem: God Save the Kaiser
+* Emperor: His Imperial Majesty, Crowblers of Bavaria
+* Towns: 32
+* Largest City: Berlin
+* Political System: Aristocratic Monarchy
+* Economic System: Capitalism
+* Alliances: Ingolstadt
