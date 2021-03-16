@@ -14,4 +14,17 @@ To regain order, elections were quickly held, filling in any empty positions
 
 The Caliphate was disbanded late July 2020, and Meereen now occupies the former capital.
 
+Mecca and the Caliphate under Cuerny returns on March 16, 2021
 
+* Nation Name: The Caliphate
+* Capital: Mecca
+* Motto: Allah
+* Religion: Allah
+* Denonyms: Sands
+* Anthem: Allahu Akbar 
+* Caliph: cuerny
+* Towns: 3
+* Largest City: Mecca
+* Political System: Islamic Monarchy
+* Economic System: Capitalism
+* Alliances: Ingolstadt
