@@ -25,6 +25,7 @@ Under Gamer, Further stagnation arose and eventually he realized major changes h
 * Motto: -
 * Religion: Harpy, Allah, Roman Catholicism, Eastern Orthodoxy
 * Denonyms: Illyrians, Croats, Eurasians
+* Official Languages: English, Serbo-Croatian, Russian
 * Anthem: God Save the King?
 * King: His Majesty, Gamer552233
 * Towns: 22
