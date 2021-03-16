@@ -23,6 +23,7 @@ The French Empire is currently in conflict with the German Empire
 * Motto: Justice, Ordre, Fraternité
 * Religion: Fishin, Allah, Roman Catholicism, Eastern Orthodoxy, Lutheranism
 * Denonyms: French (Regionally: Poles, Italians, Dutch...)
+* Official Languages: English, French, (Regionally: Dutch, Italian, Polish, Russian, Bulgarian, Catalan, Spanish)
 * Anthem: God Save the Emperor (Боже, Царя храни!)
 * Emperor: His Imperial Majesty, Pumfee de Progetovich
 * Towns: 10
