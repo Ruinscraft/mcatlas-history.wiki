@@ -11,7 +11,7 @@ Italy remained divided amongst many nations after Malyesa's departure. In late 2
 * Religion: Harpy, Allah, Fishin, Roman Catholicism
 * Denonyms: Sicilian, Italian, French
 * Anthem: God Save the King
-* King: Ender-Dude I
+* King: His Majesty, Ender-Dude I de Progetovich-Altavilla
 * Towns: 1
 * Largest City: Sicilia
 * Political System: Constitutional Monarchy
