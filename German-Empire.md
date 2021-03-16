@@ -28,7 +28,7 @@ The German Empire is currently enemies with the French Empire, but the French Em
 * Motto: Got mit uns
 * Religion: Fishin, Allah, Crowblers, Roman Catholicism, Lutheranism
 * Denonyms: German, Bavarian
-* Anthem: God Save the Kaiser
+* Anthem: Heil dir im Siegerkranz (God Save the King)
 * Emperor: His Imperial Majesty, Crowblers of Bavaria
 * Towns: 32
 * Largest City: Berlin
