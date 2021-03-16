@@ -6,7 +6,7 @@ Eastern Asia is a large nation in East Asia that proclaimed itself independent o
 * Religion: Harpy, Melon, Allah, Shinto
 * Denonyms: Eastern-Asians, East Asians, Japanese, Chinese
 * Anthem: -
-* Emperor: NukeCake
+* Emperor: His Majesty, NukeCake
 * Towns: 7
 * Largest City: Tianjing
 * Political System: Federal Constitutional Monarchy
