@@ -1,4 +1,4 @@
-1. # The French Empire
+# The French Empire
 
 France, officially The **French Empire** (l'Empire français) is a large nation originally started by Pumfee de Progettovich and Ender_Dude1 on September 8, 2020; centralized from the city of Paris. It is in the top 10 largest nations on the nation list, usually from 6th to 4th on the list. The Emperor of the French is Catboy Pumfee Progettovich. The position for the current Prime Minister of the French People's Federal Parliament is unoccupied. France was by many is considered 'occupied' under the Soviets and considered 'liberated' by others. 
 
@@ -19,25 +19,14 @@ Later on at some point, France officially disbanded and integrated into the Unio
 The French Empire is currently in conflict with the German Empire
 
 * Nation Name: French Empire
-
-Capital: Paris
-
-Motto: Justice, Ordre, Fraternité
-
-Religion: Fishin, Allah, Roman Catholicism, Eastern Orthodoxy, Lutheranism
-
-Denonyms: French (Regionally: Poles, Italians, Dutch...)
-
-Anthem: God Save the Emperor (Боже, Царя храни!)
-
-Emperor: His Imperial Majesty, Pumfee de Progetovich
-
-Towns: 10
-
-Largest City: Paris
-
-Political System: Anocratic Semi-Constitutional Monarchy
-
-Economic System: Capitalism and Imperialism
-
-Alliances: Melons
+* Capital: Paris
+* Motto: Justice, Ordre, Fraternité
+* Religion: Fishin, Allah, Roman Catholicism, Eastern Orthodoxy, Lutheranism
+* Denonyms: French (Regionally: Poles, Italians, Dutch...)
+* Anthem: God Save the Emperor (Боже, Царя храни!)
+* Emperor: His Imperial Majesty, Pumfee de Progetovich
+* Towns: 10
+* Largest City: Paris
+* Political System: Anocratic Semi-Constitutional Monarchy
+* Economic System: Capitalism and Imperialism
+* Alliances: Melons
