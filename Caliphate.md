@@ -21,6 +21,7 @@ Mecca and the Caliphate under Cuerny returns on March 16, 2021
 * Motto: Allah
 * Religion: Allah
 * Denonyms: Sands
+* Official Languages: English, Arabic
 * Anthem: Allahu Akbar 
 * Caliph: cuerny
 * Towns: 3
