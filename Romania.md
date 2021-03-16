@@ -5,6 +5,7 @@ Romania, officially the Kingdom of Romania, is a nation in South-Eastern Europe 
 * Motto: -
 * Religion: Allah, Fishin, Eastern Orthodoxy
 * Denonyms: Romanians
+* Official Languages: English, Romanian
 * Anthem: God Save the King
 * King: His Majesty, AlfredoFettucine
 * Towns: 3
