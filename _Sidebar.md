@@ -137,6 +137,7 @@
  * [wolf495](wolf495)
  * [xXBeniXxCRAFT](xXBeniXxCRAFT)
  * [ZavidLife](ZavidLife)
+ * [Arbiter404](Arbiter404)
 ### Events
  * [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event)
  * [The 1st Battle of Parnaiba](The-1st-Battle-of-Parnaiba)
