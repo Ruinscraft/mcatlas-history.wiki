@@ -23,16 +23,3 @@ Late in the night on March 6th, 2021, the Soviet Union fell, bringing many new r
 
 The German Empire is currently enemies with the French Empire, but the French Empire will not fight the Germans, which disappoints many living in the German Empire.
 
-* Nation Name: German Empire 
-* Capital: Ingolstadt
-* Motto: Got mit uns
-* Religion: Fishin, Allah, Crowblers, Roman Catholicism, Lutheranism
-* Denonyms: German, Bavarian
-* Official Languages: English, German (Regionally: Polish, Spanish)
-* Anthem: Heil dir im Siegerkranz (God Save the King)
-* Emperor: His Imperial Majesty, Crowblers of Bavaria
-* Towns: 32
-* Largest City: Berlin
-* Political System: Aristocratic Monarchy
-* Economic System: Capitalism
-* Alliances: Ingolstadt
