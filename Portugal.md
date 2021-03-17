@@ -11,7 +11,7 @@ Afther sailing for 30min they arrived at the coast North of Brazil , looting eve
 
 ### History of Portugal
 
-Portugal was founded on April 19th, 2020. The first town to join the nation was Nevado, with Chiloe and Guyane Francaise following. Portugal benefitted greatly from the decline of New World, the predominant South American power at the time, and was able to exploit the power vacuum on the continent by recruiting many of the new towns created on the continent. The main recruiting competition Portugal faced was Atlantic, the 2nd largest nation at the time which recruited many towns in the east of the continent. The nation peaked at 65 residents in June of 2020. 
+Portugal was founded on April 19th, 2020. The first town to join the nation was Nevado, with Chiloe and Guyane Francaise following. Portugal benefitted greatly from the decline of New World, the predominant South American power at the time, and was able to exploit the power vacuum on the continent by recruiting many of the new towns created on the continent. The main recruiting competition Portugal faced was Atlantic, the 2nd largest nation at the time which recruited many towns in the east of the continent. The nation peaked at 65 residents in June of 2020. Beginning in June 2020, nation leader iHave01kb began to log on less often and began a protracted period of inactivity, leaving PaulMunday to handle the day to day running of the nation. From this time until October 2020, Portugal entered a slow decline in resident population, eventually falling off the first nation list page and reaching a low of 20 members in early October. Beginning in October, Portugal observed a sudden uptick in members following a recruitment blitz including the towns of Sinaloa, Punta Valdes and PartyCity, reaching peaks of 59 members and a record of 23 towns in the nation by the end of November, the 3rd most town of any nation at the time, and the most outside of Europe. During this period of activity, a Portugese parliament was constructed in the town of Punta Valdes, and a Portugese town acquired land outside of South America for the first time, with Punta Valdes claiming Madeira and Bermuda. For a short period, Portugal became the only nation of the South American continent after the deletion of New World. After plateauing on these numbers for a month, Portugal began to decline in residents again, aside from a large boost of 20 residents from the town of MacKensie in late January. As of mid March, Portugal has 35 members in 16 towns.
 
 ### Towns in the Nation
 Portugal currently has 13 towns, which are:
@@ -28,19 +28,3 @@ Portugal currently has 13 towns, which are:
  * Tiradentes
  * Melromarc
  * Bikini Bottom
-
-***
-
-* Nation Name: Portugal
-* Capital: Brazil`
-* Motto: -
-* Religion: Roman Catholicism
-* Denonyms: Portuguese, Brazilian
-* Official Languages: English, Portuguese
-* Anthem: -
-* Leader: iHave
-* Towns: 12
-* Largest City: Brazil
-* Political System: Federal Parliamentary Democracy
-* Economic System: Capitalism
-* Alliances: None~
