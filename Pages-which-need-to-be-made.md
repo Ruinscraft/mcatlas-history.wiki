@@ -21,7 +21,6 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Africa
 * Portugal
 * Atlantic
-* Bavaria
 * Romania
 * Nordica
 * Terra Australis
