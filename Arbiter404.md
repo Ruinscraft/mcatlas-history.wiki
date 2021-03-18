@@ -4,3 +4,7 @@ Buildings made:
 German US Capitol Building Replica. Replica of the Haiga Sophia, Mosque of Crimea. Concordia (Both slums and the 15 story tall city above). The Christian Red Glass Windows
 
 Everything In the former city of Concordia/Constaninople has been built by Arbiter404
+
+Who is Arbiter404?
+
+To begin to answer this question, we must also answer the question of what is an incel. According to UrbanDictionary, an incel is quote, “Self delusional [and] egoistic [...] pretends to be a nice guy [...] Blames others for his deprivation of sex or romantic relationship.” Now that we have covered the term of incel, we can begin to accurately depict what type of person Arbiter404 is. In this essay, I will outline the history of Arbiter404, why he spends his time bullying children online, and how the word incel ties into his online and real life persona, rendering him absolutely alone and being overall disrespected in the Minecraft Gaming Community.
