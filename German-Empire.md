@@ -6,8 +6,8 @@ The original German Empire was made in November and created by Victim_ and [mous
 It collapsed on February 20th, 2020. A day before the collapse, moust4che2 gave a [final speech](moust4che2#final-speech).
 
 
-### The Second Empire (March 25th, 2020 - Early May, 2020)
-On March 25, 2020, [Prussia](Prussia) (owned by Naltz113) reformed the German Empire attempting to restore it to its former glory. At its peak on April 9th 2020 there were 124 residents and 17 towns in the empire. It fell after [Naltz113](Naltz113) left the server.
+### The Second Empire (March 25th, 2020 - Early May 2020)
+On March 25, 2020, [Prussia](Prussia) (owned by Naltz113) reformed the German Empire attempting to restore it to its former glory. At its peak on April 9th, 2020 there were 124 residents and 17 towns in the empire. It fell after [Naltz113](Naltz113) left the server.
 
 
 ### **The Final Order** (May 14th, 2020 - May 14th 2020)
@@ -17,9 +17,10 @@ The screenshot was taken by 19zb spying on the German Empire for United America.
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/xLR13V0/spy.png" alt="spy" border="0"></a>
 
 ### **Greater Bavaria** 
-[Crowblers](Crowblers) created Bavaria in the land of Germany, lead by the town of Ingolstadt. Bavaria quickly rose to Imperial status with 130+ residents making it the second largest nation on MCAtlas. Crowblers plans to build up Germany and settle all of it just like it was during moust4che2's rule over Europe. When the nation was created many towns were created in Germany within 2 weeks of the nation being created. One of the main few goals of Bavaria was to destroy the nation of France and to create a new empire that will dominate Europe for the coming months.
+[Crowblers](Crowblers) created Bavaria in the land of Germany, lead by the town of Ingolstadt. Bavaria quickly rose to Imperial status with 130+ residents making it the second-largest nation on MCAtlas. Crowblers plans to build up Germany and settle all of it just like it was during moust4che2's rule over Europe. When the nation was created many towns were created in Germany within 2 weeks of the nation being created. One of the main goals of Bavaria was to destroy the nation of France and to create a new empire that will dominate Europe for the coming months.
 
 Late in the night on March 6th, 2021, the Soviet Union fell, bringing many new residents to Greater Bavaria. Crowblers has changed the nation name to German Empire as he continues to make a plan for how to get the rest of the Soviet towns.
 
-The German Empire is currently enemies with the French Empire, but the French Empire will not fight the Germans, which disappoints many living in the German Empire.
+The German Empire are enemies of the French Empire, but the French Empire will not yet fight the Germans, which disappoints many living in the German Empire.
 
+Recently, the last German Empire changed leadership and its capital to Mecca, and the majority of Germany and former Imperial German towns are part of the greater Caliphate lead by eightvolt.
