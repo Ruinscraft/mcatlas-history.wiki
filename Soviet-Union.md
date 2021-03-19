@@ -16,17 +16,3 @@ France splited from the diminishing Soviet Union and restores domestic imperial 
 Greater Bavaria declares war on the Soviet Union. During the war Greater Bavaria steals 5+ towns from the Soviet Union and overtakes them on /n list. Crowblers and Daffyhat after 3 weeks make peace as long as the Soviet Union enemied France.
 ***
 The Soviet Union was officially disbanded, by Daffyhat, on the 7th of March, 2021, an era of Soviet dominance was over, this is a large fact to, Khrusch, the most prominent figure in the nation, quitting permanently from MCATLAS. Overall, the (non-super)majority of Soviet towns joined the [German Empire](German-Empire). France however, is the largest nation to arise _independently_ from the former USSR, some symbolism can still be found in former Soviet towns, including Paris. [The French Empire](France) continues to honor the history and still awards medals of the Order of Lenin.
-
-### Archived:
-* Nation Name: Union of Soviet Socialist Republics
-* Capital: Leningrad
-* Motto: "Workers of the World, Unite"
-* Religion: None~
-* Denonyms: Soviets, Russians, French
-* Anthem: _Anthem of the Soviet Union_
-* Leader: Comrade Khrusch (2020-Feb. 2021), Comrade Daffyhat(Feb. 2021-Dissolution)
-* Towns: 60~ (at peak)
-* Largest City: Leningrad
-* Political System: Social Democratic Federal Parliamentary Republic
-* Economic System: Social Democracy (2020), State Socialism (2021)
-* Alliances: Paris-Leningrad
