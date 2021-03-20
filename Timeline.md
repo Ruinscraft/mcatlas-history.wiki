@@ -219,3 +219,11 @@ Kamiheartlemon quits MCATLAS until Early 2021, putting death044 in charge as de-
 **Early-Mid February** Pumfee agrees to merge with the Soviet Union, ending the French SSR. As a result of this the Soviet Union passes 250 members after having dipped below it.
 
 **27th February** [Pumfee](Pumfee) gets kicked from the [Soviet Union](Soviet-Union)and creates Imperial [France](France). It immediately gains Realm status and reaches 80 citizens.
+
+## March 2021
+
+**Early March** The Soviet Union falls! Due to increasing inactivity Daffyhat decides to disband the Soviet Union and joins the German Empire.
+
+**Mid-March** The German Empire moves their capital to the city of Mecca to reach more land in Asia and Africa, it also renames to the Caliphate and many important residents move to Saudi Arabia to be closer to Mecca.
+
+**March 17th** The Caliphate and many others bomb Paris, after the bombing the terrorists gather in Mecca to celebrate the bombing.
