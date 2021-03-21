@@ -12,4 +12,6 @@ Mecca sits abandoned.
 
 ![Mecca](https://i.imgur.com/7tI1H9p.png)
 
+
+
 Mecca is remade by eightvolt on March 15th, 2021. It is the capital of the Caliphate and holy site to many.
