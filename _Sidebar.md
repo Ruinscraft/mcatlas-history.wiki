@@ -104,7 +104,7 @@
  * [imnyrsik](imnyrsik)
  * [Jeffster1235](Jeffster1235)
  * [kamiheartlemon](kamiheartlemon)
- * [Kiaadi] (Kiaadi)
+ * [Kiaadi](https://github.com/Ruinscraft/mcatlas-history/wiki/Kiaadi)
  * [Kittyt](Kittyt)
  * [KrazyKroww](KrazyKroww)
  * [LEGENDS_NVR_DIE](LEGENDS_NVR_DIE)
