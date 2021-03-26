@@ -1,0 +1,3 @@
+[Name history](https://namemc.com/profile/Kiaadi)
+
+Kiaadi joined Ruinscraft in October 2019, introduced by Ieclen, who at the time went by Skaidaren. They would go on MCATLAS on October 1st, meeting the player JustInMyFantasy, who let Kiaadi and Ieclen stay at one of their mines. That mine would eventually become the town Lima. This town would exist until February 2020, when Kiaadi and Ieclen moved to Tahiti, that was currently owned by Moldy_pear. Then later Kiaadi would move to an abandoned town called Wellington and refound it, in May. They would retire and quit in November, after Wellington fell.
