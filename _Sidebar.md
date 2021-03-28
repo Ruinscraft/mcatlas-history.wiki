@@ -16,7 +16,7 @@
  * [Chiloe](Chiloe)
  * [Catalunya](Catalonia)
  * [Copenhagen](Copenhagen)
- * [Eastlik Heaven](Eastlik-Haven)
+ * [Eastlik Haven](Eastlik-Haven)
  * [Forks](Forks)
  * [Fresno](Fresno)
  * [Gdynia](Gdynia)
