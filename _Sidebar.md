@@ -16,6 +16,7 @@
  * [Chiloe](Chiloe)
  * [Catalunya](Catalonia)
  * [Copenhagen](Copenhagen)
+ * [Crimean_Khanate](Crimean_Khanate)
  * [Eastlik Haven](Eastlik-Haven)
  * [Forks](Forks)
  * [Fresno](Fresno)
@@ -56,7 +57,6 @@
  * [Wabaskang](Wabaskang)
  * [Warszawa](Warszawa)
  * [Yagoua](Yagoua)
- * [Crimean Khanate](Crimean Khanate)
 ### Nations
  * [Alaska](Alaska)
  * [Aotearoa](Aotearoa)
