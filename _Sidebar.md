@@ -56,6 +56,7 @@
  * [Wabaskang](Wabaskang)
  * [Warszawa](Warszawa)
  * [Yagoua](Yagoua)
+ * [Crimean Khanate](Crimean Khanate)
 ### Nations
  * [Alaska](Alaska)
  * [Aotearoa](Aotearoa)
