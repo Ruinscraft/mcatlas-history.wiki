@@ -92,6 +92,7 @@
  * [Yugoslavia](Yugoslavia)
 ### Players
  * [\_\_Jesuss__](__Jesuss__)
+ * [Arbiter404](Arbiter404)
  * [Auchimonde](Auchimonde)
  * [CalebPlaysGames](CalebPlaysGames)
  * [Crowblers](Crowblers)
@@ -144,7 +145,6 @@
  * [wolf495](wolf495)
  * [xXBeniXxCRAFT](xXBeniXxCRAFT)
  * [ZavidLife](ZavidLife)
- * [Arbiter404](Arbiter404)
 ### Events
  * [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event)
  * [The 1st Battle of Parnaiba](The-1st-Battle-of-Parnaiba)
