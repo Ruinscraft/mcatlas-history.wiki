@@ -3,7 +3,7 @@
 
 Eurasia is a nation located mostly in Europe. It is famous for being one of the largest nations ever seen on the server. It is ruled by King Gamer of Croatia. Its cities are located mostly in Europe, but some exist around the whole map. It has over 70+ citizens.
 ***
-![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/117e419e-1894-40ba-81b8-ca932221601e/d8v3yqe-72b3a123-f823-4738-a9d2-ed2c1a34ba9d.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzExN2U0MTllLTE4OTQtNDBiYS04MWI4LWNhOTMyMjIxNjAxZVwvZDh2M3lxZS03MmIzYTEyMy1mODIzLTQ3MzgtYTlkMi1lZDJjMWEzNGJhOWQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.JGcXJ5azuDcemIaCIJkZk8JAz1j341nQYH24Qur_dAw)
+![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/9bdf980b-200e-477d-8e6a-b5d6a9b14486/d9p8l2h-882261bd-b0f1-45da-99d6-17d2ec72e319.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOiIsImlzcyI6InVybjphcHA6Iiwib2JqIjpbW3sicGF0aCI6IlwvZlwvOWJkZjk4MGItMjAwZS00NzdkLThlNmEtYjVkNmE5YjE0NDg2XC9kOXA4bDJoLTg4MjI2MWJkLWIwZjEtNDVkYS05OWQ2LTE3ZDJlYzcyZTMxOS5wbmcifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdfQ.g8ztxSa3wEosQXI9rkci0fP1FC6gdogqxQCYjzzHUfM)
 ***
 # History
 
