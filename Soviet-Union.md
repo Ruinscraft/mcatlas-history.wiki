@@ -16,3 +16,5 @@ France splited from the diminishing Soviet Union and restores domestic imperial 
 Greater Bavaria declares war on the Soviet Union. During the war Greater Bavaria steals 5+ towns from the Soviet Union and overtakes them on /n list. Crowblers and Daffyhat after 3 weeks make peace as long as the Soviet Union enemied France.
 ***
 The Soviet Union was officially disbanded, by Daffyhat, on the 7th of March, 2021, an era of Soviet dominance was over, this is a large fact to, Khrusch, the most prominent figure in the nation, quitting permanently from MCATLAS. Overall, the (non-super)majority of Soviet towns joined the [German Empire](German-Empire). France however, is the largest nation to arise _independently_ from the former USSR, some symbolism can still be found in former Soviet towns, including Paris. [The French Empire](France) continues to honor the history and still awards medals of the Order of Lenin.
+
+As of currently, Daffyblat in constant search of his own power, tries to keep his part of the remnants of the Soviet Union alive.
