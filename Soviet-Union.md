@@ -17,4 +17,4 @@ Greater Bavaria declares war on the Soviet Union. During the war Greater Bavaria
 ***
 The Soviet Union was officially disbanded, by Daffyhat, on the 7th of March, 2021, an era of Soviet dominance was over, this is a large fact to, Khrusch, the most prominent figure in the nation, quitting permanently from MCATLAS. Overall, the (non-super)majority of Soviet towns joined the [German Empire](German-Empire). France however, is the largest nation to arise _independently_ from the former USSR, some symbolism can still be found in former Soviet towns, including Paris. [The French Empire](France) continues to honor the history and still awards medals of the Order of Lenin.
 
-As of currently, Daffyblat in constant search of his own power, tries to keep his part of the remnants of the Soviet Union alive.
+As of currently, Daffyhat in constant search of his own power, tries to keep his part of the remnants of the Soviet Union alive.
