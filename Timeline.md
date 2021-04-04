@@ -224,7 +224,7 @@ Kamiheartlemon quits MCATLAS until Early 2021, putting death044 in charge as de-
 
 **Early March** The Soviet Union falls! Due to increasing inactivity Daffyhat decides to disband the Soviet Union and joins the German Empire.
 
-**March 7th** As a result of the Soviet Union collapsing, begins a new area, named the Unstable Era, continuing to this day, named for the excessant change of power, merging of nations, major dissolution, and creations of new nations, 5-10 changes, merges, and nations have occurred in March alone, this is in a fact of the Soviets collapsing, creating a massive power vacuum, while people's ego and greed begins to grow as new merges for power occur.
+**March 7th** As a result of the Soviet Union collapsing, begins a new era, named the Unstable Era, continuing to this day, named for the excessant change of power, merging of nations, major dissolution, and creations of new nations, 5-10 changes, merges, and nations have occurred in March alone, this is in a fact of the Soviets collapsing, creating a massive power vacuum, while people's ego and greed begins to grow as new merges for power occur.
 
 **Mid-March** The German Empire moves their capital to the city of Mecca to reach more land in Asia and Africa, it also renames to the Caliphate and many important residents move to Saudi Arabia to be closer to Mecca.
 
