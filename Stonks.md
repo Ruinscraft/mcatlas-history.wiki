@@ -1,0 +1,1 @@
+[LEGENDS_NVR_DIE](LEGENDS_NVR_DIE) and thatmouse run a God enchantment books shop in the mountains north of Meereen.
