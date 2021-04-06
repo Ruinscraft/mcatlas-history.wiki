@@ -183,7 +183,7 @@
  * [Islam](Islam)
  * [Christianity](Christianity)
  * [Judaism](Judaism)
- * [Melonism][Melonism]
+ * [Melonism](Melonism)
  * [Pumpkinism](Pumpkinism)
  * [La Madonna](La-Madonna)
  * [Le Voodoo](Le-Voodoo)
@@ -194,3 +194,6 @@
  * [Devos Lemmens](Devos-Lemmens)
  * [Amazon](Amazon)
  * [Stonks](Stonks)
+### Trans-National Organizations
+ * [The Dharma Initiative](The-Dharma-Initiative)
+ * [The United Nations](The-United-Nations)
