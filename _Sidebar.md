@@ -170,8 +170,8 @@
  * [Museum of Classic Movie Monsters](Museum-of-Classic-Movie-Monsters)
  * [Hausa House Discotheque](Hausa-House-Discotheque)
  * [The Great Korean Clock](The-Great-Korean-Clock)
- * [The Boulder Colorado Palace](The Boulder Colorado Palace)
- * [The Great Pyramid of Meereen](The Great Pyramid of Meereen)
+ * [The Boulder Colorado Palace](The-Boulder-Colorado-Palace)
+ * [The Great Pyramid of Meereen](The-Great-Pyramid-of-Meereen)
 ### Dynasties/Families
  * [Von Bohema](Von-Bohema)
  * [Progetovič](Progetovič)
