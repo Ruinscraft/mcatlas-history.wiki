@@ -1,0 +1,1 @@
+The Autarch of The Great City of Meereen, Leader of The Faith of The Harpy, Founder of Occupied_Hawaii and Meereen. One of the two Autocrats of the nation ruled by The Autocacy of The Two.
