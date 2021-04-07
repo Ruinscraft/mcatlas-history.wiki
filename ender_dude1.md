@@ -1,5 +1,5 @@
 # Overview
-ender_dude1 is a player most known for currently being the King of [Sicily](Sicily). He is quite poor, with only a thousand gold ingots to his name. Throughout the history of MCAtlas, he has been quite irrelevant and unimportant, however he has failed his way into some importance in MCAtlas history.
+ender_dude1 is a player most known for currently being the King of [Sicily](Sicilia). He is quite poor, with only a thousand gold ingots to his name. Throughout the history of MCAtlas, he has been quite irrelevant and unimportant, however he has failed his way into some importance in MCAtlas history.
 # History
 ### Yugoslav Beginnings
 ender_dude1 joined MCAtlas on November 12th, 2019. He quickly joined the town of [Moldavia](Moldavia) within [Yugoslavia](Yugoslavia) and mostly did nothing. He had considered joining other servers during the first week, but decided against it. He also witnessed the brief revival and subsequent collapse of [Europa](Europa) throughout November of 2019. Eventually, ender_dude1 would disappear on November 27th, 2019.
