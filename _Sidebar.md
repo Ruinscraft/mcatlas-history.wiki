@@ -72,7 +72,7 @@
  * [Caliphate](Caliphate)
  * [Columbia](Columbia)
  * [Eastern Asia](Eastern-Asia)
- * [France](France)
+ * [French People's Soviet Republic](French People's Soviet Republic)
  * [Germany](German-Empire)
  * [Holy Roman Empire](Holy-Roman-Empire)
  * [Idaho](Idaho)
