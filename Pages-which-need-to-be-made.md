@@ -36,6 +36,7 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Alaska
 * Atlantic
 * North America
+* Pan-Asia
 ### Towns:
 * Kilimanjaro
 * Wessex
