@@ -51,7 +51,6 @@
  * [Winnipeg](Winnipeg)
  * [Yagoua](Yagoua)
 ### Nations
- * [Alaska](Alaska)
  * [Aotearoa](Aotearoa)
  * [A.S.A](A.S.A)
  * [Atlantic](Atlantic)
