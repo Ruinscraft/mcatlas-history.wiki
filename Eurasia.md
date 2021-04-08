@@ -1,7 +1,7 @@
 ***
 # Overview
 
-Eurasia is a nation located mostly in Europe. It is famous for being one of the largest nations ever seen on the server. It is ruled by King Gamer of Croatia. Its cities are located mostly in Europe, but some exist around the whole map. It has over 70+ citizens.
+Eurasia was a nation located mostly in Europe. It is famous for being one of the largest nations ever seen on the server. It was ruled by King Kami and later by Gamer of Croatia. Its cities were located mostly in Europe, but some existed around the whole map.
 ***
 ![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/9bdf980b-200e-477d-8e6a-b5d6a9b14486/d9p8l2h-882261bd-b0f1-45da-99d6-17d2ec72e319.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOiIsImlzcyI6InVybjphcHA6Iiwib2JqIjpbW3sicGF0aCI6IlwvZlwvOWJkZjk4MGItMjAwZS00NzdkLThlNmEtYjVkNmE5YjE0NDg2XC9kOXA4bDJoLTg4MjI2MWJkLWIwZjEtNDVkYS05OWQ2LTE3ZDJlYzcyZTMxOS5wbmcifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdfQ.g8ztxSa3wEosQXI9rkci0fP1FC6gdogqxQCYjzzHUfM)
 ***
@@ -16,9 +16,9 @@ After reaching 350 members, a vote was held to rename the nation. Initially, _Th
 
 Eurasia innitially had a parlament, where different parties would vote on laws. The biggest of these was the Centre Party. However, due to inactivity of users and slow progress of laws, Eurasia was turned into an authocracy.
 
-Through September and October 2020, it would maintain a position as the biggest and most powerful nation on the server until it was surpassed by [USSR](Soviet-Union) on October 4th, although it would regain its position a few days later, and lose it for good when London and [Bruh](Bruh) left it. Eurasia has since been steadly declining, dropping from over 400 people and 70 towns. The end of its current era came with the fall of Warszawa in January 2021. Gamer, the new king, has announced changes would come to Eurasia under his reign. 
+Through September and October 2020, it would maintain a position as the biggest and most powerful nation on the server until it was surpassed by [USSR](Soviet-Union) on October 4th, although it would regain its position a few days later, and lose it for good when London and [Bruh](Bruh) left it. Eurasia has since been steadly declining, dropping from over 400 people and 70 towns. The capital, Warszawa, fell in January 2021, with Kami resigning. Gamer, the new king, has announced changes would come to Eurasia under his reign. 
 
-Under Gamer, Further stagnation arose and eventually he realized major changes had to be made. On March 3rd, 2021, Gamer renamed what was the old, Grand Kingdom of Eurasia, to the Kingdom of Illyria.
+Under Gamer, Further stagnation arose and eventually he realized major changes had to be made. On March 3rd, 2021, Gamer renamed Eurasia to Illyria.
 
 Illyria was disbanded on April 7th, 2021.
 ***
