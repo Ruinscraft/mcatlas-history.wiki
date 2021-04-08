@@ -20,19 +20,9 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Palestine
 ## Write:
 ### Nations:
-* Pan-Asia
-* North America
 * Africa
-* Portugal
-* Atlantic
-* Romania
-* Nordica
-* Terra Australis
-* Alaska
 * Malyesa's Italy
 * Grand-Est
-* Indonesia
-* Japan
 * New Zealand
 * Central America
 * Mughal
