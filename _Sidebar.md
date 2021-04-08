@@ -25,7 +25,6 @@
  * [Kristiania](Kristiania)
  * [Kyiv](Kyiv)
  * [Lechograd](Lechograd)
- * [Leningrad](Leningrad)
  * [Lithuania](Lithuania)
  * [Manaus](Manaus)
  * [Mecca](Mecca)
