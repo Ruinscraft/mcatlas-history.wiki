@@ -1,3 +1,3 @@
 [Name History](https://namemc.com/profile/MrGalaxy_.4)
 
-MrGalaxy_ is the former leader of Egypt and Cairo. He was banned permanently due to floor lava killing and several other offensive acts.
+MrGalaxy_  former leader of Egypt and Cairo was banned permanently due to floor lava killing and several other offensive acts making it his 4th perm mute. He was Notorious for pvp trapping, harassing people and breaking any rule he could. With Galaxy’s town full of items of the people he killed with the help of tajeks, who would be seen with him a lot causing trouble.
