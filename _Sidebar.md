@@ -67,7 +67,6 @@
  * [Japan](Japan)
  * [Korea](Korea)
  * [Nigeria](Nigeria)
- * [North America](North-America)
  * [Nordica](Nordica)
  * [Pan-Asia](Pan-Asia)
  * [Persia](Persia)
