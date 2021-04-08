@@ -57,7 +57,24 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Jengordyn
 * linux_virus/windows_virus
 * FrenchieCBT
+* Demadunk
+* Tajeks
+* GH5T
+* hunter3687
+* Northikoto
+* PaulMunday
+* just_perq
+* superiorob
+* LilFuxGiven
+* Benjiii
+* ILagWithShaders
+* Kornel 
+* charliver
+* elaine0204 
+
 ### Events:
 * Chunk corruptions (the two at lechograd and the two at wabaskang)
 ### Others:
 * List of largest towns by residents
+* 450k withdraw
+* atlasmc attack 
