@@ -184,7 +184,7 @@
  * [Dogban](Dogban)
  * [2020 election name change](2020-election-name-change)
  * [Eurasia Soviet War](Eurasia-Soviet-War)
- * [The 2021 Mass Staff Resignation](The-2021-Mass-Staff-Resignation]
+ * [The 2021 Mass Staff Resignation](The-2021-Mass-Staff-Resignation)
 ### Buildings
  * [E-Bruh](E-Bruh)
  * [Abuja City Gate](Abuja-City-Gate)
