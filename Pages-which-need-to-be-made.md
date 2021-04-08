@@ -70,7 +70,6 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Khruschovno
 * 4014
 * Crowblers
-* Jengordyn
 * linux_virus/windows_virus
 * FrenchieCBT
 * Demadunk
@@ -89,6 +88,7 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * elaine0204 
 * Grantdrew 
 * johannesmir3v
+* ANorthernLad
 
 ### Events:
 * Chunk corruptions (the two at lechograd and the two at wabaskang)
