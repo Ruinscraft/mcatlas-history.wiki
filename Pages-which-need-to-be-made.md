@@ -34,6 +34,7 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Imperial_Japan 
 * NewAtlanticaPact
 * Alaska
+* Atlantic
 ### Towns:
 * Kilimanjaro
 * Wessex
