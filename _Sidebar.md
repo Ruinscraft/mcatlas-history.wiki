@@ -8,7 +8,6 @@
  * [Arstotzka](Arstotzka)
  * [Auschwitz](Auschwitz)
  * [Austria](Austria)
- * [Belgium](Belgium)
  * [Benelux](Benelux)
  * [Berlin](Berlin)
  * [Brazil](Brazil)
