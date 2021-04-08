@@ -18,6 +18,7 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Mecca
 * Ook Ook
 * Palestine
+* Yisrael
 ## Write:
 ### Nations:
 * Africa
