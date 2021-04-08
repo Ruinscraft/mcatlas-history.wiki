@@ -36,6 +36,7 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Melon Empire
 * British Empire (historical)
 * Imperial_Japan 
+* NewAtlanticaPact
 ### Towns:
 * Lithuania
 * Wessex
@@ -54,6 +55,8 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Osaka
 * Sado
 * Eastern_Iceland
+* Panama
+* Parnaiba 
 ### Players:
 * Khruschovno
 * 4014
