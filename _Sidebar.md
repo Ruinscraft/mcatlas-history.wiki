@@ -58,7 +58,6 @@
  * [Tatooine](Tatooine)
  * [Tianjing](Tianjing)
  * [Tulcea](Tulcea)
- * [Vegas](Vegas)
  * [Vienna](Vienna)
  * [Wabaskang](Wabaskang)
  * [Walterium](Walterium)
