@@ -26,7 +26,6 @@
  * [Kyiv](Kyiv)
  * [Lechograd](Lechograd)
  * [Lithuania](Lithuania)
- * [Manaus](Manaus)
  * [Mecca](Mecca)
  * [Meereen](Meereen)
  * [Ook Ook](Ook-Ook)
