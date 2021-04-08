@@ -105,8 +105,6 @@
  * [Kiaadi](Kiaadi)
  * [Kittyt](Kittyt)
  * [KrazyKroww](KrazyKroww)
- * [LEGENDS_NVR_DIE](LEGENDS_NVR_DIE)
- * [LilFuxGiven](LilFuxGiven)
  * [Loxures](Loxures)
  * [MarszpaceSK143](MarszpaceSK143)
  * [Malyesa​](Malyesa​)
