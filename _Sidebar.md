@@ -12,7 +12,6 @@
  * [Berlin](Berlin)
  * [Brazil](Brazil)
  * [Bruh](Bruh)
- * [Bucharest](Bucharest)
  * [Chiloe](Chiloe)
  * [Catalunya](Catalonia)
  * [Copenhagen](Copenhagen)
