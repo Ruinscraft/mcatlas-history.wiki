@@ -200,7 +200,7 @@
  * [Momont Subaquatic Bases](Momont-Subaquatic-Bases)
  * [Dharma Initiative Stations](Dharma-Initiative-Stations)
  * [The Great Pyramid of Meereen](The-Great-Pyramid-of-Meereen)
- * [The-Temple of The Harpy](The-Temple-of-The-Harpy)
+ * [The Temple of The Harpy](The-Temple-of-The-Harpy)
 ### Dynasties and Families
  * [Von Bohema](Von-Bohema)
  * [Progetovič](Progetovič)
