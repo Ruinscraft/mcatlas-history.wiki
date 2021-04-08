@@ -41,7 +41,6 @@
  * [Samoa](Samoa)
  * [Shamrock](Shamrock)
  * [Shurino](Shurino)
- * [Soniaville](Soniaville)
  * [Southfield](Southfield)
  * [Stafford](Stafford)
  * [Tatooine](Tatooine)
