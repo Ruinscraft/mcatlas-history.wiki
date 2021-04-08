@@ -12,6 +12,8 @@ Old Warsaw was started on the first day of McAtlas and was ruled by King Stimar,
 ## Kamiheartlemon era
 On December 20th 2019, kamiheartlemon left Doha to start a town named Warszawa and joined the [German Empire](German-Empire). The town grew to 30 members shortly, causing Kami to consider secession, as he believed Warszawa to not be a German town. In late December, a new nation of Poland was formed. The nation quickly grew, reaching top 10 in little time. This caused Germany to consider Poland a threat, accusing it of stealing towns, claimblocking and allegedly [moust4che2](moust4che2) calling Kami the n-word over Discord. As a result, Poland declared Germany an enemy. The conflict ended with the fall of the German Empire.
 
+![](https://cdn.discord.com/channels/@me/765983602164760626/829723026550423613.png)
+
 In mid-January, Warszawa claimed territory previously belonging to Krakow. Its number of citizens used to vary between 100-130. Near the end of the year, Kami stopped recruiting new citizens, dropping the number of citizens to between 20 and 30.
 
 ## Sudden end
