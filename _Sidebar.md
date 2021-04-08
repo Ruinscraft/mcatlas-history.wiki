@@ -47,7 +47,6 @@
  * [Tianjing](Tianjing)
  * [Vienna](Vienna)
  * [Wabaskang](Wabaskang)
- * [Walterium](Walterium)
  * [Warszawa](Warszawa)
  * [Winnipeg](Winnipeg)
  * [Yagoua](Yagoua)
