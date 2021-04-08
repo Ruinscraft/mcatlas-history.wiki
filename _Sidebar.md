@@ -50,7 +50,6 @@
  * [Warszawa](Warszawa)
  * [Winnipeg](Winnipeg)
  * [Yagoua](Yagoua)
- * [Yisrael](Yisrael)
 ### Nations
  * [Alaska](Alaska)
  * [Aotearoa](Aotearoa)
