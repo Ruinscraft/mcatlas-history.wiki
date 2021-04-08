@@ -53,6 +53,7 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Nyrolonkin / G. Floyd island
 * Osaka
 * Sado
+* Eastern_Iceland
 ### Players:
 * Khruschovno
 * 4014
@@ -75,7 +76,7 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * charliver
 * elaine0204 
 * Grantdrew 
-
+* johannesmir3v
 
 ### Events:
 * Chunk corruptions (the two at lechograd and the two at wabaskang)
