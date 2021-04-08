@@ -12,3 +12,4 @@ On 16th January 2021, Warszawa was deleted by accident. Kami uses this opportuni
 In late January 2021 kamiheartlemon makes Colombia and takes ownership of the Nation of Central America. 
 
 Kamis most notable moments would be his involvement of the villager war, helping hunter3687 move villagers and fight by his side and taking part in the battle of baghdad. Kamis is most known for owning the biggest nation, town, and being the richest for 8 months straight. Kami is known to be an amazing builder and his skills proven from is old town and his builds on McPlots. In the 2020 year review he was voted most famous ruinscraft player.
+![](https ://cdn.discordapp.com/attachments/765983602164760626/829738621334454272/2021-04-08_16.00.48.png)
