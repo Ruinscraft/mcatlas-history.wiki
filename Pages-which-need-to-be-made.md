@@ -12,9 +12,9 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Berlin
 * Atropatene
 * Auschwitz
-* Brussels
 * Benelux
 * Bruh (E-Bruh as well)
+* Lithuania
 ## Write:
 ### Nations:
 * Pan-Asia
@@ -61,6 +61,7 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Belgium
 * Bucharest
 * Copenhagen
+* Brussels
 ### Players:
 * Khruschovno
 * 4014
