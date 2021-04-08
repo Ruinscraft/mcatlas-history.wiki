@@ -36,7 +36,6 @@
  * [Manaus](Manaus)
  * [Mecca](Mecca)
  * [Meereen](Meereen)
- * [Nurenberg](Nurenberg)
  * [Ook Ook](Ook-Ook)
  * [Palestine](Palestine)
  * [Paris](Paris)
