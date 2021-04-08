@@ -6,4 +6,4 @@ Important dates:
 - Joining and owning Atlanta - march - April 2020
 - Wolfstadt - june 2020
 - New Vegas - august - november 2020
-- [North_America](North America) created - late November 2020 to current time (April 2021)
+- [North_America](North_America) created - late November 2020 to current time (April 2021)
