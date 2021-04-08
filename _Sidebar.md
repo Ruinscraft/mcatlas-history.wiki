@@ -79,7 +79,6 @@
  * [Yugoslavia](Yugoslavia)
 ### Players
  * [\_\_Jesuss__](__Jesuss__)
- * [ANorthernLad](ANortherLad)
  * [Arbiter404](Arbiter404)
  * [Auchimonde](Auchimonde)
  * [CalebPlaysGames](CalebPlaysGames)
