@@ -87,8 +87,8 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 
 ### Events:
 * Chunk corruptions (the two at lechograd and the two at wabaskang)
-### Others:
-* List of largest towns by residents
 * 450k withdraw
 * AtlasMc attack 
-* The Great Staff Loss of 2021
+
+### Others:
+* List of largest towns by residents
