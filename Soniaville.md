@@ -1,3 +1,0 @@
-Soniaville is a town in MCAtlas made by PVP_Builder after the fall of Antioch and Rome. The town currently serves as a holy site for our lord [Sonia Kaspbrak](https://vignette.wikia.nocookie.net/stephenking/images/7/74/SoniaKaspbrak2017.png/revision/latest?cb=20191128005024).
-
-Soniaville was deleted in January 2021 after PvP_Builder decided to move to the newly created town of Everywhere in North America.
