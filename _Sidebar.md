@@ -45,7 +45,6 @@
  * [Stafford](Stafford)
  * [Tatooine](Tatooine)
  * [Tianjing](Tianjing)
- * [Tulcea](Tulcea)
  * [Vienna](Vienna)
  * [Wabaskang](Wabaskang)
  * [Walterium](Walterium)
