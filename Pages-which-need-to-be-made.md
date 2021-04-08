@@ -1,8 +1,6 @@
 # BIG TODO: Reorganise the sidebar according to the current stage of political affairs
 
 This is a dynamic list of pages that need to be made or remade. If you want a page created, but are missing info, write it down here. If you know anything about these, feel free to help! If you notice a page is outdated or missing, add it to this list! Once a page is up-to-date, feel free to remove it. 
-### Please do not make pages that are one paragraph long or add links to empty pages.
-
 ## Rewrite:
 ### Nations
 * German empire (Top priority)
