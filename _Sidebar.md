@@ -104,7 +104,6 @@
  * [kamiheartlemon](kamiheartlemon)
  * [Kiaadi](Kiaadi)
  * [Kittyt](Kittyt)
- * [k0rnel](k0rnel)
  * [KrazyKroww](KrazyKroww)
  * [LEGENDS_NVR_DIE](LEGENDS_NVR_DIE)
  * [LilFuxGiven](LilFuxGiven)
