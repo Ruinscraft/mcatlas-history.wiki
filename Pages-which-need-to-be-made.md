@@ -62,6 +62,7 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Bucharest
 * Copenhagen
 * Brussels
+* Manaus
 ### Players:
 * Khruschovno
 * 4014
