@@ -53,7 +53,6 @@
 ### Nations
  * [Aotearoa](Aotearoa)
  * [A.S.A](A.S.A)
- * [Atlantic](Atlantic)
  * [Caliphate](Caliphate)
  * [Columbia](Columbia)
  * [Eastern Asia](Eastern-Asia)
