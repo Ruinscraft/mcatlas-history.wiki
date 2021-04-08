@@ -56,7 +56,8 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Sado
 * Eastern_Iceland
 * Panama
-* Parnaiba 
+* Parnaiba
+ * Belgium
 ### Players:
 * Khruschovno
 * 4014
