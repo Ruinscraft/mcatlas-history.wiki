@@ -35,6 +35,7 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * United States
 * Melon Empire
 * British Empire (historical)
+* Imperial_Japan 
 ### Towns:
 * Lithuania
 * Wessex
@@ -50,6 +51,8 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Porto
 * Antioch
 * Nyrolonkin / G. Floyd island
+* Osaka
+* Sado
 ### Players:
 * Khruschovno
 * 4014
@@ -71,6 +74,8 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Kornel 
 * charliver
 * elaine0204 
+* Grantdrew 
+
 
 ### Events:
 * Chunk corruptions (the two at lechograd and the two at wabaskang)
