@@ -8,6 +8,7 @@
  * [Arstotzka](Arstotzka)
  * [Auschwitz](Auschwitz)
  * [Austria](Austria)
+ * [Belgium](Belgium)
  * [Benelux](Benelux)
  * [Berlin](Berlin)
  * [Brazil](Brazil)
@@ -35,6 +36,7 @@
  * [Manaus](Manaus)
  * [Mecca](Mecca)
  * [Meereen](Meereen)
+ * [Nurenberg](Nurenberg)
  * [Ook Ook](Ook-Ook)
  * [Palestine](Palestine)
  * [Paris](Paris)
@@ -182,6 +184,7 @@
  * [Dogban](Dogban)
  * [2020 election name change](2020-election-name-change)
  * [Eurasia Soviet War](Eurasia-Soviet-War)
+ * [The 2021 Mass Staff Resignation](The-2021-Mass-Staff-Resignation]
 ### Buildings
  * [E-Bruh](E-Bruh)
  * [Abuja City Gate](Abuja-City-Gate)
@@ -216,6 +219,7 @@
 ### Companies
  * [Dipshits United](Dipshits-United)
  * [E-Bruh](E-Bruh)
+ * [Vandalay Industries](Vandalay-Industries)
  * [Walterium](Walterium)
  * [Devos Lemmens](Devos-Lemmens)
  * [Amazon](Amazon)
