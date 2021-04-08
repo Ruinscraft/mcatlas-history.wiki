@@ -11,7 +11,7 @@ Nations
 Columbia (Town was part of it)
 
 Joindate:
-Unknown
+September 2020
 
 Status:
-Active
+Inactive March 2021
