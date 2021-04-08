@@ -125,7 +125,6 @@
  * [Pumfee](Pumfee)
  * [RA4](RA4)
  * [r0xANDt0l](r0xANDt0l)
- * [Saminochan](Saminochan)
  * [SauronMesko](SauronMesko)
  * [Smilogone](Smilogone)
  * [SoneHaNashim](SoneHaNashim)
