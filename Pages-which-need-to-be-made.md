@@ -15,6 +15,7 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Benelux
 * Bruh (E-Bruh as well)
 * Lithuania
+* Mecca
 ## Write:
 ### Nations:
 * Pan-Asia
