@@ -14,7 +14,6 @@
  * [Bruh](Bruh)
  * [Chiloe](Chiloe)
  * [Catalonia](Catalonia)
- * [Copenhagen](Copenhagen)
  * [Crimean_Khanate](Crimean_Khanate)
  * [Eastlik Haven](Eastlik-Haven)
  * [Forks](Forks)
