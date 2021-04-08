@@ -90,7 +90,7 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * johannesmir3v
 * ANorthernLad
 * k0rnel
-
+* LEGENDS_NVR_DIE
 ### Events:
 * Chunk corruptions (the two at lechograd and the two at wabaskang)
 * 450k withdraw
