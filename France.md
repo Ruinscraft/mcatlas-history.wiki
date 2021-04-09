@@ -1,4 +1,4 @@
-# The French People's Soviet Republic
+# The French Union of Soviet Republics
 
 France, officially The **French Union of Soviet Republics** (Union Française des Républiques Soviétiques) is a large nation originally started by [Pumfee](Pumfee) de [Progetovich](Progetovič) and Ender_Dude1 on September 8, 2020; centralized from the city of Paris. It is in the top 10 largest nations on the nation list, usually from 6th to 4th on the list. The Leader of the French People's Soviet Republic is Catboy Pumfee. The position for the current Prime Minister of the French People's Federal Parliament is unoccupied. France was by many is considered 'occupied' under the Soviets and considered 'liberated' by others.
 
