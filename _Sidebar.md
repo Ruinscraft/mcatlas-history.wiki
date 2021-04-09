@@ -93,7 +93,6 @@
  * [Sumeria](Sumerian-Empire)
  * [Taiping](Taiping)
  * [Terra Australis](Terra-Australis)
- * [The Harpy's Reach](The-Harpys-Reach)
  * [Yugoslavia](Yugoslavia)
 ### Players
  * [\_\_Jesuss__](__Jesuss__)
