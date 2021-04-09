@@ -1,1 +1,0 @@
-The Harpy's Reach was formed after the fall of the short lived Neo Soviet Union and revived Caliphate. It is currently the third largest nation on the server, and it is an Autocratic government with position ranks awarded through merit, loyalty, and achievement.
