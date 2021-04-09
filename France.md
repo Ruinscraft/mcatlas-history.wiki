@@ -1,15 +1,17 @@
 # The French Union of Soviet Republics
 
-France, officially The **French Union of Soviet Republics** (Union Française des Républiques Soviétiques) is a large nation originally started by [Pumfee](Pumfee) de [Progetovich](Progetovič) and Ender_Dude1 on September 8, 2020; centralized from the city of Paris. It is in the top 10 largest nations on the nation list, usually from 6th to 4th on the list. The Leader of the French People's Soviet Republic is Catboy Pumfee. The position for the current Prime Minister of the French People's Federal Parliament is unoccupied. France was by many is considered 'occupied' under the Soviets and considered 'liberated' by others.
+France, officially The **French Union of Soviet Republics** (Union Française des Républiques Soviétiques) is a large nation originally started by [Pumfee](Pumfee) de [Progetovich](Progetovič) and Ender_Dude1 on September 8, 2020; centralized from the city of Paris. It is in the top 10 largest nations on the nation list, usually from 6th to 4th on the list. The Leader of the French is the Catboy [Pumfee](Pumfee). The current Prime Minister of the government (the Supreme Soviet and the Executive Ministries), is [onag](onag). France was by many is considered 'occupied' under the Soviets and considered 'liberated' by others. The same resentment applies to the French Empire before as well.
 
-Pumfee is the Marshal of France; Onag is Prime Minister, and phottooo as the General-Secretary.
+Pumfee is the Marshal of Soviet France; Onag is Prime Minister of Soviet France, and phottooo as the General-Secretary of the French Communist Party.
 Further Information
 
-Notable state-companies and organizations originating from France include Femboy-Hooters and France-Mineral, and both of which are state-owned enterprises. France was at its peak as the 4th largest nation in MCAtlas and has over 80 people. Most mayors/governors were granted party representative status by the Senate. The Communist Party is made up of 100% of the former Royal Court
-Nation Structures
+Notable state/public companies and organizations originating from France include Femboy-Hooters and Devos Lemmens, both of which are state-owned enterprises. Independent France was at its peak as the 3rd largest nation in MCAtlas and had over 140 people. Most mayors/governors are granted party representative status as part of the Soviet of Nationalities. The Communist Party is made up of 100% of the former Royal Court
+
+### Nation Structures
 
 The Government is classified as a One-party Marxist state, in which the Communist Party has heavy control over the lives of the citizens. It has a high degree of cooperative state-control yet as well as an extremely progressive amount of rights. The people have full control over the economy and any productive enterprises. France experiences a good quality standard of living along with a high degree of rapid human development as well as steady growth in Purchasing Power Parity. The Official governmental language of France is French. However several regional minority languages have official recognition status, including; Dutch, German, Occitan/Catalan, and Lithuanian. The French Empire contains four autonomous constituencies; FSFSR, The People's Soviet Union of Netherlands, and the People's Republic of Bulgaria.
-History
+
+### History
 
 The first France was the short-lived and small nation of the French Empire in Brittany and Normandy created by Troncat. The most popular French nation after this time was the French Republic in French Guyana.
 
