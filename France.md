@@ -9,8 +9,7 @@ Notable state/public companies and organizations originating from France include
 
 ### Nation Structures
 
-The Government is classified as a One-party Marxist state, in which the Communist Party has heavy control over the lives of the citizens. It has a high degree of cooperative state-control yet as well as an extremely progressive amount of rights. The people have full control over the economy and any productive enterprises. France experiences a good quality standard of living along with a high degree of rapid human development as well as steady growth in Purchasing Power Parity. The Official governmental language of France is French. However several regional minority languages have official recognition status, including; Dutch, German, Occitan/Catalan, and Lithuanian. The French Empire contains four autonomous constituencies; FSFSR, The People's Soviet Union of Netherlands, and the People's Republic of Bulgaria.
-
+The Government is classified as a One-party Marxist state, in which the Communist Party has heavy control over the lives of the citizens. It has a high degree of cooperative state-control yet as well as an extremely progressive amount of rights. The people have full control over the economy and any productive enterprises. France experiences a good quality standard of living along with a high degree of rapid human development as well as steady growth in Purchasing Power Parity. The Official governmental language of France is French. However several regional minority languages have official recognition status, including; Dutch, German, Occitan/Catalan, and Lithuanian. The French Union of Soviet Republics contains: the French Soviet Federative Socialist Republic, the Ukrainian Soviet Socialist Republic, the English Soviet Socialist Republic, and the Bulgarian Soviet Socialist Republic.
 ### History
 
 The first France was the short-lived and small nation of the French Empire in Brittany and Normandy created by Troncat. The most popular French nation after this time was the French Republic in French Guyana.
@@ -25,15 +24,15 @@ On March 7, 2021, The Royal court decided to abolish the monarchy, and the kingd
 *     Nation Name: French Union of Soviet Republics
 *     Capital: Paris
 *     Motto: Justice, Ordre, Fraternité
-*     Religion: State Atheism (Catholicism, Lutheran minority)
+*     Religion: State Atheism (Enforced Secularism) (Fishin, Catholicism, Lutheran minority)
 *     Denonyms: French (Regionally: Poles, Italians, Dutch...)
 *     Official Languages: English, French, (Regionally: Dutch, Italian, Polish, Russian, Bulgarian, Catalan, Spanish)
-*     Anthem: Workers of the world, unite!
+*     Anthem: Workers of the World, Unite!
 *     Leader: Marshal Pumfee
 *     General Secretary: phottooo
 *     Prime Minister: Onag
 *     Towns: 9
 *     Largest City: Paris
-*     Political System: One-party Marxist state
+*     Political System: One-party Marxist-Leninist state
 *     Economic System: Heavy influence on state-run business, 100% employment and management by the local and national government.
 *     Alliances: Melons (economic)
