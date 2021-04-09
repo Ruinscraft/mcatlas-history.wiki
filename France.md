@@ -1,6 +1,6 @@
 # The French People's Soviet Republic
 
-France, officially The **French People's Soviet Republic** (République Soviétique Populaire Française) is a large nation originally started by [Pumfee](Pumfee) de [Progetovich](Progetovič) and Ender_Dude1 on September 8, 2020; centralized from the city of Paris. It is in the top 10 largest nations on the nation list, usually from 6th to 4th on the list. The Leader of the French People's Soviet Republic is Catboy Pumfee. The position for the current Prime Minister of the French People's Federal Parliament is unoccupied. France was by many is considered 'occupied' under the Soviets and considered 'liberated' by others.
+France, officially The **French Union of Soviet Republics** (Union Française des Républiques Soviétiques) is a large nation originally started by [Pumfee](Pumfee) de [Progetovich](Progetovič) and Ender_Dude1 on September 8, 2020; centralized from the city of Paris. It is in the top 10 largest nations on the nation list, usually from 6th to 4th on the list. The Leader of the French People's Soviet Republic is Catboy Pumfee. The position for the current Prime Minister of the French People's Federal Parliament is unoccupied. France was by many is considered 'occupied' under the Soviets and considered 'liberated' by others.
 
 Pumfee is the Marshal of France; Onag is Prime Minister, and phottooo as the General-Secretary.
 Further Information
@@ -13,25 +13,25 @@ History
 
 The first France was the short-lived and small nation of the French Empire in Brittany and Normandy created by Troncat. The most popular French nation after this time was the French Republic in French Guyana.
 
-As stated, France and Paris were created by Pumfee and EnderDude1 from September 7th-8th, 2020. Rapid development and growth came to fruition throughout. Early on, France's first conflict was against the cringeful self-declared pope and his posse. After that, not much happened besides development. In late November, tensions between France, Eurasia, and the Soviet Union were arising. Then a short conflict between the Eurasia Coalition (Originally, Eurasia, Romania, and France) and the USSR (the Soviet Union and the Caucasian SSR). However soon the decision became very regrettable and France pulled out declaring it to be universally neutral and forever now peaceful. The French Empire was then currently peaceful and prosperous and is open to trade with any nation. Later on, the monarchy was abolished and the FSSR was established. France went under rapid industrialization, economic growth, and population growth after the foundation of the FSSR. The land of France would always remain "internally peaceful and the French Communist Party obligates itself to keep the citizens of France, Caucasia, and the whole Soviet Union happy," safe, and at peace. Later on, at some point, France officially integrated into the Union of Soviet Socialist Republics as the French Soviet Federative Socialist Republic. However, only the Regions of Belgium, Île-de-France (Greater Paris), and Greater-Catalonia remained in the French-SFSR. France continued to rapidly grow in economic and influencial power. Political conflict later arose in the stagnating, and later, declining Soviet Union, France could no longer retain peace with rising threats. And on February 25th, the French SFSR was booted out of the Soviet Union. On February 27th, Pumfee's Birthday, the National Assembly was Dismissed by the Marshal of France, Pumfee, declaring the abolishment of the French Soviet Socialist Republic, and Pumfee's Final Order and Restoration of Imperial France, including Alsace-Lorraine.
+As stated, France and Paris were created by Pumfee and EnderDude1 from September 7th-8th, 2020. Rapid development and growth came to fruition throughout. Early on, France's first conflict was against the cringeful self-declared pope and his posse. After that, not much happened besides development. In late November, tensions between France, Eurasia, and the Soviet Union were arising. Then a short conflict between the Eurasia Coalition (Originally, Eurasia, Romania, and France) and the USSR (the Soviet Union and the Caucasian SSR). However soon the decision became very regrettable and France pulled out declaring it to be universally neutral and forever now peaceful. The French Empire was then currently peaceful and prosperous and is open to trade with any nation. Later on, the monarchy was abolished and the FSSR was established. France went under rapid industrialization, economic growth, and population growth after the foundation of the FSSR. The land of France would always remain "internally peaceful and the French Communist Party obligates itself to keep the citizens of France, Caucasia, and the whole Soviet Union happy," safe, and at peace. Later on, at some point, France officially integrated into the Union of Soviet Socialist Republics as the French Soviet Federative Socialist Republic. However, only the Regions of Belgium, Île-de-France (Greater Paris), and Greater-Catalonia remained in the French-SFSR. France continued to rapidly grow in economic and influential power. Political conflict later arose in the stagnating, and later, declining Soviet Union, France could no longer retain peace with rising threats. And on February 25th, the French SFSR was booted out of the Soviet Union. On February 27th, Pumfee's Birthday, the National Assembly was Dismissed by the Marshal of France, Pumfee, declaring the abolishment of the French Soviet Socialist Republic, and Pumfee's Final Order and Restoration of Imperial France, including Alsace-Lorraine; which lead to the ultimate decline of France and unpopular support, quickly leading to a Soviet restoration in all former Republics and Kingdoms of France and the USSR within the French Empire, in favor of the people, restoring and committing to a continuation of the Soviet Union.
 
 The French Empire is currently in conflict with the German Empire
 On March 7, 2021, The Royal court decided to abolish the monarchy, and the kingdom, to establish the French People's Soviet Republic, under a one-party Marxist state, Religion is banned, and all royal land deemed "unnecessary", (aka forests, farms, etc.) would be seized and made government property.
 
 ***
 
-*     Nation Name: French People's Soviet Republic
+*     Nation Name: French Union of Soviet Republics
 *     Capital: Paris
 *     Motto: Justice, Ordre, Fraternité
 *     Religion: State Atheism (Catholicism, Lutheran minority)
 *     Denonyms: French (Regionally: Poles, Italians, Dutch...)
 *     Official Languages: English, French, (Regionally: Dutch, Italian, Polish, Russian, Bulgarian, Catalan, Spanish)
 *     Anthem: Workers of the world, unite!
-*     Leader: Pumfee
+*     Leader: Marshal Pumfee
 *     General Secretary: phottooo
 *     Prime Minister: Onag
-*     Towns: 10
+*     Towns: 9
 *     Largest City: Paris
 *     Political System: One-party Marxist state
-*     Economic System: Heavy influence on state run business, 100% employment by the government
+*     Economic System: Heavy influence on state-run business, 100% employment and management by the local and national government.
 *     Alliances: Melons (economic)
