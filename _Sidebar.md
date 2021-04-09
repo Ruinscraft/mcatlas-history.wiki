@@ -187,7 +187,7 @@
  * [Museum of Classic Movie Monsters](Museum-of-Classic-Movie-Monsters)
  * [Hausa House Discotheque](Hausa-House-Discotheque)
  * [The Great Korean Clock](The-Great-Korean-Clock)
- * [The Ink Server Museum](The-Ink-Server-Museum)
+ * [The Ink Server Museum](Ink)
  * [The Cave of The Lost](The-Cave-of-The-Lost)
  * [Inverted Alcatraz](Inverted-Alcatraz)
  * [Jedi Temple](Jedi-Temple)
