@@ -1,11 +1,11 @@
 # The French Union of Soviet Republics
 
-France, officially The **French Union of Soviet Republics** (Union Française des Républiques Soviétiques) was a large nation originally started by [Pumfee](Pumfee) de [Progetovich](Progetovič) and Ender_Dude1 on September 8, 2020; centralized from the city of Paris. It is in the top 10 largest nations on the nation list, usually from 6th to 4th on the list. The Leader of the French is the Catboy [Pumfee](Pumfee). The current Prime Minister of the government (the Supreme Soviet and the Executive Ministries), is [onag](onag). France was by many is considered 'occupied' under the Soviets and considered 'liberated' by others. The same resentment applies to the French Empire before as well.
+France, officially The **French Union of Soviet Republics** (Union Française des Républiques Soviétiques) was a large nation originally started by [Pumfee](Pumfee) de [Progetovich](Progetovič) and Ender_Dude1 on September 8, 2020; centralized from the city of Paris. It was in the top 10 largest nations on the nation list, usually from 6th to 4th on the list. The Leader of the French is the Catboy [Pumfee](Pumfee). The Prime Minister of the government (the Supreme Soviet and the Executive Ministries), was [onag](onag). France was by many was considered 'occupied' under the Soviets and considered 'liberated' by others. The same resentment applies to the French Empire before as well.
 
 Pumfee was the Marshal of Soviet France; Onag was Prime Minister of Soviet France, and phottooo was the General-Secretary of the French Communist Party.
 Further Information
 
-Notable state/public companies and organizations originating from France include Femboy-Hooters and Devos Lemmens, both of which are state-owned enterprises. Independent France was at its peak as the 3rd largest nation in MCAtlas and had over 140 people. Most mayors/governors are granted party representative status as part of the Soviet of Nationalities. The Communist Party was made up of 100% of the former Royal Court
+Notable state/public companies and organizations originated from France included Femboy-Hooters and Devos Lemmens, both of which are state-owned enterprises. Independent France was at its peak as the 3rd largest nation in MCAtlas and had over 140 people. Most mayors/governors were granted party representative status as part of the Soviet of Nationalities. The Communist Party was made up of 100% of the former Royal Court
 
 ### Nation Structures
 
