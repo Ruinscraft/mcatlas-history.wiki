@@ -23,7 +23,7 @@ Late in the night on March 6th, 2021, the Soviet Union fell, bringing many new r
 
 The German Empire was enemies with the French Empire, but the French Empire will not fight the Germans, which disappoints many living in the German Empire.
 
-On the 9th of April, 2021, France decided to merge with the German Empire, most former French now reside in Germany, with former leader Pumfee, as the Marshal, and General Secretary Phottooo as the Pope. On the same day, Slavia, the competing meganation, also capitulated and merged with The German Empire, thus unifying the entire continent under one national banner for the first time ever. 
+On the 9th of April, 2021, France decided to merge with the German Empire, most former French now reside in Germany, with former leader Pumfee, as the Marshal, and General Secretary Phottooo as the Pope. On the same day, Slavia, the competing meganation, also capitulated and merged with The German Empire. 
 
 Fuhrer - moust4che2
 
