@@ -18,7 +18,7 @@ As stated, France and Paris were created by Pumfee and EnderDude1 from September
 
 On March 7, 2021, The Royal court decided to abolish the monarchy, and the kingdom, to establish the French People's Soviet Republic, under a one-party Marxist state, Religion was banned, and all royal land deemed "unnecessary", (aka forests, farms, etc.) would be seized and made government property.
 
-On the 10th of March, 2021, Marshal Pumfee, and General Secretary phottooo agreed to disband the French People's Soviet Republic, and merge with the German Empire; marking the end of democracy in MCATLAS, and the last descendant to the Soviet Union falling aswell.
+On the 9th of April, 2021, Marshal Pumfee, and General Secretary phottooo agreed to disband the French People's Soviet Republic, and merge with the German Empire; marking the end of democracy in MCATLAS, and the last descendant to the Soviet Union falling aswell.
 
 Pumfee is now the Marshal of France, and phottooo is now the Pope of the German Empire.
 ***
