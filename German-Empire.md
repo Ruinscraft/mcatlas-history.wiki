@@ -28,4 +28,4 @@ On the 10th of March, 2021, France decided to merge with the German Empire, most
 
 # STATE RELIGION
 
-The state religion is Roman Catholicism, it is enforced by the state; Protestantism is banned decreed by the pope, so is Atheism; the goal is to destroy atheism and Protestantism, and spread Catholic Fascism
+The state religion is Roman Catholicism, it is enforced by the state; Protestantism is banned, so is Atheism; the goal is to destroy atheism and Protestantism, and spread Catholic Fascism.
