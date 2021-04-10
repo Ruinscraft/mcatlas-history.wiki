@@ -21,12 +21,12 @@ The screenshot was taken by 19zb spying on the German Empire for United America.
 
 Late in the night on March 6th, 2021, the Soviet Union fell, bringing many new residents to Greater Bavaria. Crowblers has changed the nation name to German Empire as he continues to make a plan for how to get the rest of the Soviet towns.
 
-The German Empire was enemies with the French Empire, but the French Empire will not fight the Germans, which disappoints many living in the German Empire.
+The German Empire was enemies of the French Empire, but the French Empire will not fight the Germans, which disappoints many living in the German Empire.
 
 ## THE RETURN OF MOUST'S GROSSDEUTSCHESKAISERREICH
 On April 5th, Moust4che2 returned once again to his lands in Lower Saxony and proclaimed the German Empire once again.
 
-On the 9th of April, 2021, France decided to merge with the German Empire, most former French now reside in Germany, with former leader Marshal Pumfee, as the Marshal, and General Secretary Phottooo as the Pope. On the same day, Slavia, the competing European meganation, also capitulated and merged with The German Empire. 
+On the 9th of April, 2021, France decided to merge with the German Empire, most former French stateman currently reside in the German Empire, with the former leader of Soviet-France, the [Marshal of France Pumfee](Pumfee), and General Secretary Phottooo now within. On the same day, Slavia, the competing European meganation led by Tkalash, also declared capitulation and merges with The German Empire. 
 
 Fuhrer - moust4che2, Kaiser von Deutsches Kaiserreich
 
