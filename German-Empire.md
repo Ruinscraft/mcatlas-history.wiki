@@ -23,27 +23,30 @@ Late in the night on March 6th, 2021, the Soviet Union fell, bringing many new r
 
 The German Empire was enemies with the French Empire, but the French Empire will not fight the Germans, which disappoints many living in the German Empire.
 
-On the 9th of April, 2021, France decided to merge with the German Empire, most former French now reside in Germany, with former leader Pumfee, as the Marshal, and General Secretary Phottooo as the Pope. On the same day, Slavia, the competing meganation, also capitulated and merged with The German Empire. 
+## THE RETURN OF MOUST'S GROSSDEUTSCHESKAISERREICH
+On April 5th, Moust4che2 returned once again to his lands in Lower Saxony and proclaimed the German Empire once again.
 
-Fuhrer - moust4che2
+On the 9th of April, 2021, France decided to merge with the German Empire, most former French now reside in Germany, with former leader Marshal Pumfee, as the Marshal, and General Secretary Phottooo as the Pope. On the same day, Slavia, the competing European meganation, also capitulated and merged with The German Empire. 
 
-Chancellor - Invenn
+Fuhrer - moust4che2, Kaiser von Deutsches Kaiserreich
 
-Chancellor - Tajeks
+Chancellor - Invenn, where is superiorob?
 
-Reichsfuhrer - Auchimonde
+Chancellor - Tajeks, the other chancellor?
 
-Reichsmarschall - Tkalash
+Reichsfuhrer - Auchimonde, big imam of the harpy
 
-Marschall - Pumfee
+Reichsmarschall - Tkalash, the bosnian
 
-Oberstgruppenfuhrer - sexaddict444
+Feldmarschall - Pumfee, le Maréchal de France (Marshal of France)
+
+Oberstgruppenfuhrer - sexaddict444, Addicted to Sex!
 
 Obergruppenfuhrer - Jeffster1235
 
 Oberfuhrer - Daffyhat
 
-Minister of Agriculture - not_perq
+Minister of Agriculture - not_perq, the Big Popeman of Fishin'
 
 Minister of Commerce - Zavid Life
 
@@ -51,4 +54,4 @@ Minister of Defense - SauronMesko
 
 # STATE RELIGION
 
-The state religion is Roman Catholicism in Europe and The Faith of The Harpy in Asia and The Middle East, it is enforced by the state; Protestantism is banned, so is Atheism; the goal is to destroy atheism and Protestantism, and spread Catholic Fascism. Judaism and Islamic sects are regulated but permitted in non-extremist forms. 
+The state religion is Roman Catholicism in Europe and The Faith of The Harpy in Asia and The Middle East! This is enforced by the state; Protestantism is VERY DISCOURAGED, BAADD PRUSSIANS!!, so is Atheism; the goal is to destroy atheism and Protestantism, and spread Catholic Fascism. Judaism and Islamic sects are regulated but permitted in non-extremist forms. 
