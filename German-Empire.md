@@ -22,3 +22,5 @@ The screenshot was taken by 19zb spying on the German Empire for United America.
 Late in the night on March 6th, 2021, the Soviet Union fell, bringing many new residents to Greater Bavaria. Crowblers has changed the nation name to German Empire as he continues to make a plan for how to get the rest of the Soviet towns.
 
 The German Empire is currently enemies with the French Empire, but the French Empire will not fight the Germans, which disappoints many living in the German Empire.
+
+On the 10th of March, 2021, France decided to merge with the German Empire, most former French now reside in Germany, with former leader Pumfee, as the Marshal, and General Secretary Phottooo as the Pope.
