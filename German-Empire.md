@@ -21,11 +21,34 @@ The screenshot was taken by 19zb spying on the German Empire for United America.
 
 Late in the night on March 6th, 2021, the Soviet Union fell, bringing many new residents to Greater Bavaria. Crowblers has changed the nation name to German Empire as he continues to make a plan for how to get the rest of the Soviet towns.
 
-The German Empire is currently enemies with the French Empire, but the French Empire will not fight the Germans, which disappoints many living in the German Empire.
+The German Empire was enemies with the French Empire, but the French Empire will not fight the Germans, which disappoints many living in the German Empire.
 
-On the 9th of April, 2021, France decided to merge with the German Empire, most former French now reside in Germany, with former leader Pumfee, as the Marshal, and General Secretary Phottooo as the Pope.
+On the 9th of April, 2021, France decided to merge with the German Empire, most former French now reside in Germany, with former leader Pumfee, as the Marshal, and General Secretary Phottooo as the Pope. On the same day, Slavia, the competing meganation, also capitulated and merged with The German Empire, thus unifying the entire continent under one national banner for the first time ever. 
 
+Fuhrer - moust4che2
+
+Chancellor - Invenn
+
+Chancellor - Tajeks
+
+Reichsfuhrer - Auchimonde
+
+Reichsmarschall - Tkalash
+
+Marschall - Pumfee
+
+Oberstgruppenfuhrer - sexaddict444
+
+Obergruppenfuhrer - Jeffster1235
+
+Oberfuhrer - Daffyhat
+
+Minister of Agriculture - not_perq
+
+Minister of Commerce - Zavid Life
+
+Minister of Defense - SauronMesko
 
 # STATE RELIGION
 
-The state religion is Roman Catholicism, it is enforced by the state; Protestantism is banned, so is Atheism; the goal is to destroy atheism and Protestantism, and spread Catholic Fascism.
+The state religion is Roman Catholicism in Europe and The Faith of The Harpy in Asia and The Middle East, it is enforced by the state; Protestantism is banned, so is Atheism; the goal is to destroy atheism and Protestantism, and spread Catholic Fascism. Judaism and Islamic sects are regulated but permitted in non-extremist forms. 
