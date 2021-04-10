@@ -16,17 +16,17 @@ The first France was the short-lived and small nation of the French Empire in Br
 
 As stated, France and Paris were created by Pumfee and EnderDude1 from September 7th-8th, 2020. Rapid development and growth came to fruition throughout. Early on, France's first conflict was against the cringeful self-declared pope and his posse. After that, not much happened besides development. In late November, tensions between France, Eurasia, and the Soviet Union were arising. Then a short conflict between the Eurasia Coalition (Originally, Eurasia, Romania, and France) and the USSR (the Soviet Union and the Caucasian SSR). However soon the decision became very regrettable and France pulled out declaring it to be universally neutral and forever now peaceful. The French Empire was then currently peaceful and prosperous and is open to trade with any nation. Later on, the monarchy was abolished and the FSSR was established. France went under rapid industrialization, economic growth, and population growth after the foundation of the FSSR. The land of France would always remain "internally peaceful and the French Communist Party obligates itself to keep the citizens of France, Caucasia, and the whole Soviet Union happy," safe, and at peace. Later on, at some point, France officially integrated into the Union of Soviet Socialist Republics as the French Soviet Federative Socialist Republic. However, only the Regions of Belgium, Île-de-France (Greater Paris), and Greater-Catalonia remained in the French-SFSR. France continued to rapidly grow in economic and influential power. Political conflict later arose in the stagnating, and later, declining Soviet Union, France could no longer retain peace with rising threats. And on February 25th, the French SFSR was booted out of the Soviet Union. On February 27th, Pumfee's Birthday, the National Assembly was Dismissed by the Marshal of France, Pumfee, declaring the abolishment of the French Soviet Socialist Republic, and Pumfee's Final Order and Restoration of Imperial France, including Alsace-Lorraine; which lead to the ultimate decline of France and unpopular support, quickly leading to a Soviet restoration in all former Republics and Kingdoms of France and the USSR within the French Empire, in favor of the people, restoring and committing to a continuation of the Soviet Union.
 
-On March 7, 2021, The Royal court decided to abolish the monarchy, and the kingdom, to establish the French People's Soviet Republic, under a one-party Marxist state, Religion was banned, and all royal land deemed "unnecessary", (aka forests, farms, etc.) would be seized and made government property.
+On March 7, 2021, The Royal court decided to abolish the short-lived monarchy, and the kingdom, to establish the French Union of Soviet Republics, under a one-party Marxist state, Religion was banned, and all royal land deemed "unnecessary", (aka forests, farms, etc.) would be seized and made government property.
 
-On the 9th of April, 2021, Marshal Pumfee, and General Secretary phottooo agreed to disband the French People's Soviet Republic, and merge with the German Empire; marking the end of democracy in MCATLAS, and the last descendant to the Soviet Union falling aswell.
+On the 9th of April, 2021, Marshal Pumfee, his military leadership, and General Secretary phottooo agreed to disband the French Union of Soviet Republics, and the military leadership entered with the German Empire; marking the end of democracy in MCATLAS, and the last descendant to the Soviet Union falling as well.
 
-Pumfee is now the Marshal of France, and phottooo is now the Pope of the German Empire.
+Pumfee is now the Marshal of France; and phottooo is now pretending to be the Pope of the German Empire?
 ***
 
 *     Nation Name: French Union of Soviet Republics
 *     Capital: Paris
 *     Motto: Justice, Ordre, Fraternité
-*     Religion: State Atheism (Enforced Secularism) (Fishin, Catholicism, Anglican minority)
+*     Religion: Fishin, Catholicism, Anglican minority
 *     Denonyms: French (Regionally: Poles, Italians, Dutch...)
 *     Official Languages: English, French, (Regionally: Dutch, Italian, Polish, Russian, Bulgarian, Catalan, Spanish)
 *     Anthem: Workers of the World, Unite!
