@@ -10,8 +10,8 @@ It collapsed on February 20th, 2020. A day before the collapse, moust4che2 gave 
 On March 25, 2020, [Prussia](Prussia) (owned by Naltz113) reformed the German Empire attempting to restore it to its former glory. At its peak on April 9th, 2020 there were 124 residents and 17 towns in the empire. It fell after [Naltz113](Naltz113) left the server.
 
 
-### **The Final Order** (May 14th, 2020 - May 14th 2020)
-The Final German Empire - eventually renamed "Imperium of the Boys" - was created by Boo_Mac and the rest of the Rome Raiders soon after the fall of the second empire. It quickly rose from Land status to Imperium status, shortly boasting over 150 members. Eventually, with the banning of [superiorob](superiorob), the group started to die down. This nation lasted about 4 minutes.
+### **The Thid Empire** (May 14th, 2020 - May 14th 2020)
+The Third German Empire - eventually renamed "Imperium of the Boys" - was created by Boo_Mac and the rest of the Rome Raiders soon after the fall of the second empire. It quickly rose from Land status to Imperium status, shortly boasting over 150 members. Eventually, with the banning of [superiorob](superiorob), the group started to die down. This nation lasted about 4 minutes.
 
 The screenshot was taken by 19zb spying on the German Empire for United America.
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/xLR13V0/spy.png" alt="spy" border="0"></a>
@@ -19,39 +19,7 @@ The screenshot was taken by 19zb spying on the German Empire for United America.
 ### **Greater Bavaria** 
 [Crowblers](Crowblers) created Bavaria in the land of Germany, lead by the town of Ingolstadt. Bavaria quickly rose to Imperial status with 130+ residents making it the second largest nation on MCAtlas. Crowblers plans to build up Germany and settle all of it just like it was during moust4che2's rule over Europe. When the nation was created many towns were created in Germany within 2 weeks of the nation being created. One of the main few goals of Bavaria was to destroy the nation of France and to create a new empire that will dominate Europe for the coming months.
 
-Late in the night on March 6th, 2021, the Soviet Union fell, bringing many new residents to Greater Bavaria. Crowblers has changed the nation name to German Empire as he continues to make a plan for how to get the rest of the Soviet towns.
+Late in the night on March 6th, 2021, the Soviet Union fell, bringing many new residents to Greater Bavaria. Crowblers has changed the nation name to German Empire. Later on, they would merge into the newly formed Caliphate made by eightvolt, and would rise to the second power in the world. When multiple Co-Kings took the nation over, with the last being Auchimonde, the nation died out, and was finally disbanded on April 7th, 2021.
 
-The German Empire was enemies of the French Empire, but the French Empire will not fight the Germans, which disappoints many living in the German Empire.
-
-## THE RETURN OF MOUST'S GROSSDEUTSCHESKAISERREICH
-On April 5th, Moust4che2 returned once again to his lands in Lower Saxony and proclaimed the German Empire once again.
-
-On the 9th of April, 2021, France decided to merge with the German Empire, most former French stateman currently reside in the German Empire, with the former leader of Soviet-France, the [Marshal of France Pumfee](Pumfee), and General Secretary Phottooo now within. On the same day, Slavia, the competing European meganation led by Tkalash, also declared capitulation and merges with The German Empire. 
-
-Fuhrer - moust4che2, Kaiser von Deutsches Kaiserreich
-
-Chancellor - Invenn, where is superiorob?
-
-Chancellor - Tajeks, the other chancellor?
-
-Reichsfuhrer - Auchimonde, big imam of the harpy
-
-Reichsmarschall - Tkalash, the bosnian
-
-Feldmarschall - Pumfee, le Maréchal de France (Marshal of France)
-
-Oberstgruppenfuhrer - sexaddict444, Addicted to Sex!
-
-Obergruppenfuhrer - Jeffster1235
-
-Oberfuhrer - Daffyhat
-
-Minister of Agriculture - not_perq, the Big Popeman of Fishin'
-
-Minister of Commerce - Zavid Life
-
-Minister of Defense - SauronMesko
-
-# STATE RELIGION
-
-The state religion is Roman Catholicism in Europe and The Faith of The Harpy in Asia and The Middle East! This is enforced by the state; Protestantism is VERY DISCOURAGED, BAADD PRUSSIANS!!, so is Atheism; the goal is to destroy atheism and Protestantism, and spread Catholic Fascism. Judaism and Islamic sects are regulated but permitted in non-extremist forms. 
+## **The Fourth German Empire**
+[moust4che2](moust4che2), [superiorob](superiorob) and [Tajeks](Tajeks) on April 5th, 2021 would reboot the original German Empire, and in 5 days the German Empire would merge with France, owned by [Pumfee](Pumfee), the remnants of Sumeria, owned by [Auchimonde](Auchimonde), and the second largest nation at the time, Slavia, owned by [Tkalash](Tkalash). Currently the nation is fluctuating between the second largest and the first largest in the world, being extremely close to Pan Asia, which the Germans broke the 4 month #1 streak they had. [moust4che2](moust4che2) is the current Kaiser, and [superiorob](superiorob) is the Chancellor, and [Tajeks](Tajeks) is the Vice-Chancellor.
