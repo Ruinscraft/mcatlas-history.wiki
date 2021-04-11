@@ -1,0 +1,1 @@
+Created on March 28, 2021 by [superiorob](superiorob), the town of Nuremberg is one of the more promising MCAtlas towns, with multiple buildings in progress / completed, and 24 members. 
