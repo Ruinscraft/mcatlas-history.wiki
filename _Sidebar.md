@@ -25,6 +25,7 @@
  * [Guyane Francaise](Guyane-Francaise)
  * [Ink](Ink)
  * [Jakarta](Jakarta)
+ * [Krasnodar](Krasnodar)
  * [Kristiania](Kristiania)
  * [Kyiv](Kyiv)
  * [Lechograd](Lechograd)
