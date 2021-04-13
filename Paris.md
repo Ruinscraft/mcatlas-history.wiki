@@ -4,6 +4,8 @@ Paris is a world-class imperial city created by Ender-Dude at the request of Pum
 
 Currently, Paris is one of the wealthiest cities on MCAtlas and overall is the second-largest city on MCAtlas. Near-future projects include; the Eiffel Tower, the Louvre, and l'Arc de Triomphe, as well as many new factories.
 
+![](https://cdn.discordapp.com/attachments/829756383603195945/831549403130101780/Screen_Shot_2021-04-13_at_11.10.28_AM.png)
+
 ***
 ## History
 Paris was a major city of the Soviet Union before breaking off.
