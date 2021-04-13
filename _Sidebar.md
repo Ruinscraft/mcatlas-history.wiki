@@ -158,6 +158,7 @@
  * [Smilogone](Smilogone)
  * [SoneHaNashim](SoneHaNashim)
  * [Soverhs](soverhs)
+ * [SpectreLegion](SpectreLegion)
  * [SpektrSoyuz](SpektrSoyuz)
  * [SpleenBeaned](SpleenBeaned)
  * [superiorob](superiorob)
