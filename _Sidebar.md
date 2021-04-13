@@ -65,6 +65,7 @@
  * [Yagoua](Yagoua)
  * [Yisrael](Yisrael)
 ### Nations
+ * [Africa](Africa)
  * [Aotearoa](Aotearoa)
  * [Alaska](Alaska)
  * [A.S.A](A.S.A)
