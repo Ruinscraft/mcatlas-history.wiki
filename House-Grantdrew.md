@@ -1,0 +1,1 @@
+House Grantdrew is comprised of the followers and devotees to the player Grantdrew, who seek to uphold the values and behaviors admins would appreciate, creating a friendlier and more collaborative playerbase and environment, and loving Japanese "anime"
