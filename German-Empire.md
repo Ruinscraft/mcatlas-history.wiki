@@ -10,7 +10,7 @@ It collapsed on February 20th, 2020. A day before the collapse, moust4che2 gave 
 On March 25, 2020, [Prussia](Prussia) (owned by Naltz113) reformed the German Empire attempting to restore it to its former glory. At its peak on April 9th, 2020 there were 124 residents and 17 towns in the empire. It fell after [Naltz113](Naltz113) left the server.
 
 
-### **The Thid Empire** (May 14th, 2020 - May 14th 2020)
+### **The Third Empire** (May 14th, 2020 - May 14th 2020)
 The Third German Empire - eventually renamed "Imperium of the Boys" - was created by Boo_Mac and the rest of the Rome Raiders soon after the fall of the second empire. It quickly rose from Land status to Imperium status, shortly boasting over 150 members. Eventually, with the banning of [superiorob](superiorob), the group started to die down. This nation lasted about 4 minutes.
 
 The screenshot was taken by 19zb spying on the German Empire for United America.
