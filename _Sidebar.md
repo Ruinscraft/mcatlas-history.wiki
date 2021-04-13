@@ -199,9 +199,15 @@
  * [Dharma Initiative Stations](Dharma-Initiative-Stations)
  * [The Great Pyramid of Meereen](The-Great-Pyramid-of-Meereen)
  * [The Temple of The Harpy](The-Temple-of-The-Harpy)
-### Dynasties and Families
+### Dynasties, Houses, and Families
  * [Von Bohema](Von-Bohema)
  * [Progetovič](Progetovič)
+ * [House Perq](House-Perq)
+ * [House moust4che](House-moust4che)
+ * [House Auchimonde](House-Auchimonde)
+ * [House Crowblers](House-Crowblers)
+ * [House Grantdrew](House-Grantdrew)
+ * [House Tkalash](House-Tkalash)
 ### Religions and Cults
  * [The Faith of The Harpy](The-Faith-of-The-Harpy)
  * [fishin'](fishin')
