@@ -1,0 +1,1 @@
+House Crowblers is comprised of the followers and devotees to the player Crowblers, where they understand the importance of adaptability, server politics, nomadic spree building, and not getting overly-emotionally invested in one's builds.
