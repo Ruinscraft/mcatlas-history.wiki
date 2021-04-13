@@ -14,4 +14,4 @@ Paris was a major city of the Soviet Union before breaking off.
 
 ### Quotes from players
 
-> Paris is by far the nicest looking town in MCAtlas -onag
+
