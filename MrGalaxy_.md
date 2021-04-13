@@ -7,4 +7,5 @@ MrGalaxy_  former leader of Egypt and Cairo was banned permanently due to floor 
 9/8/2019 (MrGalaxy_ , ShadyIsHere, ysayace, and someone else are in the picture)
 
 The Wright Nutters crossed the Atlantic
+
 Start: Puerto Rico and End: Coast of Africa (flying machine)
