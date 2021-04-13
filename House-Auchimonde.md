@@ -1,0 +1,1 @@
+House Auchimonde is comprised of the followers and devotees to the player Auchimonde, where realize the value in town beautification, have an appreciation for server history and the ruins in ruinscraft, recognize the benefits of a benevolent autocracy and diplomacy, and uphold the values of honor, good character, and charity.
