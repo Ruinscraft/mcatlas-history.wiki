@@ -223,13 +223,8 @@
  * [fishin'](fishin')
  * [treeism](treeism)
  * [Pufferfishism](Pufferfishism)
- * [Islam](https://en.wikipedia.org/wiki/Islam)
- * [Christianity](https://en.wikipedia.org/wiki/Christianity)
- * [Judaism](https://en.wikipedia.org/wiki/Judaism)
  * [Melonism](Melonism)
  * [Pumpkinism](Pumpkinism)
- * [La Madonna](https://en.wikipedia.org/wiki/Mary,_mother_of_Jesus)
- * [Le Voodoo](https://en.wikipedia.org/wiki/Voodoo)
  * [Pepeism](Pepeism)
 ### Companies
  * [Dipshits United](Dipshits-United)
