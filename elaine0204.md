@@ -1,0 +1,1 @@
+elaine0204 lives in the town Colombia
