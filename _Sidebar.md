@@ -183,7 +183,7 @@
  * [The Great Rome Raid](The-Great-Rome-Raid)
  * [August 2, 2020](August-2,-2020)
  * [Dogban](Dogban)
- * [The MCAtlas Democratic Experiment](The-MCAtlas-Democratic-Experiment]
+ * [The Democratic Experiment](The-Democratic-Experiment)
  * [2020 election name change](2020-election-name-change)
  * [Eurasia Soviet War](Eurasia-Soviet-War)
  * [The Great Staff Loss of 2021](The-Great-Staff-Loss-of-2021)
