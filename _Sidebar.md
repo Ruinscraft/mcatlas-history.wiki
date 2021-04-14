@@ -211,6 +211,7 @@
  * [House Grantdrew](House-Grantdrew)
  * [House Tkalash](House-Tkalash)
 ### Religions and Cults
+ * [Church of The Rose](Church-of-The-Rose)
  * [The Faith of The Harpy](The-Faith-of-The-Harpy)
  * [fishin'](fishin')
  * [treeism](treeism)
