@@ -186,6 +186,7 @@
  * [2020 election name change](2020-election-name-change)
  * [Eurasia Soviet War](Eurasia-Soviet-War)
  * [The Great Staff Loss of 2021](The-Great-Staff-Loss-of-2021)
+ * [The Revived German Empire European Conquest](The-Revived-German-Empire-European-Conquest)
 ### Buildings
  * [E-Bruh](E-Bruh)
  * [Abuja City Gate](Abuja-City-Gate)
@@ -221,8 +222,8 @@
  * [Judaism](https://en.wikipedia.org/wiki/Judaism)
  * [Melonism](Melonism)
  * [Pumpkinism](Pumpkinism)
- * [La Madonna](La-Madonna)
- * [Le Voodoo](Le-Voodoo)
+ * [La Madonna](https://en.wikipedia.org/wiki/Mary,_mother_of_Jesus)
+ * [Le Voodoo](https://en.wikipedia.org/wiki/Voodoo)
  * [Pepeism](Pepeism)
 ### Companies
  * [Dipshits United](Dipshits-United)
