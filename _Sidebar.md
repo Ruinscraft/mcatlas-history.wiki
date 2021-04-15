@@ -217,6 +217,7 @@
  * [House Crowblers](House-Crowblers)
  * [House Grantdrew](House-Grantdrew)
  * [House Tkalash](House-Tkalash)
+ * [House Elaine](House-Elaine)
 ### Religions and Cults
  * [Church of The Rose](Church-of-The-Rose)
  * [The Faith of The Harpy](The-Faith-of-The-Harpy)
