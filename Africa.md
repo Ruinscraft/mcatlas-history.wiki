@@ -6,6 +6,6 @@ The ranks of players were being discussed even before the merge. The general ide
 
 ### Mughal Dispute
 About a week before the merge Los Congos had claim lined to the southern tip of India. At the time there weren't any towns in this area, however, it was quickly realized that Mughal had an issue with the colony. After a complicated array of events, the argument quickly became heated, neither side wanting to back down. Mughal would settle with nothing less than no colony at all and, Los Congos having spent about 7000 gold on the colony refused to remove it. Several negotiation attempts were held by Benjiii1 and whitetiger131 later on but nothing was ever settled. Mughal eventually left the server for stoneskies but grudges were kept from both sides.
-https://media.discordapp.net/attachments/563933100447498241/784837967377858560/Screen_Shot_2020-05-17_at_7.png?width=599&height=476
+![](https://media.discordapp.net/attachments/563933100447498241/784837967377858560/Screen_Shot_2020-05-17_at_7.png?width=599&height=476)
 
 
