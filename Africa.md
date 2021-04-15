@@ -1,0 +1,5 @@
+### Founding
+Africa was made when PontusLH's nation New Africa in Los Congos, and JamessV's North Africa in Tatooine merged. New Africa was the remnants of the older nation South Africa. The merge plugin was removed by then so on May 20th, North Africa was deleted and all the towns were told to join Africa. Tatooine and Morocco quickly joined, Casablanca was inactive so never joined Africa and DesrtSprings joined Atlantic a few days after however returned to Africa. The capital was chosen to be in Los Congos as it was in a very central location, however, the spawn of Los Congos had to be moved about 100 blocks to reach Morocco.
+
+### Early Africa
+The ranks of players were being discussed even before the merge. The general idea was that North Africa and New Africa would have an equal say in the government, how this was to be was being debated. Unfortunately, all old senate logs were later deleted so it is not entirely certain what happened during this time however we can get a general idea of what was happening. (WIP)
