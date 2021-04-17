@@ -13,5 +13,3 @@ Terra Australis is the biggest nation in Australia. Founded on the 16 of Decembe
 * Van_Diemens_Land
 
 The capital is Yulara, And the biggest town on it is Cairn. The founder of the nation was Nein99, Later WafflesFromMeme_ got the leadership, and some time later, r0xANDt0l got coKing, that helped the nation to grow again. The nation discord is [This](https://discord.gg/5u5qWxk)
-
-[Clue](Clue)
