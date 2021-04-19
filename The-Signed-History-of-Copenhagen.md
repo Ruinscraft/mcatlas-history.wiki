@@ -120,7 +120,7 @@ Copenhagen has joined the New Atlantica Pact as they seem like a peaceful nation
 >The Museum has been expanded to include a part about Copenhagen's relations with other towns
 
 >3RD EURO ERA
----------------
+_---------------_
 >November 23rd,
 
 >Today is an important day. We finally removed the wall separatin CPH and Berlin. This is an important step towards peace and securing the future of all of europe. This is something that will be remembere and also written in the greek newspaper, Hellenic Times.
@@ -221,7 +221,7 @@ December 15th,
 >Not much has happened during January. We merged with SPQR and Doggo left. I am also writing a book about Copenhagens history. the USA became larger than germany. 
 
 >AGE OF LITTERATURE
---------------- 
+_---------------_
 >Febuary  21st, 
 
 >I have publised many books! This town is no longer about power, but leaving an impact on this server. Since Schwyz died i have started thinking this town will do the same eventually. But Germany had its last nail in the coffin placed so thats great. The town is now down to 3 citizens , which is sad but we've been worse off before 
@@ -242,7 +242,7 @@ December 15th,
 >We only have 2 citizens left now. Copenhagen might finally be dying out. BUT I AM NOT GOING TO LET THAT HAPPEN!
 
 >RENAISSANCE 
---------------- 
+_---------------
 >May 2nd, 
 
 >I have returned from inactivity due to Copenhagen being days away from dying. though as soon as i rejoined, i was invited to both Eurasia and the German Empire It may not be the same on, but i dont have good history with nations called "German Empire", so i joined Eurasia. 
@@ -255,13 +255,13 @@ August 14th,
 >I was over visiting Ink and saw my own grave there. It was strange. It felt weird to stand there, but when it comes to my influence on this server i might as well be dead. Who knows, maybe this will be the last i ever write here. If it is, i hope more than anythin else that one day when Copenhagen is gone, someone will build a town between its ruins. That the town will be preserved. If that happens to be you standin here with a new town over the remains of a once great city. Please, let the old buildings stay. Expand the museum. Expirienc things. Continue our history. Do it. In the spirit of Copenhagen. I will gladly answer any questions. 'Cause this town means a lot to me. 
 
 >September 9th, 2020 
---------------- 
+_---------------_
 
 >Guess who's back Cue the piano A small message on the Ink discord saying "I have decided to continue writing the 2nd part of CPH's history" became the foundation for my sudden return to MCAtlas. Upon coming back literally everything is different. but well, Vienna and cyrenaica are still here. 
 
 >Copenhagen is in the Soviet Union for some reason, but its not like that matters. Over the next month, i released 3 books about Copenhagens history and have finally have returned for good. But MCAtlas is not the same that it used to be. There is the End now, Schwyz is gone and the ancient Berlin is completely gone. But Copenhagen still stands. After mijo6000 helped me get back on track, Copenhagen is active again. 
 
 >This, is the AGE OF RETURN 
---------------- 
+_---------------_
 
 >For the next many months, CPH was on standby. I was a lot more active than earlier, but i just waited for something to
