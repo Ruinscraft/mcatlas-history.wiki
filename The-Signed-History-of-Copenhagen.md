@@ -1,4 +1,5 @@
 >July 6th, 2019
+
 >Akselholmsted was about to join the ruinscraft plots as always. but he noticed a new server had appeared, "McAtlas". 
 
 >He joined and spawned in northern canada, near modern day Labrador after going south to get some wood a long adventure 'cross the atlantic started.
@@ -8,6 +9,7 @@
 >In the chat, Casualgamer487 asked if anyone wanted to help making denmark. Though as soon as he arrived he was killed by a spider, dropping EXACTLY 100 gold. soon after Copenhagen was founded and an hour after it had 4 residents. Aksel now started buildin rundetårn
 
 >July 7th, 2019
+
 Wait, where is Casual? Oh damn, he went down and founded his own town, koge. Well at the same day Esbjerg was founded. Also S0meth1ng asked CPH to join the HRE, so we did.
 
 >THE HRE ERA
@@ -119,7 +121,7 @@ Copenhagen has joined the New Atlantica Pact as they seem like a peaceful nation
 
 >3RD EURO ERA
 ---------------
-November 23rd,
+>November 23rd,
 
 >Today is an important day. We finally removed the wall separatin CPH and Berlin. This is an important step towards peace and securing the future of all of europe. This is something that will be remembere and also written in the greek newspaper, Hellenic Times.
 
@@ -220,7 +222,7 @@ December 15th,
 
 >AGE OF LITTERATURE
 --------------- 
-Febuary  21st, 
+>Febuary  21st, 
 
 >I have publised many books! This town is no longer about power, but leaving an impact on this server. Since Schwyz died i have started thinking this town will do the same eventually. But Germany had its last nail in the coffin placed so thats great. The town is now down to 3 citizens , which is sad but we've been worse off before 
 
@@ -241,7 +243,7 @@ Febuary  21st,
 
 >RENAISSANCE 
 --------------- 
-May 2nd, 
+>May 2nd, 
 
 >I have returned from inactivity due to Copenhagen being days away from dying. though as soon as i rejoined, i was invited to both Eurasia and the German Empire It may not be the same on, but i dont have good history with nations called "German Empire", so i joined Eurasia. 
 
