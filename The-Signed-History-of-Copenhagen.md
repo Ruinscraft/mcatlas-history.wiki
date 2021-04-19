@@ -242,7 +242,7 @@ _---------------_
 >We only have 2 citizens left now. Copenhagen might finally be dying out. BUT I AM NOT GOING TO LET THAT HAPPEN!
 
 >RENAISSANCE 
-_---------------
+_---------------_
 >May 2nd, 
 
 >I have returned from inactivity due to Copenhagen being days away from dying. though as soon as i rejoined, i was invited to both Eurasia and the German Empire It may not be the same on, but i dont have good history with nations called "German Empire", so i joined Eurasia. 
