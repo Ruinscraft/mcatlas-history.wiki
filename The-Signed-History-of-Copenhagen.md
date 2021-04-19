@@ -10,7 +10,7 @@
 
 >July 7th, 2019
 
-Wait, where is Casual? Oh damn, he went down and founded his own town, koge. Well at the same day Esbjerg was founded. Also S0meth1ng asked CPH to join the HRE, so we did.
+>Wait, where is Casual? Oh damn, he went down and founded his own town, koge. Well at the same day Esbjerg was founded. Also S0meth1ng asked CPH to join the HRE, so we did.
 
 >THE HRE ERA
 Copenhagen is expanding quickly and so is Esbjer 
