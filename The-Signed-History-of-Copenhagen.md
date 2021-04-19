@@ -1,4 +1,4 @@
-July 6th, 2019
+>July 6th, 2019
 Akselholmsted was about to join the ruinscraft plots as always. but he noticed a new server had appeared, "McAtlas". 
 
 He joined and spawned in northern canada, near modern day Labrador after going south to get some wood a long adventure 'cross the atlantic started.
