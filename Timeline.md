@@ -239,6 +239,8 @@ Kamiheartlemon quits MCATLAS until Early 2021, putting death044 in charge as de-
 **March 17th** The Caliphate and many others bomb Paris, after the bombing the terrorists gather in Mecca to celebrate the bombing.
 
 **The Disillusioned Age comes to a close leaving unstable countries, economies, and power struggles in Europe**
+
+**The Gilded Era arrises as the Fourth German Empire grows in power in Europe and brings back many influential players from the German Era and the Grande Époque**
 ## April 2021
 
 **April 5th, 2021** [moust4che2](moust4che2), [superiorob](superiorob), and [Tajeks](Tajeks) recreate the German Empire.
