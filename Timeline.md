@@ -122,7 +122,7 @@
 
 **Feb 20th** Germany falls! The nation with the longest time spent as the top nation slowly loses towns until [moust4che2](moust4che2) decides to pull the plug. Eurasia becomes the largest nation, with Canada close behind.
 
-**The German Era ends with the fall of Germany, and The Transitional Era Begins**
+**The German Era ends with the fall of Germany, and The Grande Époque (Great Era) Begins**
 
 ## March 2020
 
@@ -146,7 +146,7 @@
 
 **Apr 12th** United_Caliphate, after changing its name back to Caliphate, now renames to Ottoman_Empire. The new Ottoman_Empire becomes the top nation with 516 people, ending Eurasia's streak. [Italia](Italia) goes through a Revolution as Emperor [Soverhs](soverhs) overthrows Empress [Malyesa](Malyesa) and Kaiser Doggerland. Italia loses a lot of Population as a result. The Ottoman Empire is destroyed by Malyesa.
 
-**The Transitional Era Ends as many influential nation and town leaders retire as a result of the Ottoman's downfall**
+**The Grande Époque (Great Era) Ends as many influential nation and town leaders retire as a result of the Ottoman's downfall**
 
 **Apr 14th** Because of The Fall of The Ottoman Empire many of its leaders quit leading to a speculation as to who would be the Leader of The Nation. The Canidates were Helsin and Hafixion. Hafixion eventually won starting The "Caliphate-Arabia" Civil War with Helsin Revolting making A New Country named Arabia taking many Caliphate towns.
 
