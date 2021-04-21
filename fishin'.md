@@ -1,1 +1,1 @@
-"I'm just fishin'."
+fishin' was founded by CationicGolf385 and just_perq. It revolves around fishin'. Some practices of fishin' include fishin' in Japan and maxing out enchanted items that are fished.
