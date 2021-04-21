@@ -150,7 +150,7 @@
 
 **The Grande Époque (Great Era) ends as many influential nation and town leaders retire as a result of the Ottoman's downfall**
 
-**The beginning of the Archaic Age begins**
+**The beginning of the Archaic Age debuts**
 
 **Apr 14th** Because of The Fall of The Ottoman Empire many of its leaders quit leading to a speculation as to who would be the Leader of The Nation. The Canidates were Helsin and Hafixion. Hafixion eventually won starting The "Caliphate-Arabia" Civil War with Helsin Revolting making A New Country named Arabia taking many Caliphate towns.
 
