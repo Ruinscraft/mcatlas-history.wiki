@@ -16,7 +16,7 @@ As of 3/30/20 it has 33 residents. Its peak was 102 members after getting botted
 ***
 # History
 
-5/14/2020, when superiorob, Tkalash, jobelspice, Boo_Mac, CheezeGod3 (mijo6000's alt), and Onder, griefed and stole items from Rome. The main conspirator who had planned this for a month now, superiorob, took the blunt of the immediate staff damage, who got an immediate perm ban for "griefing and malicious intent." Tens of thousands dollars worth of items were stolen from Rome. Rome joined Eurasia and stopped recruiting when Malyesa went on break. 
+5/14/2020, [REDACTED] 
 
 7/6/20:
 On July 6th, Malyesa dropped all but 3k of her gold and gave away most of her rare items in a second Rome Raid (turning all perms on for the day in the process).
@@ -24,3 +24,6 @@ On July 6th, Malyesa dropped all but 3k of her gold and gave away most of her ra
 7/13/20:
 Malyesa disbands Rome.
 ***
+
+4/18/21
+superiorob and onag recreate Rome, as of 4/21/21 it has 8 members.
