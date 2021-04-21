@@ -2,7 +2,8 @@
 **Titles and History**
 
 Soverhs was the Prince of Canada and third in line to the throne in terms of Canadian Succession. He handled public matters dealing with Canada and the Canadian Royal Family, Such as "The Canadian Foreign Aid Program" and multiple events.
-He is now abdicated from the Canadian Royal Family and has moved to Monaco, Roman Republic. Titles of Soverhs include: Prince Soverhs of Canada, And currently his Title is :Emperor Soverhs of Italy and Canada and Emperor Soverhs of Roma. Emperor Soverhs is also famously remembered as the Leader of Coup D'etats, Where he earned the nickname "Saviour" to the Italian People during the [Italian Revolution](The-Italian-Revolution) and The Fall of The Ottomans. He also is known as one of The server's Wealthiest Men with a Net Worth of over 130,000 gold.
+He is now abdicated from the Canadian Royal Succession and has moved to Monaco-Troyes, Monaco. Previous titles of Soverhs include: Prince of Canada, Emperor Consort of Italy and Rome,  And currently his Title is: Grand-Duke of Troyes and Prince of Monaco. Emperor Soverhs is also famously remembered as the Leader of Coup D'etats, Where he earned the nickname "Saviour" to the Italian People during the [Italian Revolution](The-Italian-Revolution) and The Fall of The Ottomans. He also is known as one of The server's Wealthiest Men with an estimated Net Worth of over 130,000 gold. (Soverhs abdicated from the Canadian Royal Succession and abdicated from the Roman/Italian Imperial Succession.) He now rests in Monaco-Troyes.
+
 ****
 **Towns and Homes**
 
