@@ -217,6 +217,7 @@
  * [House Tkalash](House-Tkalash)
  * [House Elaine](House-Elaine)
 ### Religions and Cults
+ * [Islam](Islam)
  * [Church of The Rose](Church-of-The-Rose)
  * [The Faith of The Harpy](The-Faith-of-The-Harpy)
  * [fishin'](fishin')
