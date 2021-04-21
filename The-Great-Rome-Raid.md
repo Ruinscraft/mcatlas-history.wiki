@@ -1,1 +1,1 @@
-On May 14th, 2020, [superiorob](superiorob), jobelspice, [Tkalash](Tkalash), Onder, Hafixion, and Boo_Mac raided / griefed the city of Rome as an act of revenge to Malyesa for the deletion of the Caliphate. The group also duped millions, among other malicious actions. Most of the players were banned and now unbanned in recent times.
+NOTHING HAPPENED ON 5/14/2020. THE GREAT ROME RAID NEVER HAPPENED. 
