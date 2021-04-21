@@ -218,7 +218,9 @@ Kamiheartlemon quits MCATLAS until Early 2021, putting death044 in charge as de-
 
 **Mid-January** kamiheartlemon accidentally deletes Warszawa, players quickly rush to loot it of it's riches and it's items. Afterwards kamiheartlemon moves to South America to make the town of Colombia, gamer552233 becomes the new king as death044 chooses to join the Soviet Union.
 
-**The Archaic Age comes to end with the longest period of Turmoil and Strife on the server as countries battled because of power vacuums left by previous influential leaders from; The Ottoman Empire, The Roman Empire, Eurasia, and more.**
+**The Archaic Age comes to end with the longest period of Turmoil and Strife on the server as countries battled for legitimacy left by previous influential leaders from; The Ottoman Empire, The Roman Empire, Eurasia, and more.**
+
+**The Disillusioned Age begins as Europe, The Middle East, and Northern Africa feel the effects of the Archaic Age and fall to Communist "Utopias"**  
 
 ## February 2021
 
@@ -236,6 +238,7 @@ Kamiheartlemon quits MCATLAS until Early 2021, putting death044 in charge as de-
 
 **March 17th** The Caliphate and many others bomb Paris, after the bombing the terrorists gather in Mecca to celebrate the bombing.
 
+**The Disillusioned Age comes to a close leaving unstable countries, economies, and power struggles in Europe**
 ## April 2021
 
 **April 5th, 2021** [moust4che2](moust4che2), [superiorob](superiorob), and [Tajeks](Tajeks) recreate the German Empire.
