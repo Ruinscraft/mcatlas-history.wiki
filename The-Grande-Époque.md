@@ -15,3 +15,8 @@ The Grande Époque was an age in the world where countries felt a period of peac
 
 TheTrueMunchkin and the [The Great Archives of Ink](Ink) a Private collection consisting of Maps, Books, Flags, Items, Historical Accounts, etc.
 
+[k0rnel](k0rnel) and the collection of Artifacts in Drewsalem which held many items such as; Flags, Maps, Items of Older Players, The Drewist Bible, etc. The Cathedral of Drewsalem also was among one of many Grande Époque architectural styles (Grand buildings that portrayed wealth with ore blocks, Also consisted but not limited to domes, Archs, Mansard roofs, use of beacons, use of quartz variants, sandstone variants, bricks, Gables, Flying butresses, etc.) k0rnel also built many structures like The Cathedral in Rome, The Colosseum in Rome, Warszawa Palace, and more.
+
+
+
+
