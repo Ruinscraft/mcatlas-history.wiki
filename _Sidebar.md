@@ -3,12 +3,11 @@
 ### [Main Timeline](Timeline)
 [Pages which need to be made](Pages-which-need-to-be-made)
 ### Historical Time Periods
- * [The German Era](The German Era)
- * [The Grande Époque](The Grande Époque)
- * [The Archaic Age](The Archaic Age)
- * [The Disillusioned Age](The Disillusioned Age)
- * [The Gilded Era](The Gilded Era)
- * [Catalonia](Catalonia)
+ * [The German Era](The-German-Era)
+ * [The Grande Époque](The-Grande-Époque)
+ * [The Archaic Age](The-Archaic-Age)
+ * [The Disillusioned Age](The-Disillusioned-Age)
+ * [The Gilded Era](The-Gilded-Era)
 ### Towns
  * [Abuja](Abuja)
  * [Adige](Adige)
