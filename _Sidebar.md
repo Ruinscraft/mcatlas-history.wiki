@@ -8,6 +8,7 @@
  * [The Archaic Age](The Archaic Age)
  * [The Disillusioned Age](The Disillusioned Age)
  * [The Gilded Era](The Gilded Era)
+ * [Catalonia](Catalonia)
 ### Towns
  * [Abuja](Abuja)
  * [Adige](Adige)
