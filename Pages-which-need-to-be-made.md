@@ -7,7 +7,7 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Caliphate
 * A.S.A
 ### Towns:
-* Québec
+* Québec (Historical)
 * Vienna
 * Berlin
 * Atropatene
