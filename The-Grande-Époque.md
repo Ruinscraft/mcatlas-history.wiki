@@ -13,5 +13,5 @@ The Grande Époque was an age in the world where countries felt a period of peac
 
 **Notable Players and Collections**
 
-TheTrueMunchkin and the [The Great Archives of Ink](The-Great-Archives-of-Ink) a Private collection consisting of Maps, Books, Flags, Items, Historical Accounts, etc.
+TheTrueMunchkin and the [The Great Archives of Ink](Ink) a Private collection consisting of Maps, Books, Flags, Items, Historical Accounts, etc.
 
