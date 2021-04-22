@@ -235,7 +235,7 @@
 ### Companies
  * [Dipshits United](Dipshits-United)
  * [E-Bruh](E-Bruh)
- * [Vandalay Industries](Vandalay-Industries)
+ * [Vastek Industries](Vastek-Industries)
  * [Walterium](Walterium)
  * [Devos Lemmens](Devos-Lemmens)
  * [Amazon](Amazon)
