@@ -3,6 +3,7 @@
 ### [Main Timeline](Timeline)
 [Pages which need to be made](Pages-which-need-to-be-made)
 ### Historical Time Periods
+ * [In The Beginning](In-The-Beginning)
  * [The German Era](The-German-Era)
  * [The Grande Époque](The-Grande-Époque)
  * [The Archaic Age](The-Archaic-Age)
