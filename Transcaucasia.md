@@ -1,0 +1,1 @@
+Transcaucasia, formerly the Transcaucasian Soviet Socialist Republic, is a republic based around the Black Sea and the Caucasus. It was the last remnant of Soviet history.
