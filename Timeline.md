@@ -164,7 +164,7 @@
 
 ## May 2020
 
-**May 14th** NOTHING HAPPENED ON THIS DAY.
+**May 14th** NOTHING HAPPENED ON THIS DAY. If something were to have happened on this day, it would be the most toxic day in MCAtlas history. Perhaps Malyesa's Rome was to be griefed and raided, or maybe a massive dupe? Or perhaps when a few certain people get permanently banned?
 
 **May 19th** Troubles in Ireland, British colonizers in Donegal march through the town of Shamrock, war breaks out, with Shamrock gaining reinforcements from Eurasia, and the British and members of Atlantic are defeated and they retreat for now. Nero starts works on the great wall of Shamrock, to slow a British invasion.
 
