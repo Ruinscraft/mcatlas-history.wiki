@@ -1,0 +1,1 @@
+Nuremberg is a town created by [superiorob](superiorob) on 3/28/21. It hosts various builds, such as the Nuremberg Rally building, the unfinished UN building, and some roads. It peaked in members at about 31. Currently, currently the owner of this town is goyya, as superiorob gave the town to him mid april to create Rome.
