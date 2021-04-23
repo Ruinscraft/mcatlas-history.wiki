@@ -21,8 +21,6 @@ The screenshot was taken by 19zb spying on the German Empire for United America.
 
 Late in the night on March 6th, 2021, the Soviet Union fell, bringing many new residents to Greater Bavaria. Crowblers has changed the nation name to German Empire. Later on, they would merge into the newly formed Caliphate made by eightvolt, and would rise to the second power in the world. When multiple Co-Kings took the nation over, with the last being Auchimonde, the nation died out, and was finally disbanded on April 7th, 2021.
 
-![German Empire](https://cdn.discordapp.com/attachments/832098724276076564/834959998245142548/Screen_Shot_2021-04-10_at_3.07.42_AM.png) The young Fourth German Empire eagerly about to absorb almost all of Europe, on April 10, 2021, immediately after the fall of the Soviet Union.
-
 ## **The Fourth German Empire**
 [moust4che2](moust4che2), [superiorob](superiorob) and [Tajeks](Tajeks) on April 5th, 2021 would reboot the original German Empire, and in 5 days the German Empire would merge with France, owned by [Pumfee](Pumfee), Sumeria, owned by [Auchimonde](Auchimonde), and the second largest nation at the time, Slavia, owned by [Tkalash](Tkalash). Currently Fourth The German Empire, is the undisputed #1 nation with 402 members as of 4/23/21, over 100 over Pan Asia, with 280. [moust4che2](moust4che2) is the current Kaiser, [superiorob](superiorob) is the Chancellor, [Tajeks](Tajeks) is the Vice-Chancellor, [Auchimonde](Auchimonde) is the Reichsfuhrer, [Pumfee](Pumfee) is the Marschall.
 
