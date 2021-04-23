@@ -199,7 +199,7 @@
  * [Eurasia Soviet War](Eurasia-Soviet-War)
  * [The Great Staff Loss of 2021](The-Great-Staff-Loss-of-2021)
  * [The Revived German Empire European Conquest](The-Revived-German-Empire-European-Conquest)
- * [The Age of Autocracy](The-Age-of-Autocracy).
+ * [The Age of Autocracy](The-Age-of-Autocracy)
 ### Buildings
  * [E-Bruh](E-Bruh)
  * [Abuja City Gate](Abuja-City-Gate)
