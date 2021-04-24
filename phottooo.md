@@ -7,4 +7,4 @@ Krasnodar is currently the joint work of Pumfee, and phottooo to create a utopia
 
 Phottoooism is an ideology coined by phottooo; it includes the idea of creating a democratic, dominant party socialist state, with heavy government involvement, and the establishment of co-ops instead of private enterprises; he believes in a leftist government, but with democracy to balance out the party, so they don't go corrupt, or too dictatorship-esque.
 
-He is still a staunch supporter of the Soviet Union, and Khrusch's policies in the nation.
+He is still a staunch supporter of the Soviet Union, and Khrusch's policies in the nation; he wishes for a democratic nation following the [The_Democratic_ Experiment] (The_Democratic_Experiment)
