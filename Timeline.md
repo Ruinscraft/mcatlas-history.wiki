@@ -247,4 +247,4 @@ Kamiheartlemon quits MCATLAS until Early 2021, putting death044 in charge as de-
 
 **April 9th, 2021** [Tkalash](Tkalash)'s Slavia (second largest in the world), [Pumfee](Pumfee)'s Soviet France (fourth largest in the world), and [Auchimonde](Auchimonde)'s town of Meeren (50 players) merge into the rising German Empire, making the German Empire the largest nation in the world, with [moust4che2](moust4che2) and [superiorob](superiorob) being the main leaders.
 
-**April 11th, 2021** Romania merges into the German Empire, solidifying its spot as the #1 nation in the world. As of April 24th, the German Empire sits at 408 members, 42 members ahead of Pan Asia, the stagnating 2nd largest nation.
+**April 11th, 2021** Romania merges into the German Empire, solidifying its spot as the #1 nation in the world. As of April 24th, the German Empire sits at 408 members, 28 members ahead of Pan Asia, the stagnating 2nd largest nation.
