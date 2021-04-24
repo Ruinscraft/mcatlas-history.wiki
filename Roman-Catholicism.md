@@ -1,0 +1,4 @@
+Roman Catholicism is a monotheistic organized religion, based in German Empire, it is an autocratic democratic system, where cardinals vote for the new pope.
+Roman Catholicism is a belief that Jesus Christ, came from Bethlehem, yada yada, you get it.
+It is a belief that Jesus will come back, and help us win against the Devil in the Armageddon; They also believe there is only one God, called; you guessed it, God; they believe he created all living beings on earth, and created the universe.
+It is recognized only in German Empire, and it is state official, and is enforced, with Protestantism, and other religions banned, they do have Special religious zones for people to believe in, but they cannot embezzle in Catholic-German government affairs.
