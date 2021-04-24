@@ -228,7 +228,7 @@
  * [Melonism](Melonism)
  * [Pumpkinism](Pumpkinism)
  * [Pepeism](Pepeism)
-* [Roman Catholicism](Roman Catholicism)
+* [Roman Catholicism](Roman-Catholicism)
 ### Companies
  * [Dipshits United](Dipshits-United)
  * [E-Bruh](E-Bruh)
