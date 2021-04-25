@@ -17,7 +17,7 @@
  * [Chiloe](Chiloe)
  * [Copenhagen (empty)](Copenhagen)
  * [Crimean Khanate](Crimean_Khanate)
- * [Cyrenacia](Cyrenacia)
+ * [Cyrenacia (empty)](Cyrenacia)
  * [Eastlik Haven](Eastlik-Haven)
  * [Forks](Forks)
  * [Fresno](Fresno)
