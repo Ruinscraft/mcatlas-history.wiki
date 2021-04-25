@@ -214,7 +214,6 @@
  * [House Perq](House-Perq)
  * [House Auchimonde](House-Auchimonde)
  * [House Grantdrew](House-Grantdrew)
- * [House Tkalash](House-Tkalash)
  * [House Elaine](House-Elaine)
 ### Religions and Cults
  * [Islam](Islam)
