@@ -18,7 +18,7 @@
  * [Copenhagen (empty)](Copenhagen)
  * [Crimean Khanate](Crimean_Khanate)
  * [Cyrenacia (empty)](Cyrenacia)
- * [Eastlik Haven](Eastlik-Haven)
+ * [Eastlik Haven (empty)](Eastlik-Haven)
  * [Forks](Forks)
  * [Fresno](Fresno)
  * [Graecia](Graecia)
