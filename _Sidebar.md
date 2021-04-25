@@ -59,7 +59,7 @@
  * [Tianjing](Tianjing)
  * [Tongjiang](Tongjiang)
  * [Tulcea (empty)](Tulcea)
- * [UgandianCity](UgandianCity)
+ * [UgandianCity (empty)](UgandianCity)
  * [Upernavik](Upernavik)
  * [Vegas](Vegas)
  * [Vienna](Vienna)
