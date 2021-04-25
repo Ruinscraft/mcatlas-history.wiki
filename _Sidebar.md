@@ -34,7 +34,7 @@
  * [Manaus](Manaus)
  * [Mecca](Mecca)
  * [Meereen](Meereen)
- * [New Gelderland](New-Gelderland)
+ * [New Gelderland (empty)](New-Gelderland)
  * [Nurenberg](Nurenberg)
  * [Ook Ook](Ook-Ook)
  * [Palestine](Palestine)
