@@ -152,7 +152,7 @@
  * [r0xANDt0l](r0xANDt0l)
  * [Saminochan (empty)](Saminochan)
  * [Smilogone (empty)](Smilogone)
- * [SoneHaNashim](SoneHaNashim)
+ * [SoneHaNashim (empty)](SoneHaNashim)
  * [Soverhs](soverhs)
  * [SpectreLegion](SpectreLegion)
  * [SpektrSoyuz](SpektrSoyuz)
