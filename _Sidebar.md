@@ -151,7 +151,7 @@
  * [RA4](RA4)
  * [r0xANDt0l](r0xANDt0l)
  * [Saminochan (empty)](Saminochan)
- * [Smilogone](Smilogone)
+ * [Smilogone (empty)](Smilogone)
  * [SoneHaNashim](SoneHaNashim)
  * [Soverhs](soverhs)
  * [SpectreLegion](SpectreLegion)
