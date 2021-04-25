@@ -128,7 +128,7 @@
  * [just_perq (empty)](just_perq)
  * [kamiheartlemon](kamiheartlemon)
  * [Kittyt](Kittyt)
- * [k0rnel](k0rnel)
+ * [k0rnel (empty)](k0rnel)
  * [KrazyKroww](KrazyKroww)
  * [Loxures](Loxures)
  * [LilFuxGiven](LilFuxGiven)
