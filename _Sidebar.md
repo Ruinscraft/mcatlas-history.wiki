@@ -90,7 +90,7 @@
  * [Korea](Korea)
  * [Nigeria](Nigeria)
  * [Nordica](Nordica)
- * [North America](North-America)
+ * [North America (empty)](North-America)
  * [Pan-Asia](Pan-Asia)
  * [Persia](Persia)
  * [Polynesia](Polynesia)
