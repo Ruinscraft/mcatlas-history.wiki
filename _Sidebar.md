@@ -98,7 +98,7 @@
  * [Roman Empire](Roman-Republic)
  * [Romania (empty)](Romania)
  * [Soviet Union](Soviet-Union)
- * [Sumeria](Sumerian-Empire)
+ * [Sumeria (empty)](Sumerian-Empire)
  * [Taiping](Taiping)
  * [Terra Australis](Terra-Australis)
  * [Transcaucasia](Transcaucasia)
