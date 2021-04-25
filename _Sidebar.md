@@ -179,7 +179,7 @@
 ### Events
  * [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event)
  * [The 1st Battle of Parnaiba](The-1st-Battle-of-Parnaiba)
- * [Battle of Kolaka](Battle-of-Kolaka)
+ * [Battle of Kolaka (empty)](Battle-of-Kolaka)
  * [The Graecia Raid](The-Graecia-Raid)
  * [E-Day](E-Day)
  * [The Great Betrayal](The-Great-Betrayal)
