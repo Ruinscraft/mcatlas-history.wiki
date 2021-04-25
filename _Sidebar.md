@@ -61,7 +61,7 @@
  * [Tulcea (empty)](Tulcea)
  * [UgandianCity (empty)](UgandianCity)
  * [Upernavik](Upernavik)
- * [Vegas](Vegas)
+ * [Vegas (empty)](Vegas)
  * [Vienna](Vienna)
  * [Wabaskang](Wabaskang)
  * [Walterium](Walterium)
