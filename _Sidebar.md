@@ -214,7 +214,7 @@
  * [House Perq](House-Perq)
  * [House Auchimonde](House-Auchimonde)
  * [House Grantdrew](House-Grantdrew)
- * [House Elaine](House-Elaine)
+ * [House Elaine (empty)](House-Elaine)
 ### Religions and Cults
  * [Islam](Islam)
  * [Church of The Rose](Church-of-The-Rose)
