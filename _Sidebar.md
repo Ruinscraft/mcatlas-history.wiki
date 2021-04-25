@@ -212,7 +212,6 @@
  * [Von Bohema](Von-Bohema)
  * [House Progetovič](House-Progetovič)
  * [House Perq](House-Perq)
- * [House moust4che](House-moust4che)
  * [House Auchimonde](House-Auchimonde)
  * [House Grantdrew](House-Grantdrew)
  * [House Tkalash](House-Tkalash)
