@@ -1,0 +1,2 @@
+## Geography
+Copenhagen, the real life capital of Denmark is a town located in northern Europe. It has 5 residents and spans over 270 chunks covering half of Denmark, a piece of Skåne and a large part of northern Germany. It formerly bordered EsbjergHolyCity, Northern Bravaria, Vienna, Hamburg and Stroby which no longer exist. Copenhagen has good relations with towns such as Paris, Krete, Faroe Islands, East Berlin and Schwyz, while EsbjergHolyCity was it's former arch-enemy.
