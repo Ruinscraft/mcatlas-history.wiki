@@ -51,7 +51,7 @@
  * [Sarawak (empty)](Sarawak)
  * [Shamrock](Shamrock)
  * [Shurino](Shurino)
- * [Sicilia](Sicilia)
+ * [Sicilia (empty)](Sicilia)
  * [Southfield](Southfield)
  * [Stafford](Stafford)
  * [Tatooine](Tatooine)
