@@ -74,7 +74,7 @@
  * [Aotearoa](Aotearoa)
  * [Alaska (empty)](Alaska)
  * [A.S.A](A.S.A)
- * [Atlantic](Atlantic)
+ * [Atlantic (empty)](Atlantic)
  * [Caliphate](Caliphate)
  * [Columbia](Columbia)
  * [Eastern Asia](Eastern-Asia)
