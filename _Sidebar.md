@@ -91,7 +91,7 @@
  * [Nigeria](Nigeria)
  * [Nordica](Nordica)
  * [North America (empty)](North-America)
- * [Pan-Asia](Pan-Asia)
+ * [Pan-Asia (empty)](Pan-Asia)
  * [Persia](Persia)
  * [Polynesia](Polynesia)
  * [Portugal](Portugal)
