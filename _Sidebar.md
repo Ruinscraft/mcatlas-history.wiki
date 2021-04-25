@@ -12,7 +12,7 @@
  * [Berlin](Berlin)
  * [Brazil](Brazil)
  * [Bruh](Bruh)
- * [Bucharest](Bucharest)
+ * [Bucharest (empty)](Bucharest)
  * [Catalonia](Catalonia)
  * [Chiloe](Chiloe)
  * [Copenhagen](Copenhagen)
