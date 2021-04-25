@@ -72,7 +72,7 @@
 ### Nations
  * [Africa](Africa)
  * [Aotearoa](Aotearoa)
- * [Alaska](Alaska)
+ * [Alaska (empty)](Alaska)
  * [A.S.A](A.S.A)
  * [Atlantic](Atlantic)
  * [Caliphate](Caliphate)
