@@ -68,7 +68,7 @@
  * [Warszawa](Warszawa)
  * [Winnipeg](Winnipeg)
  * [Yagoua](Yagoua)
- * [Yisrael](Yisrael)
+ * [Yisrael (empty)](Yisrael)
 ### Nations
  * [Africa](Africa)
  * [Aotearoa](Aotearoa)
