@@ -175,7 +175,7 @@
  * [oBillions](oBillions)
  * [thattreething (empty)](thattreething)
  * [wolf495](wolf495)
- * [Vigilex](Vigilex)
+ * [Vigilex (empty)](Vigilex)
 ### Events
  * [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event)
  * [The 1st Battle of Parnaiba](The-1st-Battle-of-Parnaiba)
