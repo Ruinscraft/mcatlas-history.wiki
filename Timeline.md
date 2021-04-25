@@ -8,13 +8,19 @@
 
 **Jul 4th** Ivoire emerges as the top nation, with Eldia also growing in population.
 
-**Jul 5th** Osterreich is founded and becomes the top nation, holding that position for two days.
+**Jul 5th** Osterreich is founded and becomes the top nation, holding that position for two days, the first Berlin is founded which becomes the Capital of the Holy Roman Empire.
+
+**Jul 6th** [Copenhagen](Copenhagen) is founded.
 
 **Jul 8th** [Antioch](Antioch) is founded.
 
 **Jul 9th** Eldia hits its peak population, with 37 players.
 
-**Mid July** The first nation of [Europa](Europa) is founded by Abraxis_97 and [mijo6000](mijo6000) and grows rapidly, passing Eldia. The capital of California is moved to Fresno.
+**Jul 13th** The border between [Copenhagen](Copenhagen) and EsbjergHolyCity becomes MCAtlas' first Demilitarized Zone.
+
+**Jul 14th** The first nation of [Europa](Europa) is founded by Abraxis_97 and [mijo6000](mijo6000) and grows rapidly, passing Eldia.
+
+**Mid July** The capital of California is moved to Fresno.
 
 **Jul 19th** Europa hits its peak population of 191 players.
 
@@ -30,19 +36,27 @@
 
 **Jul 25th** [United States](United_States) quickly rises to overtake the decreasing in population Europa.
 
+**Jul 26th** Abraxis_97 leaves the Server and Vanity becomes ruler of Europa. Europa is then rebranded to France.
+
+**Jul 27th** AkselHolmsted becomes ruler of Europa after an arguement with Vanity.
+
 **Jul 29th** [Samoa](Samoa) is founded by [MellowJelloh](MellowJelloh).
 
 **Jul 31st** The first company (Rapture) is founded by Mobcontroll and Henrygord.
 
 ## August 2019
 
-**Early August** The first nation of [Canada](Canada) is founded by Hightech_Caveman.
+**Early August** The first nation of [Canada](Canada) is founded by Hightech_Caveman. The first Europa disolves.
 
 **Aug 2nd** China overtakes United States as the largest nation.
 
 **Aug 6th** Canada quickly takes towns from United States to become the largest nation, overtaking China.
 
 **Aug 11th** [Rome](Rome) is founded by bottlecqp.
+
+**Aug 15th** The Europath is founded.
+
+**Aug 30th** Sweden becomes Scandinavia after obtaining Copenhagen and Oslo.
 
 ## September 2019
 
@@ -54,11 +68,17 @@
 
 **Sep 7th** United States, still led by Dastronaut, grows again to become #1.
 
-**Mid September** [Eureka](Eureka), part of California, becomes the largest town. The great raid of MCAtlas happens, the culprit being none other than geographiaxyz.
+**Sep 8th** Scandinavia falls apart.
 
-**Sep 14th** [Berlin](Berlin) is founded by [moust4che2](moust4che2), and with it, the [German Empire](German_Empire).
+**Mid September** [Eureka](Eureka), part of California, becomes the largest town. The great raid of MCAtlas happens, the culprit being none other than geographiaxyz. End of the _Golden Age_.
+
+**Sep 14th** [Berlin](Berlin) is founded by [moust4che2](moust4che2). 
+
+**Sep 15th** Germania is founded by Victim__, which later becomes the [German Empire](German_Empire).
 
 **Sep 18th** NAU becomes the largest nation, taking away towns from United States, and hits its peak at 236 players.
+
+**Sep 28th** Copenhagen leaves the [German Empire](German_Empire) to join the Second [Europa](Europa), and its mayor is spawntrapped and killed by [moust4che2](moust4che2) the same day.
 
 ## October 2019
 
@@ -92,9 +112,13 @@
 
 **Dec 1st** Hightech_Caveman comes back from inactivity to recreate Canada. Adige becomes the largest town.
 
+**Dec 3rd** Copenhagens long-time rival of EsbjergHolyCity falls.
+
 **Dec 6th** [Graecia](Graecia) becomes the largest town.
 
 **Late December** [Graecia](Graecia) becomes the largest town ever, with over 160 players. The Roman Empire is founded by [Kittyt](Kittyt), merges with [Nero](Nero)'s Eire (The Once North Sea Nation) and is renamed to Europa, and takes away some German towns.
+
+**Dec 25th** Berlin is lavacasted.
 
 **Late December - Early January** [Malyesa](Malyesa) becomes owner of [Rome](Rome).
 
@@ -102,7 +126,7 @@
 
 **Early January** United States renames itself to United America, and nearly surpasses the German Empire in size.
 
-**Jan 6th** [Graecia](Graecia) falls! [Kittyt](Kittyt) takes all the gold out of the bank, causing the town to fall. Abraxis_97 becomes the leader of Europa for the 3rd time.
+**Jan 6th** [Graecia](Graecia) falls! [Kittyt](Kittyt) takes all the gold out of the bank, causing the town to fall. Abraxis_97 becomes the leader of Europa for the 3rd time. Copenhagen celebrates its half-a-year-anniversary with a drop party and tour of the city.
 
 **Jan 23rd** South Africa is founded by Luka_Exquisite (ImABodyBag) in the town of Nekosa.
 
@@ -115,6 +139,8 @@
 ## February 2020
 
 **Early February** Germany begins to lose towns and people as the United_States gains population.
+
+**Feb 15th** Abraxis_97, original creator of Europa, permanently leaves the server.
 
 **Feb 18th** Hightech_Caveman merges Canada into the nation of United_States, and United_States is renamed to Canada.
 
