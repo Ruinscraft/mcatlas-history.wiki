@@ -5,6 +5,6 @@ The former Soviet Union collapsed and France with a few other Republics separate
 
 ![](https://i.imgur.com/Pw9VfWU.png)
 ## Marxism-Leninism-Pumfeeism
-Marxism-Leninism is an anti-revisionist variant and specific application of scientific socialism and democratic centralization. In short, it can be described as; Marxism and Leninism applied further to the North American or general individualistic condition, with a strong orientation of ecological focused scientific socialism and a projection of strong outward influence of communist ideology to progress the global revolution.
+Personally, Pumfee's social-political theory and ideology, Marxism-Leninism-Pumfeeism, is an anti-revisionist variant and specific application of scientific socialism and democratic centralization. In short, it can be described as; Marxism and Leninism applied further to the North American or general individualistic condition, with a strong orientation of ecological focused scientific socialism and a projection of strong outward influence of communist ideology to progress the global revolution.
 
-Within MCAtlas, this ideology is the sole official ideology of Krasnodar and the Communist Party of the Soviet Union. Its attempt within the town of Krasnodar, can be considered part of [the greater Democratic Experiment](The-Democratic-Expirement) attempts of MCAtlas.
+Within MCAtlas, this ideology is the sole official ideology of Krasnodar and the Communist Party of the Soviet Union. Its attempt within the town of Krasnodar, can be considered part of [the greater Democratic Experiment](The_Democratic_Expirement) attempts of MCAtlas.
