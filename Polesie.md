@@ -8,7 +8,7 @@ After the Prague annexation (29-09-20), it also included many of its buildings, 
 ***
 History
 
-The town was originally called "Korytarz Bałtycki", with the name derived from its location - in the historical [Polish Baltic Corridor](https://en.wikipedia.org/wiki/Polish_Corridor). That name was changed to its English counterpart (Baltic Corridor) shortly after creation due to the server not supporting Polish letters, and then changed again - to Gdynia - on 28th August 2020. In the following days, it expanded to cover most of the territory left unclaimed between Prague and Warszawa. After the fall of Prague, Gdynia exhaused its claims on the town's previous territory.
+The town was originally called "Korytarz Bałtycki", with the name derived from its location - in the historical [Polish Baltic Corridor](https://en.wikipedia.org/wiki/Polish_Corridor). That name was changed to its English counterpart (Baltic Corridor) shortly after creation due to the server not supporting Polish letters, and then changed again - to Gdynia - on 28th August 2020. In the following days, it expanded to cover most of the territory left unclaimed between Prague and Warszawa. After the fall of Prague, Gdynia exhaused its claims on the town's previous territory. To coincide with the relocation, the name was changed again to "Polesie", after [the region the town was located in](https://en.wikipedia.org/wiki/Polesia).
 
 East_Silesia War
 
