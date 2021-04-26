@@ -15,7 +15,7 @@
  * [Bucharest (empty)](Bucharest)
  * [Catalonia](Catalonia)
  * [Chiloe](Chiloe)
- * [Copenhagen (empty)](Copenhagen)
+ * [Copenhagen](Copenhagen)
  * [Crimean Khanate](Crimean_Khanate)
  * [Cyrenacia (empty)](Cyrenacia)
  * [Eastlik Haven (empty)](Eastlik-Haven)
