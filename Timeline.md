@@ -76,7 +76,7 @@
 
 **Sep 15th** Germania is founded by Victim__, which later becomes the [German Empire](German_Empire).
 
-**The first Golden Age ends with the foundation of the [German Empire](German_Empire). Nations now usually last much longer and grow to previously unimaginable sizes. MCAtlas is now dominated by global superpowers.**
+**The first Golden Age ends with the foundation of the [German Empire](German_Empire). Nations now usually last much longer and grow to previously unimaginable sizes. MCAtlas is now dominated by global superpowers. The Pre-German Age begins.**
 
 **Sep 18th** NAU becomes the largest nation, taking away towns from United States, and hits its peak at 236 players.
 
@@ -105,6 +105,8 @@
 **Mid November** Crete (Cyrenaica) becomes the first town in all of Mcatlas history to have lands in three continents (Africa, Asia, and Europe).
 
 **Nov 19th** The town of [Abuja](Abuja) is founded at its exact real-world geographical location by [Hafuka101](Hafuka101) with the intention of later making it the capital city of [Nigeria](Nigeria). (Actually the nation was founded as well but got unregistered twice due to lack of funds.) The King of [Nigeria](Nigeria) is _Eze Ukwu_ [Hafuka101](Hafuka101), he rules with the assistance of his prime minister, _Mbu Nwoke_ [xXBeniXxCRAFT](xXBeniXxCRAFT).
+
+**The Pre-German Age ends.**
 
 **Germany Grows in Power, Starting The German Era**
 
