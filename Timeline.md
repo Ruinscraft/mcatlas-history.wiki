@@ -70,11 +70,13 @@
 
 **Sep 8th** Scandinavia falls apart.
 
-**Mid September** [Eureka](Eureka), part of California, becomes the largest town. The great raid of MCAtlas happens, the culprit being none other than geographiaxyz. End of the _Golden Age_.
+**Mid September** [Eureka](Eureka), part of California, becomes the largest town. The great raid of MCAtlas happens, the culprit being none other than geographiaxyz. 
 
 **Sep 14th** [Berlin](Berlin) is founded by [moust4che2](moust4che2). 
 
 **Sep 15th** Germania is founded by Victim__, which later becomes the [German Empire](German_Empire).
+
+**The first Golden Age ends with the foundation of the [German Empire](German_Empire). Nations now usually last much longer and grow to previously unimaginable sizes. MCAtlas is now dominated by global superpowers.**
 
 **Sep 18th** NAU becomes the largest nation, taking away towns from United States, and hits its peak at 236 players.
 
