@@ -105,6 +105,7 @@
  * [Yugoslavia](Yugoslavia)
 ### Players
  * [\_\_Jesuss__](__Jesuss__)
+ * [AkselHolmsted](AkselHolmsted)
  * [Arbiter404](Arbiter404)
  * [Auchimonde](Auchimonde)
  * [charliver](charliver)
@@ -177,6 +178,7 @@
  * [wolf495](wolf495)
  * [Vigilex (empty)](Vigilex)
 ### Events
+ * [The Duloc Massacre](The Duloc Massacre)
  * [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event)
  * [The 1st Battle of Parnaiba](The-1st-Battle-of-Parnaiba)
  * [Battle of Kolaka (empty)](Battle-of-Kolaka)
@@ -208,6 +210,7 @@
  * [Dharma Initiative Stations (empty)](Dharma-Initiative-Stations)
  * [The Great Pyramid of Meereen (empty)](The-Great-Pyramid-of-Meereen)
  * [The Temple of The Harpy (empty)](The-Temple-of-The-Harpy)
+ * [The Copenhagen History Museum](The Copenhagen History Museum)
 ### Dynasties, Houses, and Families
  * [Von Bohema](Von-Bohema)
  * [House Progetovič](House-Progetovič)
