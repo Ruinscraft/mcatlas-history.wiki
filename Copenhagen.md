@@ -1,7 +1,11 @@
+# General Information
+Copenhagen is as of April 26th, 2021 the second oldest town in Europe behind Porto, which the city takes pride in. Founded on July 6th, 2019, the town is well known for its incredible history and large museum as well as multiple memorials. The city is nicknamed "The oldest town that never died", based on a chat message by Woodmill on December 14th, 2019. Altough that may no longer be true, the city still bears the name as official. 
+
+![Spawn area of Copenhagen](https://static.wikia.nocookie.net/mcatlasnations/images/d/de/2021-04-20_11.08.19.png/revision/latest/scale-to-width-down/978?cb=20210426182138)
+
 # Geography
 Copenhagen, the real life capital of Denmark is a town located in northern Europe. It has 2 residents and spans over 270 chunks covering half of Denmark, a piece of Skåne and a large part of northern Germany. It formerly bordered EsbjergHolyCity, Northern Bravaria, Vienna, Hamburg and Stroby which no longer exist. Copenhagen has good relations with towns such as Paris, Krete, Faroe Islands, East Berlin and Schwyz, while EsbjergHolyCity was it's former arch-enemy.
 
-![Spawn area of Copenhagen](https://static.wikia.nocookie.net/mcatlasnations/images/d/de/2021-04-20_11.08.19.png/revision/latest/scale-to-width-down/978?cb=20210426182138)
 # History
 ## The First Day
 
