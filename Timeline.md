@@ -142,6 +142,8 @@
 
 **Feb 15th** Abraxis_97, original creator of Europa, permanently leaves the server.
 
+**Mid Feb** With the decline of Germany and Abraxis_97 leaving, [Copenhagen](Copenhagen) falls into inactivity.
+
 **Feb 18th** Hightech_Caveman merges Canada into the nation of United_States, and United_States is renamed to Canada.
 
 **Feb 19th** [Malyesa](Malyesa) leaves Germany and creates [Italy](Italy) in an act of treason!
@@ -252,25 +254,27 @@ Kamiheartlemon quits MCATLAS until Early 2021, putting death044 in charge as de-
 
 **Early-Mid February** Pumfee agrees to merge with the Soviet Union, ending the French SSR. As a result of this the Soviet Union passes 250 members after having dipped below it.
 
-**27th February** [Pumfee](Pumfee) gets kicked from the [Soviet Union](Soviet-Union)and creates Imperial [France](France). It immediately gains Realm status and reaches 80 citizens.
+**Feb 27th** [Pumfee](Pumfee) gets kicked from the [Soviet Union](Soviet-Union)and creates Imperial [France](France). It immediately gains Realm status and reaches 80 citizens.
 
 ## March 2021
 
 **Early March** The Soviet Union falls! Due to increasing inactivity Daffyhat decides to disband the Soviet Union and joins the German Empire.
 
-**March 7th** As a result of the Soviet Union collapsing, begins a new era, named the Unstable Era, continuing to this day, named for the excessant change of power, merging of nations, major dissolution, and creations of new nations, 5-10 changes, merges, and nations have occurred in March alone, this is in a fact of the Soviets collapsing, creating a massive power vacuum, while people's ego and greed begins to grow as new merges for power occur.
+**Mar 7th** As a result of the Soviet Union collapsing, begins a new era, named the Unstable Era, continuing to this day, named for the excessant change of power, merging of nations, major dissolution, and creations of new nations, 5-10 changes, merges, and nations have occurred in March alone, this is in a fact of the Soviets collapsing, creating a massive power vacuum, while people's ego and greed begins to grow as new merges for power occur.
 
 **Mid-March** The German Empire moves their capital to the city of Mecca to reach more land in Asia and Africa, it also renames to the Caliphate and many important residents move to Saudi Arabia to be closer to Mecca.
 
-**March 17th** The Caliphate and many others bomb Paris, after the bombing the terrorists gather in Mecca to celebrate the bombing.
+**Mar 17th** The Caliphate and many others bomb Paris, after the bombing the terrorists gather in Mecca to celebrate the bombing.
 
 **The Disillusioned Age comes to a close leaving unstable countries, economies, and power struggles in Europe**
 
 **The Gilded Era arrises as the Fourth German Empire grows in power in Europe and brings back many influential players from the German Era and the Grande Époque**
 ## April 2021
 
-**April 5th, 2021** [moust4che2](moust4che2), [superiorob](superiorob), and [Tajeks](Tajeks) recreate the German Empire.
+**Apr 5th** [moust4che2](moust4che2), [superiorob](superiorob), and [Tajeks](Tajeks) recreate the German Empire.
 
-**April 9th, 2021** [Tkalash](Tkalash)'s Slavia (second largest in the world), [Pumfee](Pumfee)'s Soviet France (fourth largest in the world), and [Auchimonde](Auchimonde)'s town of Meeren (50 players) merge into the rising German Empire, making the German Empire the largest nation in the world, with [moust4che2](moust4che2) and [superiorob](superiorob) being the main leaders.
+**Apr 9th** [Tkalash](Tkalash)'s Slavia (second largest in the world), [Pumfee](Pumfee)'s Soviet France (fourth largest in the world), and [Auchimonde](Auchimonde)'s town of Meeren (50 players) merge into the rising German Empire, making the German Empire the largest nation in the world, with [moust4che2](moust4che2) and [superiorob](superiorob) being the main leaders.
 
-**April 11th, 2021** Romania merges into the German Empire, solidifying its spot as the #1 nation in the world. As of April 24th, the German Empire sits at 408 members, 28 members ahead of Pan Asia, the stagnating 2nd largest nation.
+**Apr 11th** Romania merges into the German Empire, solidifying its spot as the #1 nation in the world. As of April 24th, the German Empire sits at 408 members, 28 members ahead of Pan Asia, the stagnating 2nd largest nation.
+
+**Apr 12th** Copenhagen comes back from inactivity after more than a year.
