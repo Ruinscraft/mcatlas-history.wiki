@@ -178,6 +178,7 @@
  * [wolf495](wolf495)
  * [Vigilex (empty)](Vigilex)
 ### Events
+ * [The Fyn Conflict](The-Fyn-Conflict)
  * [The Duloc Massacre](The-Duloc-Massacre)
  * [Thanksgiving 2019 Powder Event](Thanksgiving-2019-Powder-Event)
  * [The 1st Battle of Parnaiba](The-1st-Battle-of-Parnaiba)
