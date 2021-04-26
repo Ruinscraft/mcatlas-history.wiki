@@ -190,7 +190,7 @@
 
 ## May 2020
 
-**May 14th** NOTHING HAPPENED ON THIS DAY. If something were to have happened on this day, it would be the most toxic day in MCAtlas history. Perhaps Malyesa's Rome was to be griefed and raided, or maybe a massive dupe? Or perhaps when a few certain people get permanently banned?
+**May 14th** Rome is griefed and raided by the Rome raiders, and most of there members are banned for duping or griefing (superiorob, boo_mac, onder, jobelspice) later that day with only mijo6000 and tkalash living to tell the tale. Some of the groups members find ways to dupe and become the first players to be banned because of duping. Soon after many people are muted and banned being one of the most toxic days in mcatlas's history.
 
 **May 19th** Troubles in Ireland, British colonizers in Donegal march through the town of Shamrock, war breaks out, with Shamrock gaining reinforcements from Eurasia, and the British and members of Atlantic are defeated and they retreat for now. Nero starts works on the great wall of Shamrock, to slow a British invasion.
 
