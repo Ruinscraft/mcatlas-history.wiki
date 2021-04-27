@@ -3,3 +3,5 @@ AkselHolmsted, more commonly refered to as Aksel or sometimes Askel, is the mayo
 Altough irrelevant today, he used to be much a much more important figure in the early months of the server, such as playing a key part in the creation of Europa, running it for a time, being diplomatically important in the original Scandinavia and owning the second. On top of that, Aksel led projects such as the Europath and the Copenhagen-Vienna ice highway. Being the mayor of Copenhagen, Aksel was one of the three founding players of the second and third Europas. 
 
 After falling from relevancy, Aksel released many books through Ink throughout 2020 and 2021.
+
+(Aksel write something about the scandinavian royal family tomorrow kthx)
