@@ -45,6 +45,8 @@ Later that day, Copenhagen re-joined Europa which was now called EU and was rule
 
 Hours turned into days. Days turned into weeks. Copenhagen Was The only active town in the entire nation and started to become isolated from the outside world. Even esbjerg started to become inactive, and everything was suddenly silent. Time had paused in Denmark, as the world evolved around it. Then, Copenhagen decided to claim parts of Skåne on August 29th, and there was suddenly light at the end of the tunnel.
 
+### With the end of the Confusion Era, Copenhagen has left the Golden Age and entered the Middle Ages.
+
 ## The Scandinavain Era
 
 On July 30th, Copenhagen was invited to join Sweden. Despite the whole denmark-sweden rivalry, it was way better than Egypt, so Copenhagen joined.
@@ -72,3 +74,39 @@ So pissed, in fact, that he hired _69420_ to trick Aksel into teleporting to Ant
 Abraxis luckily gave some new gear to Aksel, but a lot of historical items were lost that day. On October 6th, a new project to connect Vienna and Copenhagen with an ice highway was started and it was finished the day after. Esbjerg was so inactive at this point, that they only has one citizen left.
 
 Europa went into decline again while Germany grew and grew. Aksel was still so mad at moust, that he decided to build a huge wall and grief Berlin. Aksel was of course banned, and upon joining again Copenhagen was kicked from Europa. So, Copenhagen is back to depression and Europe was in shambles.
+
+### Second Euro Era/Unity Age Transition Period
+
+As of October 16th, 2019, Copenhagen had managed to develop hate against the two very nations it helped found the previous month. On October 22nd, the leader of Yugoslavia, Ciao000000, had apparently heard of Copenhagens new hate against Europa. He reached out to discuss making a new _communist_ danish nation.
+
+MCAtlas global chat, 2019-10-22, 15:54 GMT +2
+
+[Belgrade, Yugoslavia] [Member] ciao000000 > at t spawn
+
+[Copenhagen] [Member] AkselHolmsted > but i still dont think i can rule a nation
+
+[Belgrade, Yugoslavia] [Member] ciao000000 > you can with our help
+
+[Belgrade, Yugoslavia] [Member] ciao000000 > do you have active people?
+
+[Copenhagen] [Member] AkselHolmsted > nope, only me
+
+[Belgrade, Yugoslavia] [Member] ciao000000 > come lets destroy the european flag there (Refering to one of the Europa banners gifted by Abraxis_97)
+
+[Copenhagen] [Member] AkselHolmsted > idk, its kinda historical
+
+[Copenhagen] [Member] AkselHolmsted > its been there since august (It had been there since July)
+
+[Belgrade, Yugoslavia] [Member] ciao000000 > no, we need to break it and to add a bright red star at the center of the cross (Refering to the flag of Copenhagen)
+
+One of the three Europa banners gifted by Abraxis_97 on July 14th was burned that day, as well as the large Europa flag flying next to the danish one at spawn. The other two Europa banners were kept a secret from Ciao. That event was followed by a trip to Belgrade, a tour of the city and a boat ride down the Danube. _The Socialist Republic of Denmark_ was being seriously considered, while the German Empire attemted multiple times to get Copenhagen back. Eventually, the idea was scrapped and Copenhagen joined the New Atlantica Pact on October 26th, where they would stay until November 2nd.
+
+### As Copenhagen begins to rebuild its former bonds and traditions, the Middle Ages end and the Renaissance begins.
+
+## The Unity Age
+
+Copenhagen joined the NAU for the sole reason that "they seemed peaceful". With the increasing strenght of the German Empire, europe was under more pressure than ever. _A new age for all of MCAtlas had begun._ As stated in the book _CPH's History 3_, "Europe was a pile of dry wood and the German Empire was a match. The NAU might just have been a way to walk away from the fire that was about to start."
+
+Europa had collapsed by now, but Copenhagen did not feel at home in the NAU. As such, when the Austrian Empire was founded by Copenhagens long-time ally, mijo6000, on November 2nd, Copenhagen was the first town to join. November would be the beginning of a new set of allies for Copenhagen. One of these allies was Krete, led by Loxures.
+
+On November 3rd, Loxures visited Copenhagen for reasons i do not remember. Going on a tour through the city, Arstotzka being mentioned on the HRE memorial led to a talk about the city and eventually it turned out Loxures had visited Copenhagen four months earlier to give an advertisement regarding Arstotzka. As Loxures left the Copenhagen History Museum later, Copenhagen had gained a new ally.
