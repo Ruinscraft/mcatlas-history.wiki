@@ -80,6 +80,8 @@
 
 **Sep 18th** NAU becomes the largest nation, taking away towns from United States, and hits its peak at 236 players.
 
+**Sep 27th** [The Duloc Massacre](The-Duloc-Massacre) occurs.
+
 **Sep 28th** Copenhagen leaves the [German Empire](German_Empire) to join the Second [Europa](Europa), and its mayor is spawntrapped and killed by [moust4che2](moust4che2) the same day.
 
 ## October 2019
