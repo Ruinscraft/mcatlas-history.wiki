@@ -110,3 +110,36 @@ Copenhagen joined the NAU for the sole reason that "they seemed peaceful". With 
 Europa had collapsed by now, but Copenhagen did not feel at home in the NAU. As such, when the Austrian Empire was founded by Copenhagens long-time ally, mijo6000, on November 2nd, Copenhagen was the first town to join. November would be the beginning of a new set of allies for Copenhagen. One of these allies was Krete, led by Loxures.
 
 On November 3rd, Loxures visited Copenhagen for reasons i do not remember. Going on a tour through the city, Arstotzka being mentioned on the HRE memorial led to a talk about the city and eventually it turned out Loxures had visited Copenhagen four months earlier to give an advertisement regarding Arstotzka. As Loxures left the Copenhagen History Museum later, Copenhagen had gained a new ally.
+
+The Austrian Empire became Europa, being the third one. The third Euro era would not begin until November 23rd, though. Things would go quietly, the Skåne region was expanded with extra buildings such as the Dark Oak Repopulating Center and CFC, and on November 20th the Copenhagen History Museum greatly expanded its lower floor.
+
+## The Third Euro Era
+
+Built on the 16th of October, 2019, the Berlin wall seperated Berlin and Copenhagen harshly. This would change. On November 23rd, 2019, the wall would be torn down as a part of an attempt to improve relations with Berlin. Loxures was there to document the event and it was written about in the greek newspaper of _Hellenic Times._ moust4che2 mostly ignored the decision, but Malyesa, who was a citizen of Berlin, made signs on the other side calling for peace. In the end, relations between Copenhagen and Berlin were (mostly) neutralized.
+
+Alas, Europa was dying once more. At an unknown time a few weeks earlier, Copenhagen had befriended EggzOnToast from East Berlin. This friendship would be shown in yet one of the biggest constructions in Copenhagen; The North German Harbor. On November 24th, EggzOnToast suggested that Copenhagen gave them a small panhandle to the coast, as they were landlocked. (Why would that matter? This is a minecraft server.) Copenhagen agreed, and both agreed on building a harbor around the panhandle, shared by both towns.
+
+On top of that, on the night two pretty important players from Copenhagens early history were coincidentally on at the same time: Casualgamer487 (Former owner of Stroby) and S0meth1ng (Former king of the HRE).
+
+But as Europa died, Copenhagen and East Berlin would be forced to move.
+
+## The Yugoslav Era
+
+Copenhagen joined Yugoslavia, along with East Berlin on November 29th. Yugoslavia was likely the most indecisive nation. ever. Throughout the time Copenhagen was in it until December it had a bunch of names such as Yugoslavia, Eastern_Bloc, Albanian_Empire, North_Sea_Empire and Scotland. But there were more important things during that period. Oh, so many more important things.
+
+On December first, a small unclaimed micronation called Ladonia, formally Königliche Republik Ladonia. Turns out, it was made by Loxures and someone named SheepOfSteel14. Much more importantly, was the events of December 2nd.
+
+And mijo, if you are reading this, you know what i am about to say.
+
+Mijo6000 got bored and sold Vienna to the Germans, after which it was immidiately destroyed. Mijo moved to the United States to not be seen for a long time. Europe was left behind to be conquered by the Germans.
+
+That night, Copenhagen went silent, not a soul would be online to see the bright blue text in that chat that would appear that day.
+
+_A new day is here! Taxes have been collected!_
+
+**_EsbjergHolyCity couldn't afford to remain a town._**
+
+### With Vienna and Esbjerg gone, Copenhagen would enter its final chapter of history. The Late Age begins here.
+## The Post-Esbjerg Era
+
+As the sun rose over Copenhagen the next day, Esbjerg was looted, claimed and left in ruins. To make matters worse, Copenhagen could still not claim the remainder of Fyn because of the bane of Copenhagens existence; **_That god damn claim limit._**
