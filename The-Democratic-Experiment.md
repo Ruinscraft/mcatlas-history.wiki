@@ -5,13 +5,13 @@ During the early days of the Age of Autocracy, Pumfee, and phottooo, former Demo
 
 Prominent faces of the Democratic Experiment
 
-Pumfee - Head of the French Soviet People's Republic
+[Pumfee](Pumfee) - Head of the French Soviet People's Republic
 
 Phottooo
 
-Khrusch - Former Leader of the Soviet Union (October 2020-Febuary 2021)
+[Khrusch](Khrusch) - Former Leader of the Soviet Union (October 2020-Febuary 2021)
 
-Daffyhat - Former Leader of the Soviet Union (Febuary-March 2021) Former Co-Leader (October 2020-Febuary 2021)
+[Daffyhat](Daffyhat) - Former Leader of the Soviet Union (Febuary-March 2021) Former Co-Leader (October 2020-Febuary 2021)
 
 JohannesMir3v - Leader of Eastern Iceland and Democracy Fanboy
 
