@@ -4,4 +4,4 @@ Altough irrelevant today, he used to be much a much more important figure in the
 
 After falling from relevancy, Aksel released many books through Ink throughout 2020 and 2021.
 
-Under the Second Scandinavia, Aksel was part of the Scandinavian royal family; Av/Af Vendsyssel. Considering Aksel is the first name of AkselHolmsted, that would make the full title _Aksel Holmsted Af Vendsyssel_.
+Under the Second Scandinavia, Aksel was part of the Scandinavian royal family; [Av/Af Vendsyssel](Af-Vendsyssel). Considering Aksel is the first name of AkselHolmsted, that would make the full title _Aksel Holmsted Af Vendsyssel_.
