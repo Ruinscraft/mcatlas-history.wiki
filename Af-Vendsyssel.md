@@ -1,0 +1,3 @@
+_Af Vendsyssel_ (Av Vendsyssel in Swedish) was the dynasty of the royal family of the second Scandinavia. The dynasty dates back to early January 2020, and is currently held by the two players that made up the royal family of Scandinavia at the time; _Aksel Holmsted Af Vendsyssel_ (AkselHolmsted, former king of Denmark and irl dane) and _Julie Wolfy Av Vendsyssel_ (Wolfyjulie, former Queen of Sweden and irl swede). The Royal family of Scandinavia was created at the time of Sweden merging into Denmark, forming Scandinavia. 
+
+The name comes from the Danish/Swedish Af/Av, meaning _of_ followed by Vendsyssel, which was the location of the parliament of Scandinavia.
