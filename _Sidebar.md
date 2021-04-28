@@ -219,6 +219,7 @@
  * [House Auchimonde](House-Auchimonde)
  * [House Grantdrew](House-Grantdrew)
  * [House Elaine (empty)](House-Elaine)
+ * [Af Vendsyssel](Af-Vendsyssel)
 ### Religions and Cults
  * [Islam](Islam)
  * [Church of The Rose (empty)](Church-of-The-Rose)
