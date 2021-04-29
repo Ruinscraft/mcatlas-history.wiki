@@ -26,4 +26,4 @@ Malyesa disbands Rome.
 ***
 
 4/18/21
-superiorob and onag recreate Rome, as of 4/25/21 it has 46 members.
+superiorob and onag recreate Rome, as of 4/29/21 it has 100 members.
