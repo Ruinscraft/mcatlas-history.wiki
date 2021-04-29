@@ -260,6 +260,8 @@ Kamiheartlemon quits MCATLAS until Early 2021, putting death044 in charge as de-
 
 **Early-Mid February** Pumfee agrees to merge with the Soviet Union, ending the French SSR. As a result of this the Soviet Union passes 250 members after having dipped below it.
 
+**Feb 21st** "Saharan Ocean" construction begins, made by several players like FrenchieCB, Traitorlord, 4014 or PiratedData, it will cover a large portion of the Saharan Desert and will reach the town of "Maghreb" at it's greatest Extent, it's rolled back a few days later by RoyalKingkb.  
+
 **Feb 27th** [Pumfee](Pumfee) gets kicked from the [Soviet Union](Soviet-Union)and creates Imperial [France](France). It immediately gains Realm status and reaches 80 citizens.
 
 ## March 2021
