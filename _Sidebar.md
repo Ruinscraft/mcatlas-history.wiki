@@ -79,6 +79,7 @@
  * [Columbia](Columbia)
  * [Eastern Asia](Eastern-Asia)
  * [Eurasia](Eurasia)
+ * [Europa](Europa)
  * [France](France)
  * [German Empire](German-Empire)
  * [Holy Roman Empire](Holy-Roman-Empire)
