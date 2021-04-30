@@ -1,0 +1,6 @@
+**_Europa_** was a series of nations titled Europa, that existed primarily throughout 2019.
+## The First Europa
+
+On July 14th, 2019, the nations of Alemannia and Osterreich agreed to merge. As the merge was about to happen, multiple towns throughout Europe were invited to join the nation that would be created. As the towns left their respective nations and joined Alemannia, the name of the new nations was discussed. European_Union was suggested by many, but roughly 10 minutes after the merge, the name was chosen to be Europa. 
+
+The nation, led by Abraxis_97 with equal power from mijo6000, would grow very quickly in size and become the biggest nation on the server for some time, until the king, Abraxis_97 left the server and let a player known as "Vanity" take their place on July 26th. The nation was renamed to France, which multiple players, primarily [AkselHolmsted](AkselHolmsted) complained about. In response, [AkselHolmsted](AkselHolmsted) was made king of the nation in a _Let's see how well you do as king, then_ move. Vanity's town of [Lyon](Lyon) was kicked and the nation died out. Aksel's town of Copenhagen left the nation on July 29th, and CreateAlex was assumably made king. The nation was renamed to EU and existed with a dwindling population for a few weeks.
