@@ -20,5 +20,5 @@ Through September and October 2020, it would maintain a position as the biggest 
 
 Under Gamer, further stagnation arose and eventually he realized major changes had to be made. On March 3rd, 2021, Gamer renamed Eurasia to Illyria.
 
-Illyria was disbanded on April 7th, 2021.
+Illyria was disbanded on April 7th, 2021, merging with the German Empire
 ***
