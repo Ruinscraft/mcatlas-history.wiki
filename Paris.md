@@ -9,7 +9,7 @@ Currently, Paris is one of the wealthiest cities on MCAtlas and overall is the s
 ***
 ## History
 Paris was a major city of the Soviet Union before breaking off.
-
+Paris joined the British Empire, with rapidly dwindling of a population.
 ***
 
 ### Quotes from players
