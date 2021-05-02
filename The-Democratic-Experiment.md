@@ -5,9 +5,9 @@ During the early days of the Age of Autocracy, Pumfee, and phottooo, former Demo
 
 Prominent faces of the Democratic Experiment
 
-[Pumfee](Pumfee) - Head of the French Soviet People's Republic
+[Pumfee](Pumfee) - Head of the French Soviet People's Repu[blic
 
-Phottooo
+[Phottooo](phottooo) - Prominent figure, and partisan of the experiment, PM of the Former USSR (December 2020-March 2021)
 
 [Khrusch](Khrusch) - Former Leader of the Soviet Union (October 2020-Febuary 2021)
 
