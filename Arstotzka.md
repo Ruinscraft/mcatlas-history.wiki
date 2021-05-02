@@ -1,7 +1,7 @@
 [WIP]
 ***
 # Overview
-A landlocked town in Central Western Russia with only a few members lead by [Marshal KrazyKroww](KrazyKroww). The town was named after the nation of Arstotzka from the game Papers, Please. It is not bordered by any other town but there are nearby towns such as the Rogovo, [Bruh](Bruh), and Bananaland. The town is part of the [USSR](USSR).
+A landlocked town in Central Western Russia with only a few members lead by [Marshal KrazyKroww](KrazyKroww). The town was named after the nation of Arstotzka from the game Papers, Please. It is not bordered by any other town but there are nearby towns such as the Rogovo, [Bruh](Bruh), and Bananaland. The town was part of the [USSR](USSR).
 ***
 # History
 The town was originally formed in mid-July 2019, and Marshal KrazyKroww was one of the original founding members. The town started to grow, and as it grew a new player joined McAtlas for the first time by the name of [Loxures](Loxures). He had ambitious ideas for the town and it expanded with new buildings and a whole underground storage system with a work-in-progress aquarium all cleared out underground. Two of the other original founders had quit McAtlas and left Arstotzka for KrazyKroww. The town was closed off and private a lot of the time, as Loxures and KrazyKroww started to work on the United Federation of Towns, but the project was scrapped as KrazyKroww went inactive for a long time. Consquently, the town of Arstotzka fell and from it's ruins rose Van Weezer City.
