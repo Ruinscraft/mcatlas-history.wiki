@@ -1,6 +1,6 @@
 Phottooo is a player that is currently in the unofficial co-mayor and builder of Krasnodar, German Empire.
 Phottooo has been in many towns, sneaking his way into power, being as far as PM of the SU for approximately 2 months.
-He has built, and helped out the building of countless towns such as Leningrad, Amsterdam, Leningrad, Tulcea, and currently Krasnodar.
+He has built, and helped out the building of countless towns such as Leningrad, Amsterdam, Leningrad again, Tulcea, and currently Krasnodar.
 Phottooo's ideology is Revisionism, and is a Socialist-Syndicalist; yet he follows the Party platform of [Pumfee](Pumfee), ideologically Marxism-Leninism-Pumfeeism.
 Krasnodar is currently the joint work of Pumfee, and phottooo to create a utopian socialist town, with wide roads.
 ## Phottoooism
