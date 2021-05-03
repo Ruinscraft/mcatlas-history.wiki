@@ -1,7 +1,7 @@
 ***
 ![Rome In The Night - Picture by TheTrueMunchkin](https://i.imgur.com/sS4Ir1D.png)
 ***
-# Overview
+# Overview (Outdated)
 
 Rome is the capital of the Roman Republic, owned by [Malyesa](Malyesa) (previously owned, and partially built up by, bottlecqp). Before being in the Roman Republic, Rome was in the [German Empire](German-Empire) as well as being the capital of the large fallen nation of Italy (the old one owned by bottlecqp). Its builds are mostly made of sandstone, brick, and dark oak, with some quartz.
 
@@ -25,7 +25,7 @@ On July 6th, Malyesa dropped all but 3k of her gold and gave away most of her ra
 Malyesa disbands Rome.
 
 4/18/21:
-superiorob and onag recreate Rome on 4/18/21. It quickly grows to over 100 members, easily surpassing botted Rome's peak and becoming the largest town on MCAtlas.
+[superiorob](superiorob) and [onag](onag) recreate Rome on 4/18/21. It quickly grows to over 100 members, easily surpassing botted Rome's peak and becoming the largest town on MCAtlas.
 
 ***
 
