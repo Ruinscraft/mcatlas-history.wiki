@@ -23,7 +23,9 @@ On July 6th, Malyesa dropped all but 3k of her gold and gave away most of her ra
 
 7/13/20:
 Malyesa disbands Rome.
+
+4/18/21:
+superiorob and onag recreate Rome on 4/18/21. It quickly grows to over 100 members, easily surpassing botted Rome's peak and becoming the largest town on MCAtlas.
+
 ***
 
-4/18/21
-superiorob and onag recreate Rome on 4/18/2021. It quickly grows to over 100 members, easily surpassing botted Rome's peak and becoming the largest town on MCAtlas. The city is being rebuilt and new buildings are being added.
