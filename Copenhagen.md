@@ -36,6 +36,8 @@ July 13th went slowly. Copenhagen claimed as much as they could before Esbjerg t
 
 July 14th started as any other day. The HRE was still dead though, so not that much happened. Until Aksel got a message saying that Austria and Alemannia would merge and if Copenhagen wanted to join. After answering yes, Copenhagen was in Austria for a few minutes where the name if the new nation was debated, and then the famous light blue text arrived, an idea to unite Europe, an idea to cooperate, Europa was born. After a few minutes, people were invited to Schwyz to get 3 European banners each. Copenhagen now had the 3 Europa flags, one is now in the museum, one is on the Kattegat tower and the final one was burned by ciao.
 
+https://imgur.com/a/RazfCmB _Europa statue, built Late July_
+
 The second floor of the Kattegat tower was dedicated to a meeting room for Europa, but was never used. There was however at one point scheduled a meeting in Schwyz that never became reality. Copenhagen Was The fourth largest town in the nation, with 8 citizens at the time, and the town was expanded heavily. West Copenhagen was now a thing and the two areas were sepperated by an artificial river. The UN building was built in Vienna, and Aksel helped a lot, this being the first interaction between Copenhagen and Vienna. Copenhagen started claiming a tiny part of northern Germany, and the Stroby base was covered in vines. Esbjerg started building many skyscrapers, but on July 26th, Abraxis took a break from the server and Vanity became ruler. This was bad, as Vanity changed the name of Europa to France. The nation was dying, and Aksel complained about the whole France thing. Vanity gave the ruler position to Aksel, saying "Let's see how well you can handle it" and then "So, what are you gonna do now?" followed by Vanity's town, Lyon, getting kicked from the nation. The nation was still dying an there was nothing left to do for Europa...
 
 ## The Confusion Era
@@ -52,9 +54,11 @@ Hours turned into days. Days turned into weeks. Copenhagen Was The only active t
 
 ## The Scandinavain Era
 
-On July 30th, Copenhagen was invited to join Sweden. Despite the whole denmark-sweden rivalry, it was way better than Egypt, so Copenhagen joined.
+On August 30th, Copenhagen was invited to join Sweden. Despite the whole denmark-sweden rivalry, it was way better than Egypt, so Copenhagen joined.
 
-After a few minutes in, Aksel suggested that the nation should be renmaed to Scandinavia as it had both Stockholm, Oslo and Copenhagen. The leader of Sweden, Victim__, liked this idea and the nation was renamed to Scandinavia. It was not long before Aksel started building in Skåne and pallning new paths to Oslo and Stockholm.
+After a few minutes in, Aksel suggested that the nation should be renmaed to Scandinavia as it had both Stockholm, Oslo and Copenhagen. The leader of Sweden, Victim__, liked this idea and the nation was renamed to Scandinavia. It was not long before Aksel started building in Skåne and planning new paths to Oslo and Stockholm.
+
+https://imgur.com/a/NN2hYIZ _Scandinavian millitary flag flown over Copenhagen, August 30th_
 
 On September 1st, The path that was connecting Copenhagen and Gothenburg was extended to Oslo, and a poll was made on the discord on what route to use to connect Stockholm, Option C and F winning. The next day, a project was started in Skåne to build a history museum that would serve as a way to keep historical items and write down the towns history, and as the building was finished the entire history before this point was written down. Everything after September 2nd has been documented in the museum itself.
 
