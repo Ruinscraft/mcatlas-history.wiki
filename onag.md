@@ -1,6 +1,6 @@
 [Name History](https://namemc.com/profile/onag.2)
 
-onag, more commonly known as ark_van_corona, is a well-known player in MCAtlas.
+onag, previously known as ark_van_corona, is a well-known player in MCAtlas.
 
 ### Tehran
  onag was the mayor of Tehran and the builder of the largest wheat farm in MCAtlas (found right next to Trident)
@@ -17,3 +17,9 @@ onag moved to Lithuania to be closer to Leningrad.
 
 ### Alsace
 onag disbanded Lithuania and created the town of Alsace after leaving the Soviet Union to join the newly created nation of France. He is an assistant in the nation, with the title of Grand Duke.
+
+### Grosseto
+onag created Grosseto in preparation of taking [Rome](Rome) when it would fall, but gave up his plans to join [superiorob](superiorob)'s Rome for assistant Rank.
+
+### Rome
+Rome is the first town he was in where he isn't Comayor or Mayor since early July 2019.
