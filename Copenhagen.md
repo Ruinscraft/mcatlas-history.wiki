@@ -19,6 +19,9 @@ There was no reason not to take advantage of that, and Copenhagen was founded wh
 
 It is the 7th of July, and Ansel joined the server to continue building Copenhagen, but quickly noticed something was off... CasualGamer487 had left Copenhagen to found Roskilde which later changed name to Southern Zealand and then to Koge during that day. A small settlement was already there when Aksel got online, a small Hut of dark oak planks, which Casual had brought to Copenhagen the day before. Luckily Casual had left a few trees in Copenhagen which stand there to this day. The 2 towns naturally started building more to seem better than the other side, and Aksels house, The Diorite building near spawn, the crafting room and the dark oak cottage were built on this day. Aksel had making his own nation in mind, but eventually gave that up after being invited to join the Holy Roman Empire. At the end of the day, the farm was finished as well as Alfreds house.
 
+https://imgur.com/a/KGuxZON
+_First Screenshot of Copenhagen, July 7th_
+
 The night passed and it was the eight of July. Koge had become Stroby and their base was finished, which can also still be seen in Copenhagen. A small town had also appeared in Jutland called EsbjergHolyCity, but eh, how would they affect Copenhagen in any way. The Helsingborg fortress and the weird Clay building were finished and Copenhagen now had a decent urban area.
 
 On July 9th, Aksel visited Paris for the first time and gave scriptweilder a shield that they may keep may not have today. Copenhagen also expanded to cover almost all of Zealand and a small brick building was built where the Lego shop is today, resembling Roskilde Domkirke. Esbjerg was growing at an alarming rate and the citizens of Copenhagen had their first suspicions that one day they would become rivals.
