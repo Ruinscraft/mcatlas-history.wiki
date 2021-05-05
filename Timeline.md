@@ -50,6 +50,8 @@
 
 **Aug 2nd** China overtakes United States as the largest nation.
 
+**Aug 3rd** Europa has another change of ownership. As Copenhagen leaves, CreateAlex is assumably made king.
+
 **Aug 6th** Canada quickly takes towns from United States to become the largest nation, overtaking China.
 
 **Aug 11th** [Rome](Rome) is founded by bottlecqp.
