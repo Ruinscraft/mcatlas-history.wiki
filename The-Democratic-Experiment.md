@@ -7,9 +7,9 @@ A historical timecapsule of the Democratic Experiment is still continuing proudl
 
 ### Prominent faces of the Democratic Experiment
 
-[Pumfee](Pumfee) - Head of the French Soviet People's Republic
+[Pumfee](Pumfee) - Head of the French Soviet People's Republic, and Secretary of the New Soviet Union
 
-[Phottooo](phottooo) - Prominent figure, and partisan of the experiment, PM of the Former Soviet Union (December 2020-March 2021)
+[Phottooo](phottooo) - Prominent figure, and partisan of the experiment, PM of the Former Soviet Union (December 2020-March 2021), and Gen Sec of the New Soviet Union
 
 [Khrusch](Khrusch) - Former Leader of the Soviet Union (October 2020-Febuary 2021)
 
