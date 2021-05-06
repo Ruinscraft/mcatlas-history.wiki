@@ -3,7 +3,7 @@ The Democratic Experiment refers to the different democratic policies, towns, na
 
 During the early days of the Age of Autocracy, Pumfee, and phottooo, former Democratic Champions, advocated and argued for a review on Democratic practices in The German Empire. Having consulted with the other leaders of the German Empire, they were approved by leadership to establish a Representative Democracy in the French-Soviet revival town of [Krasnodar](Krasnodar), where town members may engage in the classical democratic style used by the late Soviet Union, all for the purposes of historical appreciation and scientific study for better advancement of semi-Autocratic nations around the world.
 
-A revival of the Democratic Experiment is still continuing in the town of Krasnodar.
+A historical timecapsule of the Democratic Experiment is still continuing proudly in the town of Krasnodar.
 
 ### Prominent faces of the Democratic Experiment
 
