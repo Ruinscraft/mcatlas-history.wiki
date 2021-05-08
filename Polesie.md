@@ -1,4 +1,4 @@
-**Polesie** is a town owned by Jengordyn. It was started on August 11th 2020 as "Korytarz_Bałtycki" (with the ł absent). It was then renamed to "Gdynia", after the [real-life town in Poland](https://en.wikipedia.org/wiki/Gdynia). It was initially located on terrirories previously occupied by East Berlin. For the longest time, Polesie has been a member of [Eurasia](Eurasia), but has since abandoned nationhood and pursued a policy of neutrality.
+**Polesie** was a town owned by Jengordyn. It was started on August 11th 2020 as "Korytarz_Bałtycki" (with the ł absent). It was then renamed to "Gdynia", after the [real-life town in Poland](https://en.wikipedia.org/wiki/Gdynia). It was initially located on terrirories previously occupied by East Berlin. For the longest time, Polesie has been a member of [Eurasia](Eurasia), but has since abandoned nationhood and pursued a policy of neutrality.
 ***
 Territory
 
@@ -16,4 +16,6 @@ On 25th of November 2020, Gdynia left Eurasia to join the rising nation of Roman
 
 Relocation
 
-Due to percieved ugliness of the town and lack of residents, Jengordyn decided to move the town elsewhere. The new location was the westernmost point of Belarus, near the real-life town of [Brest](https://en.wikipedia.org/wiki/Brest,_Belarus) and the [Bereza Kartuska prizon](https://en.wikipedia.org/wiki/Bereza_Kartuska_Prison). The town is being reorganised with the plan to build a mansion there.
+Due to percieved ugliness of the town and lack of residents, Jengordyn decided to move the town elsewhere. The new location was the westernmost point of Belarus, near the real-life town of [Brest](https://en.wikipedia.org/wiki/Brest,_Belarus) and the [Bereza Kartuska prizon](https://en.wikipedia.org/wiki/Bereza_Kartuska_Prison).
+
+The town was disbanded on May 5th 2021 due to Jengordyn leaving the server after being disappointed with the Weekend War.
