@@ -213,6 +213,8 @@
  * [The Great Pyramid of Meereen (empty)](The-Great-Pyramid-of-Meereen)
  * [The Temple of The Harpy (empty)](The-Temple-of-The-Harpy)
  * [The Copenhagen History Museum](The-Copenhagen-History-Museum)
+ * [The Institute of Agriculture](The-Institute-of-Agriculture)
+ * [The Grand Adygea Mosque](The-Grand-Adygea-Mosque)
 ### Dynasties, Houses, and Families
  * [Von Bohema](Von-Bohema)
  * [House Progetovič](House-Progetovič)
