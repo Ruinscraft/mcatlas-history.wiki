@@ -1,0 +1,1 @@
+The Institute of Agriculture is one of the central Administrative Buildings of Catboy Krasnodar for the Soviet Union. The Institute of Agriculture is the current party headquarters of the CPSU. The institute pertains to agricultural sciences and development, as well as land management and collectivization development.
