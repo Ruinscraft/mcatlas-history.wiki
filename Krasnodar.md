@@ -2,4 +2,4 @@ Krasnodar is a Soviet city founded on April 11, 2021 by [Pumfee](Pumfee), Giga_H
 
 ![](https://cdn.discordapp.com/attachments/807065189710168105/831410977572388864/2021-04-12_23.59.41.png)
 
-The official administration of Krasnodar is working as it calls itself, for the goal of soviet socialist societal reconstruction, and the return of soviet economic order and prosperous living standards. The official ideology of Krasnodar and the CPED is Marxism-Leninism-Pumfeeism.
+The official administration of Krasnodar is working as it calls itself, for the goal of soviet socialist societal reconstruction, and the return of soviet economic order and prosperous living standards. The official ideology of Krasnodar and the CPED is Marxism-Leninism-Pumfeeism-Maoism and Pumfee Kitty Thought.
