@@ -1,0 +1,1 @@
+The Grand Adygea Mosque is a large Islamic worship center in Krasnodar by and for the Catboy Adygea peoples of the North Caucasus. It is a large crème and midnight gray-colored classical Ottoman style Mosque and a central monument of Krasnodar.
