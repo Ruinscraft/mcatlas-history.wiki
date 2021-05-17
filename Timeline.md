@@ -240,6 +240,8 @@
 
 **Sept 30th** Ink starts its ultimate advertisement campaign. https://ruinscraft.com/threads/join-nowwww.24182/
 
+**September 2020** Soviet Union is formed after a split from Eurasia, after Khrusch was disappointed after the slow move to dictatorship under The Center Party, and no progress being made whatsoever in the nation, with nothing being done for months, and with regards to democracy, and anything be done.
+
 ## October 2020
 
 **Oct 4th** [Soviet Union](Soviet-Union) passes [Eurasia](Eurasia) in total residents.
