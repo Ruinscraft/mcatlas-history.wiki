@@ -1,19 +1,33 @@
-# General Summary
+# Directory
+## Part 1: General Summary
+## Part 2: Detailed History
+## Part 3: Eyewitness Accounts
+## Part 4: Conclusion and Resources
 
-The Crimean Khanate is a Crimean Tatar Turkic state in presens day Crimea/East Ukraine. The first Khanate was born after the Golden Horde dissolves in late April of 2020. At this time, Diamamente (Giray) the grandson of the Mongol Empire leader, passed the city to Arbiter404 (Giray) and quit McAtlas. It existed for two months until The Siege of Sevestapol, when it was christianized and ruled for 5 months by The order of the Brown Knights of Sevestapol, a European Christian Communist Order supporter by Kyiv. From late January till March 11th, it sat unclaimed and Arbiter then Decided to move there via a land ridge, and reclaim his rightful title as ”Khan of the Girays”. Present say it is an independent city with 10 residents, and it’s notable buildings are the Kara Deniz Mosque and the Obelisk of Tkalash.
+`Insert future video link`
 
-# Details and Accounts
+# Part 1: General Summary
+Crimea has been inhabited in McAtlas by 5 distinct ethnic groups and 6 religions, as well as 10+ governments. It’s history starts as early as the second day McAtlas was opened, founded by various tribes of Sycthians. After that many Turkic people settled there, and eventually a crusade was led that pushed many Muslim Turks out of Crimea, and replaced them with Russian Pagans. It’s recent history is characterized by a revival of both Muslim and Christian works of art, language, literature, history, and architecture by Arbiter404. It continues to change and develop to this day. <insert future SS state>
 
-While the full story of the founding of the Crimean Khanate are on Arbiter404’s page, a detailed personal account will be briefly out here for context
+# Part 2: Detailed History
+1. Ancient Crimea
+2. Bronze Age Crimea
+3. Turkish Crimea
+4. Crusader Crimea
+4. Genoan Crimea
+5. <Insert SS Crimea soon>
 
-`Arbiter404’s account`
+*1. Ancient Crimea 
+(July-August 2019)*
+***
+The dawn of Crimea according to the Wayback Machine (waybackmachine.com), started on the second day of McAtlas, July 2nd. Physical artifacts of this race of Ancient Crimeans stands today at the “Signs” monument. Someone had fortified the shore with wood, left stone brick pillars, and added signs left to the future owners. This has been hypothesized as “the X man”. The X man from this point on is refereed as the first and original builder in Crimea. He made the first city, Sevestapol, on that day of July 2nd. There is no official author of the signs, but everyone I interviewed who ever lived in Crimea said the signs have always been there, and predates them. Even the mayor of Samsun, who joined in August 2019, says that even he knew that those signs were there before him. The X man has two major contributions, the signs, and the Road System. Though today it’s made of sandstone and stone brick slabs, it was made of stone slabs and stone brick slabs up until March 2021, when Arbiter404 ripped it up and changed it to sandstone. The style is the same, and most of the original blocks are untouched, but it has been altered indefinitely to fit the towns current  architectural style. The Signs also mention the road system as he takes credit for this. This is the only link to the creator of the roads that we know, so we attribute it to him. Although this time period is short, it is the least documented and least well known era of Crimea. Archeological digs in the “Center Pit”, have yielded no artifacts, but have shown proof of man made tunnels, mines, and blank signs holding back water elevators. This concludes this era. New findings will be in Bold and edited to be out below this.
 
-Both khanates were never rich or famous, but it supported a small active community, especially in the first one. Back In late April of 2020, I became a political rights activist after the country of Russia claimed a lot of former Turkish lands in Asia and Anatolia. I protested this along with people like DarkxFast and Hamburgerzombie. We spent 2 weeks, online every day, standing in Lenningrad from 9 am to 4 pm CST, shouting “**JUSTICE FOR TURKS**”. After the second week, they got tired of us and tired to pvp us out. Instead we moved to the Caucus region, where we got the idea from a hermit player known as GotchaB to make the Crimean Khanate. Since I was the 4th gen great grandchild of Demandaquand, the Mongol Emperor, AND I was in the house of Giray, I was qualified to lead a Turkic state in the name of the Khan. So I did. Long story short, the brown knights sieges the city for 2 hours, and after they booted us, they destroyed over 70 percent of all our buildings we built. The legacy of the Knights are so strong, Only 4 out of the 12 buildings currently on the island are Crimean Tatar. To this day is strive to make a place a where both Slavs and Turks can live in peace under allah and his prophet muhamahad (peace be apon him).
+<Insert signs photos>
 
-`DarkxFast’a testimony`
-(Copied and pasted from chat)
+*Part 2: Bronze Age (September 2019-October 2019)*
+***
+This era of the late beginnings of McAtlas was a confusing one. Most evidence of the Scythians are secondhand accounts, but better supported than the claims in Ancient Crimea. After the mysterious disappearance of the X man and Sevestapol in late August 2019, a tribe of new players known as the “Scythians”, were a town less group who lived in the Wilderness of Crimea. A nomadic group, they lived in the tundra of Russia originaly according to one of their leaders, and lived there for a month. They raped the land of all trees and coal, and after a month, they left to new lands. They were more like raiders than conquers. But the fact that they never claimed it with a town, proved to be a great thing for archeology, as they buried chests deep underground to avoid raiders. Two of these have been recovered since, and shows their level of technology. They mostly had wooden and stone tools, with a iron sword and leather gear. They left no above ground buildings, and the only artifact that was named was a block of wood named “Scythian carved doll”, found under a tree in the very high north of Crimea. We can only imagine what it would look like. In conclusion, the Bronze Age has a unsavory nickname of the “Ass Blaster Age”, due to the amount of TNT strip mining and removal of almost all native Crimean trees. To this day, this still effects the landscape and the economy.
 
-While I remember most of it, It’s kind of Arbiters thing to catalog stuff, but I’ll give it a try. I remember after the great horde age, we hopped towns, me arbiter and kisomisosoupu, and sometimes hambburgerzombie. We stayed in Russia and the caucus, and Arbiter took a stint in Nineveh for a while, then rejoined us. While I’m not royal like him, my father served diamante in the Giray dynasty, so I helped him out. We basically screwed up the first city, and even before then, I retained a settlement in Samsun. The khanate was my secondary place to live, but I had a lot of fun with arbiter and the gang. Cheers
-
-# Conclusion
-While I might add more to this, I’m tired and my fingers are sore from typing. More info can be found at the National Musuem for Turkish arts in McAtlas by using the /t spawn Crimean_Khanate.
+*Part 3: Turkish Crimea (December 2019-March 2020)*
+***
+ 
