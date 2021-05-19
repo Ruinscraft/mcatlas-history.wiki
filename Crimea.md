@@ -6,7 +6,7 @@
 `Insert future video link`
 
 # Part 1: General Summary
-Crimea has been inhabited in McAtlas by 5 distinct ethnic groups and 6 religions, as well as 10+ governments. It’s history starts as early as the second day McAtlas was opened, founded by various tribes of Sycthians. After that many Turkic people settled there, and eventually a crusade was led that pushed many Muslim Turks out of Crimea, and replaced them with Russian Pagans. It’s recent history is characterized by a revival of both Muslim and Christian works of art, language, literature, history, and architecture by Arbiter404. It continues to change and develop to this day. <insert future SS state>
+Crimea has been inhabited in McAtlas by 5 distinct ethnic groups and 6 religions, as well as 10+ governments. It’s history starts as early as the second day McAtlas was opened, founded by various ancient players, and raided by Sycthians. After that many Turkic people settled there, and eventually a crusade was led that pushed many Muslim Turks out of Crimea, and replaced them with Russian Pagans. It’s recent history is characterized by a revival of both Muslim and Christian works of art, language, literature, history, and architecture by Arbiter404. It continues to change and develop to this day. <insert future SS state>
 
 # Part 2: Detailed History
 1. Ancient Crimea
