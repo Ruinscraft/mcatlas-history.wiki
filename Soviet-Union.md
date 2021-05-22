@@ -41,4 +41,4 @@ January 2021 - One Party Parliamentary Republic
 
 January 2021; Febuary-March 2021 - Two Party Parliamentary Republic
 
-March 1st-8th 2021 - Daffyhatist Authoritarian State
+March 1st-8th 2021 - [Daffyhatist](Daffyhat) Authoritarian State
