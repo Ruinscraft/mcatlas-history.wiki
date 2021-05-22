@@ -34,7 +34,11 @@ On 4/21/21, the Transcaucasian Soviet Socialist Republic [Caucasian SSR](Transca
 
 Currently, some Communist, Socialist, and Soviet, and some French remnants, are represented within the [German Empire](German_Empire) or independently throughout Europe through the Second Bolshevik Coalition lead by the Communist Party of the Eastern Deutschesreich, the reorganization of the first Bolshevik Coalition and French Communist Party within the eastern German Empire. This Union  includes the towns of Krasnodar, Georgia, Kyiv, Tulcea, Paris, and Lyskovo, and provides autonomy for these towns within Germany. For a short period, the town of Catalonia was included, but the town-region no longer exists. However, while these towns are in an organized Communist Party, these towns wish one day to break off from the German Empire, who do not share their ideals and create the Second Soviet Republic, more refined and more leftist then the last, but they still belong to the greater German Empire, which has a strong central Autocratic government, and comply with the higher authority. But the Kaiser and other government officials consult with the Second Bolshevik Coalition members on issues pertaining to national advancement and betterment.
 ## Government
+
 October-December 2020 - Multi Party Parliamentary Republic
+
 January 2021 - One Party Parliamentary Republic
+
 January 2021; Febuary-March 2021 - Two Party Parliamentary Republic
+
 March 1st-8th 2021 - Daffyhatist Authoritarian State
