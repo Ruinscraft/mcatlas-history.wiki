@@ -20,7 +20,7 @@ On March 7, 2021, The Royal court decided to abolish the short-lived monarchy, a
 
 On the 9th of April, 2021, Marshal Pumfee, his military leadership, and General Secretary phottooo agreed to disband the French Union of Soviet Republics, and the military leadership entered with the German Empire; marking the end of democracy in MCATLAS, and the last descendant to the Soviet Union falling as well.
 
-Pumfee is now the Marshal of France; and phottooo is now pretending to be the Pope of the German Empire?
+Pumfee was the Marshal of France; and phottooo is now pretending to be the Pope of the German Empire?
 ***
 
 *     Nation Name: French Union of Soviet Republics
