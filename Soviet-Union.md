@@ -39,6 +39,6 @@ October-December 2020 - Multi Party Parliamentary Republic
 
 December 2020 - One Party Parliamentary Republic
 
-January 2021; Febuary-March 2021 - Two Party Parliamentary Republic
+January 2021; Feburary-March 2021 - Two Party Parliamentary Republic
 
 March 1st-8th 2021 - [Daffyhatist](Daffyhat) Authoritarian State
