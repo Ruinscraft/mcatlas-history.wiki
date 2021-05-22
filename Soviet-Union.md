@@ -37,7 +37,7 @@ Currently, some Communist, Socialist, and Soviet, and some French remnants, are 
 
 October-December 2020 - Multi Party Parliamentary Republic
 
-January 2021 - One Party Parliamentary Republic
+December 2020 - One Party Parliamentary Republic
 
 January 2021; Febuary-March 2021 - Two Party Parliamentary Republic
 
