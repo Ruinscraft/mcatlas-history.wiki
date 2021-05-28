@@ -103,5 +103,7 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * Chunk corruptions (the two at lechograd and the two at wabaskang)
 * 450k withdraw
 * AtlasMc attack 
+### Religions and cults:
+* The Plan
 ### Others:
 * List of largest towns by residents
