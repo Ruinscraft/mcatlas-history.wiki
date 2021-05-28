@@ -38,8 +38,8 @@ Currently, some Communist, Socialist, and Soviet, and some French remnants, are 
 
 October-December 2020 - Multi Party Parliamentary Republic
 
-December 2020 - One Party Parliamentary Republic
+January 2021 - One Party Parliamentary Republic
 
-January 2021; Feburary-March 2021 - Two Party Parliamentary Republic
+December 2020; Feburary-March 2021 - Two Party Parliamentary Republic
 
 March 1st-8th 2021 - [Daffyhatist](Daffyhat) Authoritarian State
