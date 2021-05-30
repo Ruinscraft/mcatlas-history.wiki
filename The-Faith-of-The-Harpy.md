@@ -3,38 +3,35 @@
 The Faith of The Harpy is a major religion in MCAtlas. First introduced in [The Great City of Meereen](Meereen) in November 2020, The Faith centers itself around honoring and worshipping a Goddess known as The Harpy. She is known by many names, however her notoriety comes from the fact that she defeated all the other Gods and Goddesses in her realm, and claimed sole benevolent Authority. ‘Conqueror of Worlds,’ ‘The Lightning Queen,’ ‘She Who Rules the Heavens,’ all of these are titles that have been given to The Harpy over the millennia. However, She is referred to as The Harpy for the sake of uniformity. The Harpy is a female deity who rules over the domain of the sky, controls the weather, acts as the bridge between life and death by carrying souls to the next world. Not only did she singlehandedly defeat all other Gods and Goddesses, who all corrupted themselves to the core, but she also used her brains, seductive appeal, wit, charm, cunning, and brilliant mind all together. She is also the official MCAtlas Patron Goddess of Kings, Emperors, and Rulers of any kind. The Harpy Guides The Way for her devout. Unlike Islam, Christianity, or Judaism, The Faith of The Harpy does not require a memorization of exact words or phrases, nor does it demand full undeniable belief in The Harpy. Quite the opposite. The Faith of The Harpy encourages debate and discourse, and supports any who seek a little direction and freedom in their lives. The Harpy knows life sucks, God isn't going to answer your prayers, you can answer your prayers but only to an extent. The rest is up to luck and the cold hand of Life. It sucks at times, but get used to it. Don't complain, adapt, ,and focus on succeeding. The Faith of The Harpy is practical and reasonable
 
 
-__________________________________                              _____________________________________ 
- -------------------------- ' {'. '-`\,        __()__       ,/`-' .'------------------------------
-   ______________________ \`'-'-.  '.`\      / -[]- \      /`.'  .-'-'`/ ______________________
-     -------------------,'-'-._  '.  ) )    ( { ** } )     ( (  .'  _.-'-',-------------------
-      _________________ |\'- _ '.   , /      \ /""\ /      \ ,  .'  _ -'/| _________________ 
-        ---------------- \'-.   .  ; (        |-  -|        ) ;   .  .-'/---------------- 
-            _____________ `'--, . ;  {`-.      \__/      .-'}  ; . ,--'`_____________ 
-               ---------- '--`_. ;  { ^  \    _|  |_    /  ^ }  ; ._`--'---------- 
-                    _______,_.--  ;  { ^  `-'`      `'-`  ^ }  ;  --._, _______
-                          ---,_.-    ; {^                  ^} ;    -._, ---
-                            _,_.-`), /\{^,/\( ' )( ' )/\,^}/\ ,(`-._,_
-                               _.'.-` /.'   \        /   `.\ `-.'._
-                              `  _.' `       |      |       ` '._   `
-                                            /        \
-                                          .'    ``    '.
-                                         /              \
-                                         |     \  /     |
-                                         |      ||      | 
-                                          \     ||     /
-                                           .    ||    .
-                                           |    ||    |
-                                           .    ||    .
-                                            \   ||   / 
-                                             .  ||  .
-                                             |  ||  |
-                                             |  ||  |
-                                             |  ||  |
-                                             .  ||  .
-                                             \  ||  /
-                                              \ || /
-                                              
-
+          ,                                      ,
+        |\                                      /|
+     ,   \'._ ,                           ,  _.'/   ,
+     |\  {'. '-`\,      ,-._**_.-,      ,/`-' .'}  /|
+      \`'-'-.  '.`\      \*____*/      /`.'  .-'-'`/
+    ,'-'-._  '.  ) )     /`    `\     ( (  .'  _.-'-',
+    |\'- _ '.   , /     /  /""\  \     \ ,  .'  _ -'/|
+     \'-.   .  ; (      \_|^  ^|_/      ) ;   .  .-'/
+      `'--, . ;  {`-.      \__/      .-'}  ; . ,--'`
+      '--`_. ;  { ^  \    _|  |_    /  ^ }  ; ._`--'
+      `,_.--  ;  { ^  `-'`      `'-`  ^ }  ;  --._,`
+        ,_.-    ; {^    /        \    ^} ;    -._,
+         ,_.-`), /\{^,/\\_'_/\_'_//\,^}/\ ,(`-._,
+           _.'.-` /.'   \        /   `.\ `-.'._
+          `  _.' `       \      /       ` '._   `
+                        .-'.  .'-.
+                      .'    `` ^  '.
+                     /  ^ ^   ^  ^  \
+                     | ^    ^   ^   |
+                    /^   ^/    \  ^  \
+                    \,_^_/    ^ \_,^./
+                     /=/  \^   /  \=\
+                 __ /=/_   | ^|   _\=\ __
+               <(=,'=(==,) |  | (,==)=',=)>
+                 /_/|_\    /  \    /_|\_\
+                 `V (=|  .'    '.  |=) V`
+                     V  / _/  \_ \  V
+                       `"` \  / `"`
+                            \(
 The Gold Grace
 The smallest but most prestigious of the orders, there is only a single Gold Grace in each city, as they are the priestesses of prophecy. It is not uncommon for The Autarch or other leaders to consult with the Gold Grace before making any major business decisions, and the Harpy's Chosen as a whole will often consult the Gold Grace before going to war.
 
