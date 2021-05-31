@@ -1,1 +1,1 @@
-Cringe religion made by Chrisorg1
+Religion created by Chrisorg1
