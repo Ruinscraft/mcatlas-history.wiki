@@ -10,4 +10,20 @@ The Kaiser is responsible to his people, who are represented by a lord. Each sec
 # Law code
 The law code, while Dutch in lexicon and in linguaculture, it is essentially borrowing DIRRECTLY from the Justinian Law Code from Byzantium. Specifically from the McAtlas cities of Constantinople and Crimea that Arbiter404 previously owned. As to better fit with the fields monarchy and princes and lords, etc, it is a strict follower of his law code, rather than the western democracy take on the law code, which in recent years, has been corrupted by real life nations like France, the uk, and the USA.
 
-MORE TO COME!
+# Full Timeline
+
+May 19th, 2021
+After the Crimean Meltdown that day, Arbiter fled to South Africa to start a Dutch colony with the help of Altjiable of Amsterdam. It is called Dutch Africa.
+
+May 21st, 2021
+Fr1dg, a tb2t player joined and became fast friends with Arbiter. He was on fast track to become prince, when he griefed the old city of Crimea. He was a alt account of one of the activists from Crimea. He lit the museum of Turkish arts ablaze and ruined the Kyiv Communimz statue that has been there since early 2020. The relics of the Crimean War were also looted, and the original 2019 original Crimean settler artifacts were dumped into lava. Thankfully ZavidLife rolled back most of Crimea except the communism statue, and has been fixed.
+
+May 23rd, 2021
+TheGuyJoseph is promoted to Assistant and crowned Prince of Dutch Africa. He was awarded this after being active every day since he joined, and building amazing structures. 8 out of the 20 online people attended his public coronation, including boat_man, AMonkey_Guy, ZavidLife, and GH5T. It went well and was a great day for the town
+
+
+May 28th, 2021
+Player me_iq and ILikeToChugPaint joined the town. They, over the next 3 hours, because good friends with Arbiter. When arbiter logged offline, thy water bucket griefed the town, putting pro-dream Stan signs all over the town, and stealing all of the heads and flags. They also declared war and created the state of “Cocaine_Maine” in southern Mozambique. This would be known officially as **”The First Dutch African Civil War”**, or as its widely known in the community as the **”The Great Head War”**. TheGuyJoseph used discord to rally all the Royal Guards, and Arbiter as well. 2 guards, arbiter, and Joseph launched a retaliation aganst cocaine Maine and killed Me_iq, but sadly IChugLotsOfPaint got away. They both recieved 3 day bans by Kamiheartlemeton, and their town still exists. Administrator StupidDrew9 returned the stolen property, and fixed the griefed areas.
+
+May 29th, 2021
+This event made Dutch Africa go from a 6 player town, to an 11 player one in a single day, propelling it to be the most populated and largest claim town in Africa on McAtlas. Arbiter has been granted candidacy by the African nation’s government to become a senator in the next elections to replace SaltWithSomeSalt
