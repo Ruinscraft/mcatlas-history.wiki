@@ -294,3 +294,15 @@ Kamiheartlemon quits MCATLAS until Early 2021, putting death044 in charge as de-
 **Apr 18** [superiorob](superiorob) recreates [Rome](Rome). It quickly becomes the fastest growing town of all time.
 
 **Apr 28** [Rome](Rome) hits 100 members. The German Empire is at 446 members, 200 ahead of the rapidly declining Pan Asia.
+
+## May 2021
+
+**Early May** [Rome](Rome) after peaking at 190 residents, stops growing after [superiorob] (superiorob) quits McAtlas, handing the city to CutPurse
+
+**Mid May** Effects of Finals in school slows progress of all towns. Many people hope that the summer retains the lost player count, and stagnating German Empire. Moust also has left for school, as Brazilian classes have resumed in person schooling, massively reducing his availability to play.
+
+**Mid-Late May** Paris is infiltrated by [Tkalash](Tkalash), who changes the board to “Bosniaks in Paris”. The town falls after a week of people, dropping to only 5 players during his rule. [Tkalash](Tkalash) disbands this historical town, since leaving it up for grabs
+
+**Late May** With Germany slowly loosing players, and with [Pan_Asia](Pan_Asia) and [Africa](Africa) reaching all time lows in player count, it looks as if the death of McAtlas cannot be saved by new summer recruits. Despite some revival in [Africa](Africa) by the town of [Dutch_Africa](Dutch_Africa), and by [Tianjing](Tianjing) in [Pan_Asia](Pan_Asia) , it seems the decline will not stop. Only time will tell.
+
+**This is the beginning of the Flatline Era. Where the server has stagnated from the Gilded Era. Because despite Gilding rotted wood to make it seem pretty, it is still rotting wood underneath. Only new wood, not gold, can save the structure** 
