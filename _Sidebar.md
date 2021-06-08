@@ -105,7 +105,7 @@
  * [Terra Australis](Terra-Australis)
  * [Transcaucasia](Transcaucasia)
  * [Yugoslavia](Yugoslavia)
-### Players
+### Recognized Players
  * [\_\_Jesuss__](__Jesuss__)
  * [AkselHolmsted](AkselHolmsted)
  * [Arbiter404](Arbiter404)
