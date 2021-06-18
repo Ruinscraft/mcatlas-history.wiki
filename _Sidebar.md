@@ -212,7 +212,7 @@
  * [The Boulder Colorado Palace (empty)](The-Boulder-Colorado-Palace)
  * [Momont Subaquatic Bases (empty)](Momont-Subaquatic-Bases)
  * [Dharma Initiative Stations](Dharma-Initiative-Stations)
- * [The Great Pyramid of Meereen (empty)](The-Great-Pyramid-of-Meereen)
+ * [The Great Pyramid of Meereen](The-Great-Pyramid-of-Meereen)
  * [The Temple of The Harpy (empty)](The-Temple-of-The-Harpy)
  * [The Copenhagen History Museum](The-Copenhagen-History-Museum)
  * [The Institute of Agriculture](The-Institute-of-Agriculture)
