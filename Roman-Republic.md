@@ -1,12 +1,12 @@
 ***
 **Overview**
 
-The Roman Republic (not to be confused with [Holy Roman Empire](Holy-Roman-Empire) and Roman Empire) is a nation created as a result of the Italian Civil War. It is ruled by [Empress Malyesa](Malyesa), serving as the nations head, and [Emperor Soverhs](Soverhs) as CoKing, who helps with the country and day to day decisions. Under them are the Pope and the Senate who also help propose ideas and religious opinions for the nation. Its capital is [Rome](Rome).
+The Roman Republic (not to be confused with [Holy Roman Empire](Holy-Roman-Empire) and Roman Empire) was a nation created as a result of the Italian Civil War. It was ruled by [Empress Malyesa](Malyesa), serving as the nations head, and [Emperor Soverhs](Soverhs) as CoKing, who helped with the country and day to day decisions. Under them are the Pope and the Senate who also helped propose ideas and religious opinions for the nation. Its capital was [Rome](Rome).
 ***
 
 **History**
 
-Italia was created on February 19 by Malyesa. Shortly after creation, it became the #2 nation due to membership of Prague and Cyrenacia, as well as multiple small towns. It peaked at 270 people. Past CoKings have included Doggerland, [\_\_Jesuss__](__Jesuss__), k0rnel, linux_virus, [Naltz113](Naltz113), and [Loxures](Loxures).
+Italia was created on February 19, 2020 by Malyesa. Shortly after creation, it became the #2 nation due to membership of Prague and Cyrenacia, as well as multiple small towns. It peaked at 270 people. Past CoKings have included Doggerland, [\_\_Jesuss__](__Jesuss__), k0rnel, linux_virus, [Naltz113](Naltz113), and [Loxures](Loxures).
 
 _April 12th_
 
@@ -19,4 +19,4 @@ _April 14th_
 With Malyesa as Empress and Rome as the capital, the country of Italia decided to rename itself as the "Roman Republic". Recovering from the past Italian Civil War, the new republic faced many obstacles, including the need to regrow the nation back to its former glory.
 ***
 
-**Later on, the decision with the failing Rome was made to finally merge it with Poland as Eurasia.**
+**Later on, the decision with the failing Rome was made to finally merge it with Poland as [Eurasia](Eurasia).**
