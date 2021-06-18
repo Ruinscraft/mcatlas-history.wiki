@@ -54,6 +54,7 @@
  * [Shurino](Shurino)
  * [Sicily (empty)](Sicily)
  * [Southfield](Southfield)
+ * [Stonks](Stonks)
  * [Stafford](Stafford)
  * [Tatooine](Tatooine)
  * [Tehran](Tehran)
