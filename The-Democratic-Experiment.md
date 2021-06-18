@@ -9,7 +9,9 @@ A historical timecapsule of the Democratic Experiment is still continuing proudl
 
 [Pumfee](Pumfee) - Head of the French Soviet People's Republic, and Secretary of the New Soviet Union
 
-[Phottooo](phottooo) - Prominent figure, and partisan of the experiment, PM of the Former Soviet Union (December 2020-March 2021), and Gen Sec of the New Soviet Union
+[Phottooo](phottooo) - Prominent figure, and partisan of the experiment, PM of the Former Soviet Union (December 2020-February 2021), and Gen Sec of the New Soviet Union
+
+[onag](onag) - Prominent figure, and PM for the mayority of the Soviet Union. (October 2020 - December 2020) (February 2021), left the Soviet Union during the coup d'êtat of February.
 
 [Khrusch](Khrusch) - Former Leader of the Soviet Union (October 2020-Febuary 2021)
 
