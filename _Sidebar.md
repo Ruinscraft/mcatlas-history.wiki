@@ -84,6 +84,7 @@
  * [Europa](Europa)
  * [France](France)
  * [German Empire](German-Empire)
+ * [Grand Siberia](Grand-Siberia)
  * [Holy Roman Empire](Holy-Roman-Empire)
  * [Idaho](Idaho)
  * [India](India)
@@ -225,6 +226,7 @@
  * [House Elaine (empty)](House-Elaine)
  * [Af Vendsyssel](Af-Vendsyssel)
 ### Religions and Cults
+ * [Shrekism](Shrekism)
  * [Islam](Islam)
  * [Church of The Rose (empty)](Church-of-The-Rose)
  * [The Faith of The Harpy](The-Faith-of-The-Harpy)
