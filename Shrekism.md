@@ -14,6 +14,8 @@ Shrek defeated Farquaad in a great battle and taught those in places such as Dav
 
 Shrek's love is supposed to be eternal and universal, but he wants the love back. It is possible to get to the Higher and Middle from the Lower with repentance, and be reincarnated to start the journey once more. The Holy See has no true leader apart from Shrek, and the clergy is the followers themselves, who do lay-preaching and live fruitful lives.
 
+The hometown of Shrekism, Vod Krushnov, is considered a holy site- the most religious texts on the matter of Shrekism are located in the old and new churches respectively, though the Dutch Empire has a few texts of their own. The River Shrek is considered holy, and it is a great sacrament to bathe in it (though it isn't compulsory, followers seek it out for it's holy waters). Similar to other religions, there is a holy language- Krushnovian. However, in the parts where Shrekism is prevalent, Krushnovian is a common language and is easily understood. 
+
 ## Distribution
 
 Shrekism is found in large parts of Davisville, and throughout Europe. But the only nations that accept it is Great Siberia and the Dutch Empire and other Dutch nations. After the fall of Magadan to the lack of Gold, the citizens did flee to Dutch Africa, increasing the numbers there. Within a month or so, the Religion numbers about 11. Though it is minor, it is the main religion of East Russia and South Africa.
