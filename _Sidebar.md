@@ -65,6 +65,7 @@
  * [Upernavik](Upernavik)
  * [Vegas (empty)](Vegas)
  * [Vienna](Vienna)
+ * [Vod Krushnov] (Vod_Krushnov)
  * [Wabaskang](Wabaskang)
  * [Walterium](Walterium)
  * [Warszawa](Warszawa)
