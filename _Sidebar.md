@@ -238,6 +238,8 @@
  * [Pumpkinism (empty)](Pumpkinism)
  * [Pepeism (empty)](Pepeism)
 * [Roman Catholicism](Roman-Catholicism)
+### Languages
+ * [Krushnovian] (Krushnovian)
 ### Companies
  * [Dipshits United](Dipshits-United)
  * [E-Bruh](E-Bruh)
