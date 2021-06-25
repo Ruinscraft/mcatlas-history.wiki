@@ -220,6 +220,7 @@
  * [The Grand Adygea Mosque](The-Grand-Adygea-Mosque)
 ### Dynasties, Houses, and Families
  * [Von Bohema](Von-Bohema)
+ * [Von Dog](Von-Dog)
  * [House Progetovič](House-Progetovič)
  * [House Perq](House-Perq)
  * [House Auchimonde](House-Auchimonde)
