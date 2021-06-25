@@ -34,7 +34,10 @@ Around 70% of the vocabulary is from English and is easy to translate. Around 15
 * "ie" is a spelling from the German Empire, and makes the "i:" sound, as in "need", though -more rarely- "ee" from the Dutch is used here as well. Another spelling from the Germans, "ei" is used for the "aɪ"- as in the y in "cry".
 * "Die", meaning the, comes before a vowel, while "De" -or more rarely "Der"- comes before a consonant. This is in English, too, but they don't notate the vowel change.
 
-An English speaker and a Krushnovian can understand each other a bit better than an Englishman and a Glaswegian, but that does not mean they can hold a fluent conversation. There are debates whether Krushnovian is a language or a dialect of English as it is quite similar, but can you really understand Pastelant when he's ranting about "Die Zekoende Seiberiean Empeireigh"?
+An English speaker and a Krushnovian can understand each other a bit better than an Englishman and a Glaswegian, but that does not mean they can hold a fluent conversation. There are debates whether Krushnovian is a language or a dialect of English as it is quite similar, but can you really understand Pastelant when he's ranting about "De Zekoende Seiberiean Empeireigh"?
 
 ## Distribution
 
+Krushnovian is a very minor language, and is at threat of being lost- especially since the Magadan Dark Age. However, the Dutch towns sometimes use it and have a few examples of it in their libraries.
+It is however the main language of Grand Siberia, the capitol and the Religion of Shrekism. The new source of books means more of it is published each day. Also, to navigate Kolyma, you need knowledge of the language to get around.
+The most primary speakers are in Vod Krushnov, while the most secondary speakers are in Dutch Africa.
