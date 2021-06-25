@@ -11,14 +11,21 @@ The Federation of Turkish-Estonia, the first nation that Vod Krushnov was in, wa
 ## Geography and Climate
 
 Vod Krushnov is situated in a small valley and the surface of a lake, with some stray parts on the steep hills around. The River Shrek, considered holy by the Shrekist population, flows around it before feeding the Lake Krushnov, which is now almost completely covered by infrastructure. Then the river flows out and continues, flows through the ancient town of Elber, before emptying into the Bering Sea. The lake is heavily polluted, and the water quality has dropped, despite it's holy status. Squid and salmon populations have dropped and continue to do so, and the industry is at risk. However, upstream remains quite clean- for now.
-The tundra temperature in winter can drop to -10 degrees Celsius or below, and in the Summer rise to 14-16 degrees Celsius. The Northern side of the town is covered with snow, and the Southern side is greener. However, the permafrost means food is mostly grown in hydroponics on the lake's surface.
+The tundra temperature in winter can drop to -10 degrees Celsius or below, and in the Summer rise to 10-12 degrees Celsius. The Northern side of the town is covered with snow, and the Southern side is greener. However, the permafrost means food is mostly grown in hydroponics on the lake's surface.
 The thick forests allow for a good amount of wood to be harvested, though it is completely spruce. Some of the older trees reach 30 blocks tall and require and good amount of time to harvest. This industry isn't sustainable and a treeless plain is slowly growing out from the town.
+
+## Government and Politics
+
+Vod Krushnov is a Serene Republic, ruled over by a Serene Duke, or "Serien Doge". There are two other parties: the liberals and the biberals (conservatives), but the biberals are in charge and are the government. The Serene Duke enjoys a good amount of power and can veto at will. It is the capitol of Grand Siberia, and also the Royal City of the Dog Monarchy and the Grand Assembly. 
+The town is on good terms with all the Dutch towns and nations, especially Arbiter404. Though he has publicly criticized the town's architecture to being "rubbish", the alliance goes strong. Pastelant himself also frequents North America and Davisville.
+
 
 ## Architecture, Culture and the Arts
 
 Vod Krushnov is constantly mocked for it's bleak and utilitarian design, as if built by the Minecraft villagers now captive for trade across the world. Some call it ugly, while others call it miserable or "simple" at best. It's natural beauty is good, but isn't uncommon (Siberia is huge). Some structures, such as the senate, Bank, Old and New church are quite attractive, but the other buildings are simply log and plank huts, making do with the materials of the landscape. A good portion of the town is floating on the lake. The buildings aren't impressive, but the idea of a lake town is, and brings some curiosity. The new museum is considered good, and a new church is being built out of fine Alabaster-White Concrete and Diorite from the Dutch and Americans. At least it keeps to a certain theme.
 
 Culture and nationalism is strong in Vod Krushnov, and the town has an attitude far too big for it's boots. The dog monarchy and large volumes of texts keep this idea afloat. The religion, Shrekism, is prevalent and is the majority religion; and has spread across parts of the world. The language is only the majority in the town: Krushnovian. With Dutch and German influence, the language is a more phonetically consistent English-French creole compared to standard English. With two native speakers, and ten secondary language speakers, it goes strong as the holy language of Shrekism. There is a huge amount of books and signs in it, and it remains very extensive with several thousand words and complex grammar. Vod Krushnov is proud of it;'s literary culture, and has the most non-sale signs of any other town. Unfortunately, the lag this may cause in the future makes their future bleak, and the language is easily lost. There is also a simply national dress, food (bread and potatoes with water) and a way of writing songs with simple symbols. There are also small art projects, paintings of questionable quality, and a curiosity for history. For such a young town, the culture and the arts is strong.
+
 
 ## Players
 -Serien Doge, Pastelant
