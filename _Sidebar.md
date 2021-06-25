@@ -239,7 +239,7 @@
  * [Pepeism (empty)](Pepeism)
 * [Roman Catholicism](Roman-Catholicism)
 ### Languages
- * [Krushnovian] (Krushnovian)
+ * [Krushnovian](Krushnovian)
 ### Companies
  * [Dipshits United](Dipshits-United)
  * [E-Bruh](E-Bruh)
