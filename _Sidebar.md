@@ -233,7 +233,7 @@
  * [Church of The Rose (empty)](Church-of-The-Rose)
  * [The Faith of The Harpy](The-Faith-of-The-Harpy)
  * [fishin'](fishin')
- * [treeism (empty)](treeism)
+ * [treeism](treeism)
  * [Pufferfishism (empty)](Pufferfishism)
  * [Melonism (empty)](Melonism)
  * [Pumpkinism (empty)](Pumpkinism)
