@@ -19,3 +19,4 @@ The nation is a constitutional monarchy, with a Serene Senate (Krushnovian: Seri
 The constitution is a long and very unspecific, much like many religious texts, and the Doge and Speaker have to ponder and debate whether or not e.g. "making chopsticks no longer a special skill" abides by __"Thou shalt respecte all hobbies that abyde withine the lawe"__. 
 The Serene Doge leads the senate, however, and currently can veto anything except the King's decisions. He, and the rest of the senate, is moderated by the Speaker, who makes sure everything says things at the right times and the right way and make sure everyone shuts up at times, too.
 
+Within the senate, are the Margraviates, Counts, Dukes, Barons, Lesser Doges, Mayors, Princes across the realm. Fortunately, there aren't  many people in it yet, so the Doge enjoys a good amount of power.
