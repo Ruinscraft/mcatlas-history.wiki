@@ -16,7 +16,7 @@ The thick forests allow for a good amount of wood to be harvested, though it is 
 
 ## Government and Politics
 
-Vod Krushnov is a Serene Republic, ruled over by a Serene Duke, or "Serien Doge". There are two other parties: the liberals and the biberals (conservatives), but the biberals are in charge and are the government. The Serene Duke enjoys a good amount of power and can veto at will. It is the capitol of Grand Siberia, and also the Royal City of the Dog Monarchy and the Grand Assembly. 
+Vod Krushnov is a Serene Republic, ruled over by a Serene Duke, or "Serien Doge". There are two other parties: the liberals and the biberals (conservatives), but the biberals are in charge and are the government. The Serene Duke enjoys a good amount of power and can veto at will, but the King has the final say- that is if the hound majesty cares to give a bark or whine of opinion. It is the capitol of Grand Siberia, and also the Royal City of the Dog Monarchy and the Serene Senate (Krushnovian: Serien Senejt). The Senejt is led by the Serien Doge, but is moderated by the Speaker. He makes sure everyone speaks at the right times, and shuts up at the right times too.
 The town is on good terms with all the Dutch towns and nations, especially Arbiter404. Though he has publicly criticized the town's architecture to being "rubbish", the alliance goes strong. Pastelant himself also frequents North America and Davisville.
 
 
