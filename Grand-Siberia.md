@@ -14,5 +14,8 @@ After the fall of Turkish-Estonia on the 21st of June, 2021, Vod Krushnov was le
 
 ## Government
 
-The nation is a constitutional monarchy, with a Serene Senate (Krushnovian: Serien Senejt) and a King that is the head of state and can veto things in the senate (unfortunately, dogs don't know how to say anything, but can show approval and disapproval) as long as it abides by the constitution. The constitution is a long and very unspecific, much like many religious texts, and the Doge and Speaker have to ponder and debate whether or not "making chopsticks no longer a special skill" abides by __"Thou shalt respecte all hobbies that abyde withine the lawe"__. The Serene Doge leads the senate, however, and currently can veto anything except the King's decisions. He, and the rest of the senate, is moderated by the Speaker, who makes sure everything says things at the right times and the right way and make sure everyone shuts up at times, too.
+The nation is a constitutional monarchy, with a Serene Senate (Krushnovian: Serien Senejt) and a King that is the head of state and can veto things in the senate (unfortunately, dogs don't know how to say anything, but can show approval and disapproval) as long as it abides by the constitution. 
+
+The constitution is a long and very unspecific, much like many religious texts, and the Doge and Speaker have to ponder and debate whether or not e.g. "making chopsticks no longer a special skill" abides by __"Thou shalt respecte all hobbies that abyde withine the lawe"__. 
+The Serene Doge leads the senate, however, and currently can veto anything except the King's decisions. He, and the rest of the senate, is moderated by the Speaker, who makes sure everything says things at the right times and the right way and make sure everyone shuts up at times, too.
 
