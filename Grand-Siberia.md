@@ -1,0 +1,18 @@
+Grand Siberia is a nation located in Kolyma, East Russia.
+
+* Population: 2-3 (July 2021)
+* Capital: Vod Krushnov
+* Ethnicity/Nationality Origin: Dutch, native Kolyma, Roman-German
+* Culture: Krushnovian
+* Religion: Shrekism
+* Date of founding: 21/06/21
+* Allied with: North America, German Empire, Dutch Empire
+
+## History
+
+After the fall of Turkish-Estonia on the 21st of June, 2021, Vod Krushnov was left without a nation. With great charity, DinoDeniz gave his remaining treasury of c.1400 gold to Pastelant, that quickly founded Kolyma -later renamed New Magadan, and eventually Grand Siberia. On the 26th, he crowned King Knugen the first king of Grand Siberia, and the government was formed. The population was now two players, a few chickens and one dog.
+
+## Government
+
+The nation is a constitutional monarchy, with a Serene Senate (Krushnovian: Serien Senejt) and a King that is the head of state and can veto anything in the senate (unfortunately, dogs don't know how to say anything, but can show approval and disapproval). The Serene Doge leads the senate, however, and currently can veto anything except the King's decisions. He, and the rest of the senate, is moderated by the Speaker, who makes sure everything says things at the right times and the right way and make sure everyone shuts up at times, too.
+
