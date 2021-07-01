@@ -306,3 +306,5 @@ Kamiheartlemon quits MCATLAS until Early 2021, putting death044 in charge as de-
 **Late May** With Germany slowly loosing players, and with [Pan_Asia](Pan_Asia) and [Africa](Africa) reaching all time lows in player count, it looks as if the death of McAtlas cannot be saved by new summer recruits. Despite some revival in [Africa](Africa) by the town of [Dutch_Africa](Dutch_Africa), and by [Tianjing](Tianjing) in [Pan_Asia](Pan_Asia) , it seems the decline will not stop. Only time will tell.
 
 **This is the beginning of the Flatline Era. Where the server has stagnated from the Gilded Era. Because despite Gilding rotted wood to make it seem pretty, it is still rotting wood underneath. Only new wood, not gold, can save the structure** 
+
+**July 1st** To celebrate McAtlas's 2nd birthday, another powder hunt was held
