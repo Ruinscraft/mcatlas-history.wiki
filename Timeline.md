@@ -307,4 +307,6 @@ Kamiheartlemon quits MCATLAS until Early 2021, putting death044 in charge as de-
 
 **This is the beginning of the Flatline Era. Where the server has stagnated from the Gilded Era. Because despite Gilding rotted wood to make it seem pretty, it is still rotting wood underneath. Only new wood, not gold, can save the structure** 
 
+## July 2021
+
 **July 1st** To celebrate McAtlas's 2nd birthday, another powder hunt was held
