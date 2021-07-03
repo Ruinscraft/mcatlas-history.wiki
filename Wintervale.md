@@ -1,0 +1,1 @@
+Wintervale is a small town located near Wabaskang located inside of North America. It was founded on the 1st of July, 2021 by [ROBOCHICKEN007](ROBOCHICKEN007).
