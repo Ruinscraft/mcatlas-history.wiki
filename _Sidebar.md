@@ -70,6 +70,7 @@
  * [Walterium](Walterium)
  * [Warszawa](Warszawa)
  * [Winnipeg](Winnipeg)
+ * [Wintervale](Wintervale)
  * [Yagoua](Yagoua)
  * [Yisrael (empty)](Yisrael)
 ### Nations
