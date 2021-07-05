@@ -14,4 +14,4 @@ With a staff member as the leader, many tensions arose. The highest tensions wer
 On April 12th, 2020, [Empress Malyesa](Malyesa) and Kaiser Doggerland decided to join the Caliphate, the rival nation of the Roman Empire. [Emperor Soverhs](Soverhs), Pope k0rnel, and ILagWithShaders overthrew the nation by kicking out Rome and Prague. Rome and Prague joined the Caliphate, which caused their nation size to grow to 516 people, and renames to the Ottoman Empire. [Malyesa](Malyesa) is given CoKing role and deletes the empire shortly after she joins it. Rome joins Italy again, and [Emperor Soverhs](Soverhs) gives his role of King back to [Malyesa](Malyesa).
 
 After this event, the Roman Empire became the most hated nation on the server.
-The nation then renamed to the [Roman Republic](Roman Republic).
+The nation then renamed to the Roman Republic
