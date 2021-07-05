@@ -106,7 +106,7 @@
 
 **Early November** New_Eureka is founded where Eureka was by GameGuy2008, becoming one of the top towns.
 
-**Mid November** Crete (Cyrenaica) becomes the first town in all of Mcatlas history to have lands in three continents (Africa, Asia, and Europe).
+**Mid November** Crete (Cyrenaica) becomes the first town in all of MCAtlas history to have lands in three continents (Africa, Asia, and Europe).
 
 **Nov 19th** The town of [Abuja](Abuja) is founded at its exact real-world geographical location by [Hafuka101](Hafuka101) with the intention of later making it the capital city of [Nigeria](Nigeria). (Actually the nation was founded as well but got unregistered twice due to lack of funds.) The King of [Nigeria](Nigeria) is _Eze Ukwu_ [Hafuka101](Hafuka101), he rules with the assistance of his prime minister, _Mbu Nwoke_ [xXBeniXxCRAFT](xXBeniXxCRAFT).
 
@@ -170,7 +170,7 @@
 
 **Mar 12th** Dubai is founded by Bidav, and in a week becomes the 2nd largest town, behind [Warszawa](Warszawa).
  
-**Mid March** [Italy](Italy) surpasses the [United States](United-States) to become the 2nd largest nation, with Eurasia still maintaining its size of nearly 500 people. [Warszawa](Warszawa) continues to grow, becoming as large as the former Graecia. [Atlantic](Atlantic), the [United States](United-States), the HRE, and [Italy](Italy) continue to battle between positions 2-5.
+**Mid March** [Italia](Italy) surpasses the [United States](United-States) to become the 2nd largest nation, with Eurasia still maintaining its size of nearly 500 people. [Warszawa](Warszawa) continues to grow, becoming as large as the former Graecia. [Atlantic](Atlantic), the [United States](United-States), the HRE, and [Italia](Italy) continue to battle between positions 2-5.
 
 **Mar 23rd** mijo6000, leader of HRE, kicks all of the towns out to tax Toussaint, effectively disbanding the nation, with 243 members.
 
@@ -180,9 +180,9 @@
 
 ## April 2020
 
-**Apr 7th** UAE and the Caliphate merge into the United_Caliphate taking second with 297 people in total beating Italy for second.
+**Apr 7th** UAE and the Caliphate merge into the United_Caliphate taking second with 297 people in total beating [Italia](Italy) for second.
 
-**Apr 12th** United_Caliphate, after changing its name back to Caliphate, now renames to Ottoman_Empire. The new Ottoman_Empire becomes the top nation with 516 people, ending Eurasia's streak. [Italia](Italia) goes through a Revolution as Emperor [Soverhs](soverhs) overthrows Empress [Malyesa](Malyesa) and Kaiser Doggerland. Italia loses a lot of Population as a result. The Ottoman Empire is destroyed by Malyesa.
+**Apr 12th** United_Caliphate, after changing its name back to Caliphate, now renames to Ottoman_Empire. The new Ottoman_Empire becomes the top nation with 516 people, ending Eurasia's streak. [Italia](Italia) goes through a Revolution as Emperor [Soverhs](soverhs) overthrows Empress [Malyesa](Malyesa) and Kaiser Doggerland. The nation loses a lot of population as a result. The Ottoman Empire is destroyed by Malyesa.
 
 **The Grande Époque (Great Era) ends as many influential nation and town leaders retire as a result of the Ottoman's downfall**
 
@@ -194,13 +194,13 @@
 
 **Apr 17th** mijo6000 holds his funeral.
 
-**Apr 20th** At 1PM Est, after Hafixion is caught using X-Ray he is banned, and disbands the Caliphate.
+**Apr 20th** At 1PM Est Hafixion is caught using X-Ray and is banned. HailSnickers disbands the Caliphate as a result.
 
 **Apr 22nd** India surpasses Arabia and Atlantic in 1 day and becomes number 4 nation on nation list.
 
 ## May 2020
 
-**May 14th** Rome is griefed and raided by the Rome raiders, and most of there members are banned for duping or griefing (superiorob, boo_mac, onder, jobelspice) later that day with only mijo6000 and tkalash living to tell the tale. Some of the groups members find ways to dupe and become the first players to be banned because of duping. Soon after many people are muted and banned being one of the most toxic days in mcatlas's history.
+**May 14th** Rome is griefed and raided by the Rome raiders, and most of there members are banned for duping or griefing (superiorob, Boo_Mac, Onder, jobelspice) later that day with only mijo6000 and Tkalash living to tell the tale. Some of the groups members find ways to dupe and become the first players to be banned because of duping. Soon after many people are muted and banned being one of the most toxic days in MCAtlas' history.
 
 **May 19th** Troubles in Ireland, British colonizers in Donegal march through the town of Shamrock, war breaks out, with Shamrock gaining reinforcements from Eurasia, and the British and members of Atlantic are defeated and they retreat for now. Nero starts works on the great wall of Shamrock, to slow a British invasion.
 
@@ -212,19 +212,19 @@
 
 **Jun 15th** Atlantic loses over 60 members, as various towns, including their most populous town of Belgium, leave the nation. Belgium goes on to create the new nation of the Belgian_Empire.
 
-**Jun 18th** AFoodItem (aka OinkerCertified) has a retirement party thrown by whitetiger131.
+**Jun 18th** AFoodItem (OinkerCertified) has a retirement party thrown by whitetiger131.
 
 **Jun 20th** xDeadpine is banned, causing them to leave the server.
 
 **Jun 25th** Africa buys Graecia from Atlantic for 2600 gold.
 
-**Jun 25th** Warszawa is griefed and attacked by Loner TheLogicMaster. Approximately 1/4 of the town is affected or completely ruined. Mysteries surround TheLogicMaster, 'he only joined that day, had no town, nothing, but had a diamond suit and diamond sword'?? It'll be known as the 'Great' 2nd Grief of Warszawa.
+**Jun 25th** Warszawa is griefed and attacked by Loner TheLogicMaster. Approximately 1/4 of the town is affected or completely ruined. Mysteries surround TheLogicMaster, as he only joined that day, had no town, but had a diamond suit and diamond sword. It is known as the 2nd Great Grief of Warszawa.
 
 ## July 2020
 
 **Jul 1st** Crowblers gives the role of Mayor to TomFarrington, becoming the second Mayor of Belgium.
 
-**Jul 1st - 8th** To celebrate the 1 year anniversary of mcAtlas, staff organizes a powder hunt around various historical towns on the server. The event gains server-wide traction
+**Jul 1st - 8th** To celebrate the 1 year anniversary of MCAtlas, staff organizes a powder hunt around various historical towns on the server. The event gains server-wide traction
 
 **Jul 14** The town of Morocco is infiltrated and looted by Luchablekid87 of the Poggers nation. Midnight_Drive defends the city using trench warfare but is eventually outnumbered. He flees to Banatuu-Israel, where he launches a counterattack. Afterward, he is rewarded with his own city and decides to settle in Greece, calling it "Aegean"
 
@@ -240,52 +240,52 @@
 
 **Sept 30th** Ink starts its ultimate advertisement campaign. https://ruinscraft.com/threads/join-nowwww.24182/
 
-**September 2020** Soviet Union is formed after a split from Eurasia, after Khrusch was disappointed after the slow move to dictatorship under The Center Party, and no progress being made whatsoever in the nation, with nothing being done for months, and with regards to democracy, and anything be done.
+**September 2020** [Soviet Union](Soviet-Union) is formed after a split in [Eurasia](Eurasia). Khrusch was disappointed after the slow move to dictatorship under The Center Party with no progress being made whatsoever in the nation for months, with regards to democracy and anything else being done.
 
 ## October 2020
 
 **Oct 4th** [Soviet Union](Soviet-Union) passes [Eurasia](Eurasia) in total residents.
 
 **Oct 23th**  [Soviet Union](Soviet-Union) is the only nation with 120 claim bonus, as other  nations that used to be huge are in a decline.
-## December 2020
-Kamiheartlemon quits MCATLAS until Early 2021, putting death044 in charge as de-facto temporary king.
 
-**Dec 20th**  [Eurasia](Eurasia) Hypes up tension between Soviet Union, war has been discussed between both sides.
+## December 2020
+
+**Early-Mid December** kamiheartlemon quits MCATLAS until Early 2021, putting death044 in charge as de-facto temporary king.
+
+**Dec 20th**  [Eurasia](Eurasia) hypes up tension between the [Soviet Union](Soviet-Union), war has been discussed between both sides.
 
 ## January 2021
 
-**Mid-January** kamiheartlemon accidentally deletes Warszawa, players quickly rush to loot it of it's riches and it's items. Afterwards kamiheartlemon moves to South America to make the town of Colombia, gamer552233 becomes the new king as death044 chooses to join the Soviet Union.
+**Mid-January** kamiheartlemon accidentally deletes Warszawa. Players quickly rush to loot it of its riches and items. Afterwards, kamiheartlemon moves to South America to make the town of Colombia. gamer552233 becomes the new king of [Eurasia](Eurasia) as death044 chooses to join the Soviet Union.
 
 **The Archaic Age comes to end with the longest period of Turmoil and Strife on the server as countries battled for legitimacy left by previous influential leaders from; The Ottoman Empire, The Roman Empire, Eurasia, and more.**
 
-**The Disillusioned Age begins as Europe, The Middle East, and Northern Africa feel the effects of the Archaic Age and fall to Communist "Utopias"**  
+**The Disillusioned Age begins as Europe, The Middle East, and Northern Africa feel the effects of the Archaic Age and fall into Communist "Utopias"**  
 
 ## February 2021
 
-**Early-Mid February** Pumfee agrees to merge with the Soviet Union, ending the French SSR. As a result of this the Soviet Union passes 250 members after having dipped below it.
+**Early-Mid February** [Pumfee](Pumfee) agrees to merge with the [Soviet Union](Soviet-Union), ending the French SSR. As a result of this, the [Soviet Union](Soviet-Union) passes 250 members after having dipped below it.
 
-**Feb 21st** "Saharan Ocean" construction begins, made by several players like FrenchieCB, Traitorlord, 4014 or PiratedData, it will cover a large portion of the Saharan Desert and will reach the town of "Maghreb" at it's greatest Extent, it's rolled back a few days later by RoyalKingkb.  
+**Feb 21st** Construction of the "Saharan Ocean" begins. Made by several players, like FrenchieCB, Traitorlord, 4014 and PiratedData, it will cover a large portion of the Saharan Desert and will reach the town of "Maghreb" at it's greatest extent. It's rolled back a few days later by royalkingkb.  
 
 **Feb 27th** [Pumfee](Pumfee) gets kicked from the [Soviet Union](Soviet-Union)and creates Imperial [France](France). It immediately gains Realm status and reaches 80 citizens.
 
 ## March 2021
 
-**Early March** The Soviet Union falls! Due to increasing inactivity Daffyhat decides to disband the Soviet Union and joins the German Empire.
+**Early March** The [Soviet Union](Soviet-Union) falls! Due to increasing inactivity, Daffyhat decides to disband the [Soviet Union](Soviet-Union) and joins the German Empire.
 
-**Mar 7th** As a result of the Soviet Union collapsing, begins a new era, named the Unstable Era, continuing to this day, named for the excessant change of power, merging of nations, major dissolution, and creations of new nations, 5-10 changes, merges, and nations have occurred in March alone, this is in a fact of the Soviets collapsing, creating a massive power vacuum, while people's ego and greed begins to grow as new merges for power occur.
+**Mid-March** The German Empire moves their capital to the city of Mecca to reach more land in Asia and Africa. It renames to the Caliphate and many important residents move to Saudi Arabia to be closer to Mecca.
 
-**Mid-March** The German Empire moves their capital to the city of Mecca to reach more land in Asia and Africa, it also renames to the Caliphate and many important residents move to Saudi Arabia to be closer to Mecca.
-
-**Mar 17th** The Caliphate and many others bomb Paris, after the bombing the terrorists gather in Mecca to celebrate the bombing.
+**Mar 17th** The Caliphate and many others bomb Paris. After the bombing, the terrorists gather in Mecca to celebrate the bombing.
 
 **The Disillusioned Age comes to a close leaving unstable countries, economies, and power struggles in Europe**
 
-**The Gilded Era arrises as the Fourth German Empire grows in power in Europe and brings back many influential players from the German Era and the Grande Époque**
+**The Gilded Era arises as the Fourth German Empire grows in power in Europe and brings back many influential players from the German Era and the Grande Époque**
 ## April 2021
 
 **Apr 5th** [moust4che2](moust4che2), [superiorob](superiorob), and [Tajeks](Tajeks) recreate the German Empire.
 
-**Apr 9th** [Tkalash](Tkalash)'s Slavia (second largest in the world), [Pumfee](Pumfee)'s Soviet France (fourth largest in the world), and [Auchimonde](Auchimonde)'s town of Meeren (50 players) merge into the rising German Empire, making the German Empire the largest nation in the world, with [moust4che2](moust4che2) and [superiorob](superiorob) being the main leaders.
+**Apr 9th** [Tkalash's](Tkalash) Slavia (second largest in the world), [Pumfee's](Pumfee) Soviet France (fourth largest in the world), and [Auchimonde's](Auchimonde) town of Meeren (50 players) merge into the rising German Empire, making the German Empire the largest nation in the world, with [moust4che2](moust4che2) and [superiorob](superiorob) being the main leaders.
 
 **Apr 11th** Romania merges into the German Empire, solidifying its spot as the #1 nation in the world. As of April 24th, the German Empire sits at 408 members, 28 members ahead of Pan Asia, the declining 2nd largest nation.
 
@@ -293,20 +293,21 @@ Kamiheartlemon quits MCATLAS until Early 2021, putting death044 in charge as de-
 
 **Apr 18** [superiorob](superiorob) recreates [Rome](Rome). It quickly becomes the fastest growing town of all time.
 
-**Apr 28** [Rome](Rome) hits 100 members. The German Empire is at 446 members, 200 ahead of the rapidly declining Pan Asia.
+**Apr 28** [Rome](Rome) hits 100 members. The German Empire is at 446 members, 200 ahead of the rapidly declining [Pan Asia](Pan_Asia).
 
 ## May 2021
 
-**Early May** [Rome](Rome) after peaking at 190 residents, stops growing after [superiorob] (superiorob) quits McAtlas, handing the city to CutPurse
+**Early May** [Rome](Rome), after peaking at 190 residents, stops growing after [superiorob](superiorob) quits MCAtlas. The city is handed down to CutPurse.
 
-**Mid May** Effects of Finals in school slows progress of all towns. Many people hope that the summer retains the lost player count, and stagnating German Empire. Moust also has left for school, as Brazilian classes have resumed in person schooling, massively reducing his availability to play.
+**Mid-May** Finals in school slows growth of all towns and nations on the server. Many people hope the summer will bring in new players.
 
-**Mid-Late May** Paris is infiltrated by [Tkalash](Tkalash), who changes the board to “Bosniaks in Paris”. The town falls after a week of people, dropping to only 5 players during his rule. [Tkalash](Tkalash) disbands this historical town, since leaving it up for grabs
+**Mid-Late May** Paris is infiltrated by [Tkalash](Tkalash), who changes the board to “Bosniaks in Paris”. The town drops down to 5 people during his rule. [Tkalash](Tkalash) disbands it after a week, leaving it up for grabs for anyone to claim.
 
-**Late May** With Germany slowly loosing players, and with [Pan_Asia](Pan_Asia) and [Africa](Africa) reaching all time lows in player count, it looks as if the death of McAtlas cannot be saved by new summer recruits. Despite some revival in [Africa](Africa) by the town of [Dutch_Africa](Dutch_Africa), and by [Tianjing](Tianjing) in [Pan_Asia](Pan_Asia) , it seems the decline will not stop. Only time will tell.
+**Late May** Many nations start losing players rapidly, some reaching all-time lows. Despite some revival in [Africa](Africa) and [Pan Asia](Pan_Asia) by the towns of [Dutch Africa](Dutch_Africa) and [Tianjing](Tianjing), it seems the decline will not stop.
 
-**This is the beginning of the Flatline Era. Where the server has stagnated from the Gilded Era. Because despite Gilding rotted wood to make it seem pretty, it is still rotting wood underneath. Only new wood, not gold, can save the structure** 
+**The Gilded Era comes to a close as many nations and towns struggle to grow**
 
+**The Flatline Era begins as fewer players join the server and tensions cease to exist** 
 ## July 2021
 
-**July 1st** To celebrate McAtlas's 2nd birthday, another powder hunt was held
+**July 1st** To celebrate MCAtlas' 2nd anniversary, the staff organize another powder hunt.
