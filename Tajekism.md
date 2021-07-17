@@ -1,0 +1,1 @@
+Tajekism is a Major Religion of McAtlas.
