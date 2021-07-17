@@ -243,6 +243,7 @@
 * [Roman Catholicism](Roman-Catholicism)
 ### Languages
  * [Krushnovian](Krushnovian)
+ * [English](English)
 ### Companies
  * [Dipshits United](Dipshits-United)
  * [E-Bruh](E-Bruh)
