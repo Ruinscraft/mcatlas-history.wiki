@@ -9,4 +9,6 @@ About a week before the merge Los Congos had claim lined to the southern tip of 
 
 ![](https://media.discordapp.net/attachments/563933100447498241/784837967377858560/Screen_Shot_2020-05-17_at_7.png?width=599&height=476)
 
+### Rimflakes Controversy 
+
 
