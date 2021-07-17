@@ -1,16 +1,18 @@
 Grand Siberia is a nation located in Kolyma, East Russia.
 
-* Population: 2-3 (July 2021)
+* Population: 4 (July 2021)
 * Capital: Vod Krushnov
 * Ethnicity/Nationality Origin: Dutch, native Kolyma, Roman-German
 * Culture: Krushnovian
 * Religion: Shrekism
 * Date of founding: 21/06/21
-* Allied with: North America, German Empire, Dutch Empire
+* Allied with: North America, German Empire, Dutch Empire, Byzantine Empire, Georgian Empire
 
 ## History
 
-After the fall of Turkish-Estonia on the 21st of June, 2021, Vod Krushnov was left without a nation. With great charity, DinoDeniz gave his remaining treasury of c.1400 gold to Pastelant, that quickly founded Kolyma -later renamed New Magadan, and eventually Grand Siberia. On the 26th, he crowned King Knugen the first king of Grand Siberia, and the government was formed. The population was now two players, a few chickens and one dog.
+After the fall of Turkish-Estonia on the 21st of June, 2021, Vod Krushnov was left without a nation. With great charity, DinoDeniz gave his remaining treasury of c.1400 gold to Pastelant, that quickly founded Kolyma -later renamed New Magadan, and eventually Grand Siberia. On the 26th, he crowned King Knugen the first king of Grand Siberia, and the government was formed. 
+
+Throughout July, the government has financial problems; due to the absences of the Chancellor and Serene Doge of the Capitol, Pastelant. However, this later stabilized by the end of the month. The population grew to four.
 
 ## Government
 
