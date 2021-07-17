@@ -1,5 +1,10 @@
 Shrekism (Krushnovian: Shrekizm. Dutch: Shrek Religie) is a popular religion in MCAtlas.
 
+* Followers: 15
+* Founded: May 2021
+* Leader: None
+* Town of origin: Vod Krushnov
+
 ## Origin
 
 Shrek has always been a mythological figure, sometimes called "bolotny korol" by the locals in the Kolyma religion for perhaps centuries. But the modern religion was formed around May 2021 when the settler from Rome, Pastelant, had a vision of him telling him to spread the faith.
@@ -14,8 +19,8 @@ Shrek defeated Farquaad in a great battle and taught those in places such as Dav
 
 Shrek's love is supposed to be eternal and universal, but he wants the love back. It is possible to get to the Higher and Middle from the Lower with repentance, and be reincarnated to start the journey once more. The Holy See has no true leader apart from Shrek, and the clergy is the followers themselves, who do lay-preaching and live fruitful lives.
 
-The hometown of Shrekism, Vod Krushnov, is considered a holy site- the most religious texts on the matter of Shrekism are located in the old and new churches respectively, though the Dutch Empire has a few texts of their own. The River Shrek -that runs through parts of Kolyma- is considered holy, and it is a great sacrament to bathe in it (though it isn't compulsory, followers seek it out for it's holy waters). Similar to other religions, there is a holy language- Krushnovian. However, in the parts where Shrekism is prevalent, Krushnovian is a common language and is easily understood. 
+The hometown of Shrekism, Vod Krushnov, is considered a holy site- the most religious texts on the matter of Shrekism are located in the old and new churches respectively, though Alexandria has a few texts of their own. The River Shrek -that runs through parts of Kolyma- is considered holy, and it is a great sacrament to bathe in it (though it isn't compulsory, followers seek it out for it's holy waters). Similar to other religions, there is a holy language- Krushnovian. However, in the parts where Shrekism is prevalent, Krushnovian is a common language and is easily understood. 
 
 ## Distribution
 
-Shrekism is found in large parts of Davisville, and throughout Europe. But the only nations that accept it is Great Siberia and the Dutch Empire and other Dutch nations. After the fall of Magadan to the lack of Gold, the citizens did flee to Dutch Africa, increasing the numbers there. Within a month or so, the Religion numbers about 11. Though it is minor, it is the main religion of East Russia and South Africa.
+Shrekism is found in large parts of Davisville, and throughout Europe. But the only nations that accept it is Great Siberia and Alexandria and other Dutch nations. After the fall of Magadan to the lack of Gold, the citizens did flee to Dutch Africa, increasing the numbers there. After the griefing of Dutch Africa, they moved to Alexandria. Within a month or so, the Religion numbers about 15. Though it is minor, it is the main religion of East Russia and parts of South Africa and Egypt.
