@@ -1,1 +1,2 @@
-Tajekism is a Major Religion of McAtlas.
+Tajekism -sometimes stylized as Tajeks- is a Major Religion of McAtlas.
+
