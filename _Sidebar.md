@@ -232,6 +232,7 @@
 ### Religions and Cults
  * [Shrekism](Shrekism)
  * [Islam](Islam)
+ * [Tajekism](Tajekism)
  * [Church of The Rose (empty)](Church-of-The-Rose)
  * [The Faith of The Harpy](The-Faith-of-The-Harpy)
  * [fishin'](fishin')
