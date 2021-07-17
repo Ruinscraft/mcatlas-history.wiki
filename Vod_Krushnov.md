@@ -8,7 +8,7 @@ After this, the town began to expand onto Lake Krushnov and around the River Shr
 
 The Federation of Turkish-Estonia, the first nation that Vod Krushnov was in, was stable until Tilichiki fell into inactivity and collapsed on the 21st of June, 2021. Magadan fell a few days prior when the Turkish leader, DinoDeniz, fled to the Dutch Empire. After this the Dark Age of Siberia began, and only Petrolopsk, Hund and Vod Krushnov remained. Pastelant was given DinoDeniz's remaining treasury and was able to form Grand Siberia, to avoid joining the scary Pan-Asians. Petrolopsk was invited several times, but each time denied. MrBlazey probably sees Vod Krushnov as too small and weak while Pastelant argues that Tilichiki was small and humble, and led Turkish-Estonia with no resistance, so he should lead larger towns also. This has weakened relations, but MrBlazey still is beloved by Krushnovian society. It was in this time to the start of July that the population grew to two members.
 
-MrBlazey's departure from Petrolopsk allowed a lack of competition for Vod Krushnov in July. Expansion slowed as more gold was needed for nation maintenance, but the construction of the Basilica of St Reviewbrah began. This took up most of the resources. It was also at this time that there were more writings in Krushnovian. This era was pretty stagnant, but Vod Krushnov's population grew to three and the town became more established. A railway was also built from Hund, linking the two towns.
+MrBlazey's departure from Petrolopsk allowed a lack of competition for Vod Krushnov in July. Expansion slowed as more gold was needed for nation maintenance, but the construction of the Basilica of St Reviewbrah began. This took up most of the resources. It was also at this time that there were more writings in Krushnovian. This era was pretty stagnant, but Vod Krushnov's population grew to four and the town became more established. A railway was also built from Hund, linking the two towns.
 
 ## Geography and Climate
 
@@ -30,5 +30,6 @@ Culture and nationalism is strong in Vod Krushnov, and the town has an attitude 
 
 
 ## Players
--Serien Doge, Pastelant
--Speaker of the Senate, JackTheLegend
+* Serien Doge, Pastelant
+* Speaker of the Senate, JackTheLegend
+* Acting Speaker and Duke of Shrekseidz, Karapuzru
