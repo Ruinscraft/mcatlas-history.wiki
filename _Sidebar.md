@@ -241,7 +241,6 @@
  * [Pumpkinism (empty)](Pumpkinism)
  * [Pepeism (empty)](Pepeism)
 * [Roman Catholicism](Roman-Catholicism)
- * [Lego0man](Religion of Lego0man)
 ### Languages
  * [Krushnovian](Krushnovian)
 ### Companies
