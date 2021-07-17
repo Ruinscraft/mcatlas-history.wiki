@@ -3,8 +3,8 @@ Krushnovian is a rare language/dialect of Vod Krushnov that developed in mid-202
 ## Statistics
 
 * Ethnicity: Krushnovian, Magadanian, Siberian
-* Native speakers: 2-3 players (June 2021)
-* L2 speakers: 5-10 players (June 2021)
+* Native speakers: 3-4 players (July 2021)
+* L2 speakers: 10-14 players (July 2021)
 * Language family: Indo-European, Germanic, West Germanic, Ingvaeonic, Anglo-Frisian, Anglic
 * Early forms: Krushnov Spelling Forms, Early Krushnovian
 * Writing system: Latin alphabet
@@ -24,7 +24,7 @@ As trade expanded, new trans-Siberian highways connected private or hard-to-reac
 
 # Great tense reforms of June and July
 
-Dutch and German influence significantly influenced the Past and Future tenses, and the use of agglutination. As more books were acquired, it was at this time the Epic of Ketamine Yoda was started. By the end of June, the language's tenses had completely changed.
+Dutch and German influence significantly influenced the Past and Future tenses, and the use of agglutination. As more books were acquired, it was at this time the Epic of Ketamine Yoda was started. By the end of June, the language's tenses had completely changed. The perfect and imperfect tenses were formed to be similar to those found in Dutch.
 
 ## Grammar and vocabulary
 
@@ -34,10 +34,12 @@ Around 70% of the vocabulary is from English and is easy to translate. Around 15
 * "ie" is a spelling from the German Empire, and makes the "i:" sound, as in "need", though -more rarely- "ee" from the Dutch is used here as well. Another spelling from the Germans, "ei" is used for the "aɪ"- as in the y in "cry".
 * "Die", meaning the, comes before a vowel, while "De" -or more rarely "Der"- comes before a consonant. This is in English, too, but they don't notate the vowel change.
 
+There is only one gender, but the past (though there are many exceptions) and future tense sends the verb to the end. The present tense uses the same structure as English.
+
 An English speaker and a Krushnovian can understand each other a bit better than an Englishman and a Glaswegian, but that does not mean they can hold a fluent conversation. There are debates whether Krushnovian is a language or a dialect of English as it is quite similar, but can you really understand Pastelant when he's ranting about "De Zekoende Seiberiean Empeireigh"?
 
 ## Distribution
 
-Krushnovian is a very minor language, and is at threat of being lost- especially since the Magadan Dark Age. However, the Dutch towns sometimes use it and have a few examples of it in their libraries.
-It is however the main language of Grand Siberia, the capitol and the Religion of Shrekism. The new source of books means more of it is published each day. Also, to navigate Kolyma, you need knowledge of the language to get around.
-The most primary speakers are in Vod Krushnov, while the most secondary speakers are in Dutch Africa.
+Krushnovian is a very minor language, and is at threat of being lost- especially since the Magadan Dark Age. However, the Dutch towns sometimes use it and have a few examples of it in their libraries. After the great grief of Dutch Africa, these texts and speakers of the language moved to Alexandria. There are many examples of the language in the Library of Alexandria.
+It is however the main language of Grand Siberia, the capitol and the Religion of Shrekism. The new source of books means more of it is published each day. Also, to navigate Kolyma, you need knowledge of the language to get around. This is because the Routes use signs in the language.
+The most primary speakers are in Vod Krushnov, while the most secondary speakers are in Alexandria.
