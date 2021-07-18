@@ -37,6 +37,6 @@ Culture and nationalism is strong in Vod Krushnov, and the town has an attitude 
 
 
 ## Players
-* Serien Doge, Pastelant
+* Serien Doge and Chancellor of Grand Siberia, Pastelant
 * Speaker of the Senate, JackTheLegend
 * Acting Speaker and Duke of Shrekseidz, Karapuzru
