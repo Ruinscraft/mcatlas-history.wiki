@@ -12,4 +12,4 @@ English is the most common language of MCAtlas.
 
 ## Origin
 
-Nobody knows why, but everyone is born with in the server- it is the player's default language. 
+Nobody knows why, but everyone is born with it in the server- it is the player's default language. 
