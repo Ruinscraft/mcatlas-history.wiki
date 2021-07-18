@@ -1,5 +1,12 @@
 Vod Krushnov is a town in Kolyma, East Russia, and is the current capitol of Grand Siberia.
 
+* Location: Kolyma, East Russia
+* Population: 4 (July 2021)
+* Political system: Serene Republic
+* Culture: Krushnovian/Dutch
+* Language: Krushnovian
+* Ethnicity: Roman-German, Dutch, Native Kolyma
+
 ## History
 
 The town was founded pretty much by accident. After Yakutsk was lost when Pastelant died when dropping from a building project, he respawned in Kolyma. Though it was a lucky spawn, as two buildings and a healthy amount of materials were found nearby. He began building a church after a vision of Shrek, and other projects as his Roman-Dutch culture entered the land of the Kolyma. The prospects of the creation of a town seemed far off, until the leader of Petrolopsk, MrBlazey, granted Pastelant enough gold to start a town in May of 2021, which Pastelant did. "Vod" is from the ancient Kolyma language, and means "Dale", and "Krushnov" is from Lake Krushnov, the body of water that the town is situated around and upon. The Krushnovian people never forgot this gesture, even after political concerns during the formation of Grand Siberia.
