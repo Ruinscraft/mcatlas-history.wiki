@@ -311,3 +311,5 @@
 ## July 2021
 
 **July 1st** To celebrate MCAtlas' 2nd anniversary, the staff organize another powder hunt.
+
+**July 10th** There is a literary boom as Arbiter constructs the Library of Alexandria. More books are published in Krushnovian and English.
