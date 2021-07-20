@@ -1,0 +1,1 @@
+Magadanian is an extinct dialect of English constructed by DinoDeniz for Magadan in May 2021. It disappeared completely during the Fall of Magadan and is now only preserved in signs across the town. 
