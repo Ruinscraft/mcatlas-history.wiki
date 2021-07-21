@@ -17,6 +17,8 @@ The Federation of Turkish-Estonia, the first nation that Vod Krushnov was in, wa
 
 MrBlazey's departure from Petrolopsk allowed a lack of competition for Vod Krushnov in July. Expansion slowed as more gold was needed for nation maintenance, but the construction of the Basilica of St Reviewbrah began. This took up most of the resources. It was also at this time that there were more writings in Krushnovian. This era was pretty stagnant, but Vod Krushnov's population grew to four and the town became more established. A railway was also built from Hund, linking the two towns.
 
+On the 21st of July, 2021, New Brittania declared war on Vod Krushnov after Pastelant stole a boat from one of the docks and sailed it up towards Gibraltar and Porto. The boat was returned but New Brittania still attempted to siege the town down. One wall was damaged, but that's about it, and the siege was repelled. The chief, SpoofySharkie, attempted to enforce a surrender -despite Vod Krushnov technically being undamaged and the war being indecisive- and wanted three stacks of diamond blocks, but this was rejected.
+
 ## Geography and Climate
 
 Vod Krushnov is situated in a small valley and the surface of a lake, with some stray parts on the steep hills around. The River Shrek, considered holy by the Shrekist population, flows around it before feeding the Lake Krushnov, which is now almost completely covered by infrastructure. Then the river flows out and continues, flows through the ancient town of Elber, before emptying into the Bering Sea. The lake is heavily polluted, and the water quality has dropped, despite it's holy status. Squid and salmon populations have dropped and continue to do so, and the industry is at risk. However, upstream remains quite clean- for now.
