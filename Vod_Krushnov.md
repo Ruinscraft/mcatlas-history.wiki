@@ -22,6 +22,7 @@ MrBlazey's departure from Petrolopsk allowed a lack of competition for Vod Krush
 Vod Krushnov is situated in a small valley and the surface of a lake, with some stray parts on the steep hills around. The River Shrek, considered holy by the Shrekist population, flows around it before feeding the Lake Krushnov, which is now almost completely covered by infrastructure. Then the river flows out and continues, flows through the ancient town of Elber, before emptying into the Bering Sea. The lake is heavily polluted, and the water quality has dropped, despite it's holy status. Squid and salmon populations have dropped and continue to do so, and the industry is at risk. However, upstream remains quite clean- for now.
 The tundra temperature in winter can drop to -10 degrees Celsius or below, and in the Summer rise to 10-12 degrees Celsius. The Northern side of the town is covered with snow, and the Southern side is greener. However, the permafrost means food is mostly grown in hydroponics on the lake's surface.
 The thick forests allow for a good amount of wood to be harvested, though it is completely spruce. Some of the older trees reach 30 blocks tall and require and good amount of time to harvest. This industry isn't sustainable and a treeless plain is slowly growing out from the town.
+It is the most Eastern town in the Northern Hemisphere, and is the second most Eastern town in the entirety of McAtlas.
 
 ## Government and Politics
 
