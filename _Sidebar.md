@@ -223,7 +223,7 @@
  * [The Grand Adygea Mosque](The-Grand-Adygea-Mosque)
  * [Grand Basilica of St. Reviewbrah](Grand-Basilica-of-St.-Reviewbrah)
 
-### Geographical Places of Interest
+### Geographical Places
 
 ### Dynasties, Houses, and Families
  * [Von Bohema](Von-Bohema)
@@ -251,6 +251,11 @@
  * [Krushnovian](Krushnovian)
  * [English](English)
  * [Magadanian](Magadanian)
+
+### Books and Items of Interest
+* [Cuerny's Manifesto](Cuerny's_Manifesto)
+* [Epic of Ketamine Yoda(Epic_of_Ketamine_Yoda)
+
 ### Companies
  * [Dipshits United](Dipshits-United)
  * [E-Bruh](E-Bruh)
