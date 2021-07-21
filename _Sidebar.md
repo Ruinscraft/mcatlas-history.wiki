@@ -254,7 +254,7 @@
 
 ### Books and Items of Interest
 * [Cuerny's Manifesto](Cuerny's_Manifesto)
-* [Epic of Ketamine Yoda(Epic_of_Ketamine_Yoda)
+* [Epic of Ketamine Yoda](Epic_of_Ketamine_Yoda)
 
 ### Companies
  * [Dipshits United](Dipshits-United)
