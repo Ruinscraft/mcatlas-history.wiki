@@ -7,6 +7,7 @@ Grand Siberia is a nation located in Kolyma, East Russia.
 * Culture: Krushnovian
 * Religion: Shrekism
 * Date of founding: 21/06/21
+* Anthem: _"Boerdiez Twieten, tat Suied ond Sund"_ (Tweeting birds, how sweet and sound!) Set to the tune of "Pommernlied"
 * Allied with: North America, German Empire, Dutch Empire, Byzantine Empire, Georgian Empire
 
 ## History
