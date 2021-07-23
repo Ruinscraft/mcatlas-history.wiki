@@ -14,7 +14,7 @@ Grand Siberia is a nation located in Kolyma, East Russia.
 After the fall of Turkish-Estonia on the 21st of June, 2021, Vod Krushnov was left without a nation. With great charity, DinoDeniz gave his remaining treasury of c.1400 gold to Pastelant, that quickly founded Kolyma -later renamed New Magadan, and eventually Grand Siberia. On the 26th, he crowned King Knugen the first king of Grand Siberia, and the government was formed. 
 
 Throughout July, the government has financial problems; due to the absences of the Chancellor and Serene Doge of the Capitol, Pastelant. However, this later stabilized by the middle of the month. The population grew to five.
-When Pastelant sailed out a boat from the docks of New Brittania, war was declared on the nation. The boat was returned, but a siege was still attempted. Thankfully, it was repelled. The chief of New Brittania attempted to enforce surrender -despite the war being decisive- and wanted three stacks of diamond, but this was rejected.
+When Pastelant sailed out a boat from the docks of New Brittania, war was declared on the nation. The boat was returned, but a siege was still attempted. Thankfully, it was repelled. The chief of New Brittania attempted to enforce surrender -despite the war being decisive- and wanted three stacks of diamond, but this was rejected. The Treaty of Alexandria was sent, but was swiftly declined. All in both towns were outlawed, and it became a Cold War- which is still ongoing.
 
 ## Government
 
