@@ -203,6 +203,7 @@
  * [The Great Staff Loss of 2021](The-Great-Staff-Loss-of-2021)
  * [The Colombian Cat Killings](The-Colombian-Cat-Killings)
  * [The Age of Autocracy](The-Age-of-Autocracy)
+ * [The Literary Boom](The-Literary-Boom)
 ### Buildings
  * [E-Bruh](E-Bruh)
  * [Abuja City Gate](Abuja-City-Gate)
