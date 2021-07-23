@@ -6,7 +6,7 @@ Vod Krushnov is a town in Kolyma, East Russia, and is the current capitol of Gra
 * Culture: Krushnovian/Dutch
 * Language: Krushnovian
 * Ethnicity: Roman-German, Dutch, Native Kolyma
-* Anthem: _"Boerdiez Twieten, tat Suied ond Saund"_ (Tweeting birds, how sweet and sound!) Set to the tune of "Pommernlied"
+* Anthem: _"Boerdiez Twieten, tat Suied ond Sund"_ (Tweeting birds, how sweet and sound!) Set to the tune of "Pommernlied"
 
 ## History
 
