@@ -26,14 +26,14 @@ Vod Krushnov is situated in a small valley and the surface of a lake, with some 
 The tundra temperature in winter can drop to -10 degrees Celsius or below, and in the Summer rise to 10-12 degrees Celsius. The Northern side of the town is covered with snow, and the Southern side is greener. However, the permafrost means food is mostly grown in hydroponics on the lake's surface.
 The thick forests allow for a good amount of wood to be harvested, though it is completely spruce. Some of the older trees reach 30 blocks tall and require and good amount of time to harvest. This industry isn't sustainable and a treeless plain is slowly growing out from the town.
 It is the most Eastern town in the Northern Hemisphere, and is the second most Eastern town in the entirety of McAtlas.
-There are several islands controlled by Vod Krushnov, all in the River Shrek- Poempkinnes Island, Fort Shrekezdejl,
+There are several islands controlled by Vod Krushnov, all in the River Shrek- Poempkinnes Island, Fort Shrekezdejl. There are also a few independent islands (see Politics).
 
 ## Government and Politics
 
 Vod Krushnov is a Serene Republic, ruled over by a Serene Duke, or "Serien Doge". There are two other parties: the liberals and the biberals (conservatives), but the biberals are in charge and are the government. The Serene Duke enjoys a good amount of power and can veto at will, but the King has the final say- that is if the hound majesty cares to give a bark or whine of opinion. It is the capitol of Grand Siberia, and also the Royal City of the Dog Monarchy and the Serene Senate (Krushnovian: Serien Senejt). The Senejt is led by the Serien Doge, but is moderated by the Speaker. He makes sure everyone speaks at the right times, and shuts up at the right times too.
 The town is on good terms with all the Dutch towns and nations, especially Arbiter404. Though he has publicly criticized the town's architecture to being "rubbish", the alliance goes strong. Pastelant himself also frequents North America and Davisville.
 
-In Lake Krushnov, there are two independent island microstates- Eisland and Cuerntonland. They are ignored and remain on good terms with the Vod Krushnov population.
+In Lake Krushnov, there are two independent island microstates- Eisland and Stettiner Island. They are ignored and remain on good terms with the Vod Krushnov population.
 
 
 ## Architecture, Culture and the Arts
