@@ -1,6 +1,6 @@
 Shrekism (Krushnovian: Shrekizm. Dutch: Shrek Religie) is a popular religion in MCAtlas.
 
-* Followers: 15
+* Followers: 15-17
 * Founded: May 2021
 * Leader: None
 * Town of origin: Vod Krushnov
