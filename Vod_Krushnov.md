@@ -26,7 +26,7 @@ Vod Krushnov is situated in a small valley and the surface of a lake, with some 
 The tundra temperature in winter can drop to -10 degrees Celsius or below, and in the Summer rise to 10-12 degrees Celsius. The Northern side of the town is covered with snow, and the Southern side is greener. However, the permafrost means food is mostly grown in hydroponics on the lake's surface.
 The thick forests allow for a good amount of wood to be harvested, though it is completely spruce. Some of the older trees reach 30 blocks tall and require and good amount of time to harvest. This industry isn't sustainable and a treeless plain is slowly growing out from the town.
 It is the most Eastern town in the Northern Hemisphere, and is the second most Eastern town in the entirety of McAtlas.
-There are several islands controlled by Vod Krushnov, all in the River Shrek- Poempkinnes Island, Fort Shrekezdejl, Kjentbrient Island. Boelbrien Island has been left as a nature reserve. There are also a few independent islands (see Politics).
+There are several islands controlled by Vod Krushnov, all in the River Shrek- Poempkinnes Island, Fort Shrekezdejl, Kjentbrient Island and Hanz-Joehan Island. Boelbrien Island has been left as a nature reserve. There are also a few independent islands (see Politics).
 
 ## Government and Politics
 
