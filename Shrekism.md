@@ -23,4 +23,4 @@ The hometown of Shrekism, Vod Krushnov, is considered a holy site- the most reli
 
 ## Distribution
 
-Shrekism is found in large parts of Davisville, and throughout Europe. But the only nations that accept it is Great Siberia and Alexandria and other Dutch nations. After the fall of Magadan to the lack of Gold, the citizens did flee to Dutch Africa, increasing the numbers there. After the griefing of Dutch Africa, they moved to Alexandria. Within a month or so, the Religion numbers about 15. Though it is minor, it is the main religion of East Russia and parts of South Africa and Egypt.
+Shrekism is found in large parts of Davisville, and throughout Europe. But the only nations that accept it is Great Siberia and Alexandria and other Dutch nations. After the fall of Magadan to the lack of Gold, the citizens did flee to Dutch Africa, increasing the numbers there. After the griefing of Dutch Africa, they moved to Alexandria. Within a month or so, the Religion numbers about 15. Though it is minor, it is the main religion of East Russia and parts of South Africa and Egypt and Seoul.
