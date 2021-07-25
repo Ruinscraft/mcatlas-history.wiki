@@ -1,0 +1,2 @@
+# Overview
+The "Pants Manifesto" was published on july 22nd 2021. The Manifesto highlights various rules or "paths" to succeed in McAtlas on a Societal level. The Pants Manifesto was made by Xpants64 and can be bought at the shop in raleigh, it can also be read at the library of Alexandria. 
