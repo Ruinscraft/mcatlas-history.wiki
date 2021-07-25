@@ -224,9 +224,6 @@
  * [The Institute of Agriculture](The-Institute-of-Agriculture)
  * [The Grand Adygea Mosque](The-Grand-Adygea-Mosque)
  * [Grand Basilica of St. Reviewbrah](Grand-Basilica-of-St.-Reviewbrah)
-
-### Geographical Places
-
 ### Dynasties, Houses, and Families
  * [Von Bohema](Von-Bohema)
  * [Von Dog](Von-Dog)
