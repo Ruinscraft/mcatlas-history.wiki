@@ -9,7 +9,7 @@ Grand Siberia (Krushnovian: Krande Seibirie) is a nation located in Kolyma, East
 * Date of founding: 21/06/21
 * Anthem: _"Boerdiez Twieten, tat Suied ond Sund"_ (Tweeting birds, how sweet and sound!) Set to the tune of "Pommernlied"
 * Allied with: North America, German Empire, Dutch Empire, Byzantine Empire, Georgian Empire
-* National Weapon: _"Shrekez Smeitstreng on Woarz Woanen"_ (Diamond Sword with Unbreaking III, Fire Aspect II, Knockback I, Sweeping Edge III, Bane of the Arthropods IV)
+* National Weapon (Currently lost): _"Shrekez Smeitstreng on Woarz Woanen"_ (Diamond Sword with Unbreaking III, Fire Aspect II, Knockback I, Sweeping Edge III, Bane of the Arthropods IV)
 
 ## History
 
