@@ -316,4 +316,6 @@
 
 **July 10th** A lack of war causes a literary boom as Arbiter constructs the Library of Alexandria. More books are published in Krushnovian and English. Simultaneously, 
 
-**July 21st** Cuerny publishes his manifesto a founds the Cuernyism Ideology, that is a hit in many towns. War breaks out between New Brittania (Byzantine Empire) and Vod Krushnov (Grand Siberia)
+**July 21st** Cuerny publishes his manifesto a founds the Cuernyism Ideology, that is a hit in many towns. War breaks out between New Brittania (Byzantine Empire) and Vod Krushnov (Grand Siberia). The CSA is founded with its capitol at miami, Raleigh joins aswell.
+
+**July 22nd** Xpants64 Publishes his manifesto which is even more popular as Cuernys. 
