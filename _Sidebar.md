@@ -257,7 +257,8 @@
 ### Books and Items of Interest
 * [Cuerny's Manifesto](Cuerny's_Manifesto)
 * [Epic of Ketamine Yoda](Epic_of_Ketamine_Yoda)
-
+* [Bible ov Shrek](Bible_of_Shrek)
+* [XPants' Manifesto](Xpant'_Manifesto)
 ### Companies
  * [Dipshits United](Dipshits-United)
  * [E-Bruh](E-Bruh)
