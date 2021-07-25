@@ -231,10 +231,10 @@
  * [Von Bohema](Von-Bohema)
  * [Von Dog](Von-Dog)
  * [House Progetovič](House-Progetovič)
+ * [House paleles](House-paleles)
  * [House Perq](House-Perq)
  * [House Auchimonde](House-Auchimonde)
  * [House Grantdrew](House-Grantdrew)
- * [House Elaine (empty)](House-Elaine)
  * [Af Vendsyssel](Af-Vendsyssel)
 ### Religions and Cults
  * [Shrekism](Shrekism)
