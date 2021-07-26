@@ -318,4 +318,4 @@
 
 **July 21st** Cuerny publishes his manifesto a founds the Cuernyism Ideology, that is a hit in many towns. War breaks out between New Brittania (Byzantine Empire) and Vod Krushnov (Grand Siberia). The CSA is founded with its capitol at miami, Raleigh joins aswell.
 
-**July 22nd** Xpants64 Publishes his manifesto which is even more popular than Cuernys. 
+**July 22nd** Xpants64 Publishes his manifesto which seems to be more liked than cuernys but does not sell as much.
