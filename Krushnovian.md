@@ -3,8 +3,8 @@ Krushnovian is a rare language/dialect of Vod Krushnov that developed in mid-202
 ## Statistics
 
 * Ethnicity: Krushnovian, Magadanian, Siberian
-* Native speakers: 5 players (July 2021)
-* L2 speakers: 10-14 players (July 2021)
+* Native speakers: 7 players (July 2021)
+* L2 speakers: 15-20 players (July 2021)
 * Language family: Indo-European, Germanic, West Germanic, Ingvaeonic, Anglo-Frisian, Anglic
 * Early forms: Krushnov Spelling Forms, Early Krushnovian
 * Writing system: Latin alphabet
