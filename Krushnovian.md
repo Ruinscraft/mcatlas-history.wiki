@@ -25,6 +25,7 @@ As trade expanded, new trans-Siberian highways connected private or hard-to-reac
 # Great tense reforms of June and July
 
 Dutch and German influence significantly influenced the Past and Future tenses, and the use of agglutination. As more books were acquired, it was at this time the Epic of Ketamine Yoda was started. By the end of June, the language's tenses had completely changed. The perfect and imperfect tenses were formed to be similar to those found in Dutch.
+Into July, the tense changes became standardized, and there were some spelling changes and more vocabulary added- mostly describing diplomacy and shipping. Some Byzantine-Danish influence also came as the alliance with the Empire continued. A perfect and an imperfect tense for the past were slowly introduced by the end of July.
 
 ## Grammar and vocabulary
 
