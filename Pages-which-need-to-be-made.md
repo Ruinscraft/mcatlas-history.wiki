@@ -22,7 +22,6 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 ## Write:
 ### Nations:
 * Africa
-* Malyesa's Italy
 * Grand-Est
 * New Zealand
 * Central America
@@ -83,7 +82,6 @@ This is a dynamic list of pages that need to be made or remade. If you want a pa
 * superiorob
 * LilFuxGiven
 * Benjiii
-* ILagWithShaders
 * Kornel 
 * charliver
 * elaine0204 
