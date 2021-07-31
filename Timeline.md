@@ -314,8 +314,8 @@
 
 **July 1st** To celebrate MCAtlas' 2nd anniversary, the staff organize another powder hunt.
 
-**July 10th** A lack of war causes a literary boom as Arbiter constructs the Library of Alexandria. More books are published in Krushnovian and English. Simultaneously, 
+**July 10th** A lack of war causes a literary boom as Arbiter constructs the Library of Alexandria. More books are published in Krushnovian and English.
 
-**July 21st** Cuerny publishes his manifesto a founds the Cuernyism Ideology, that is a hit in many towns. War breaks out between New Brittania (Byzantine Empire) and Vod Krushnov (Grand Siberia). The CSA is founded with its capitol at miami, Raleigh joins aswell.
+**July 21st** Cuerny publishes his manifesto and founds the Cuernyism Ideology that is a hit in many towns. War breaks out between New Britania (Byzantine Empire) and Vod Krushnov (Grand Siberia). The CSA is founded with its capitol at Miami. Raleigh joins the new nation.
 
-**July 22nd** Xpants64 Publishes his manifesto which seems to be more liked than cuernys but does not sell as much.
+**July 22nd** Xpants64 publishes his manifesto, which seems to be more liked than cuerny's, but it does not sell as well as curney's.
