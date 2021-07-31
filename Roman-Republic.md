@@ -19,4 +19,4 @@ _April 14th_
 With Malyesa as Empress and Rome as the capital, the country of Italia decided to rename itself as the "Roman Republic". Recovering from the past Italian Civil War, the new republic faced many obstacles, including the need to regrow the nation back to its former glory.
 ***
 
-For info on the entire nation, visit (Italy)[Italy]
+For info on the entire nation, visit [Italy](Italy)
