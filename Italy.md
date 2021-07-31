@@ -1,7 +1,7 @@
 ***
 **Overview**
 
-Italy/Italia/Roman Empire (any many other names later on) was a nation created by [Malyesa](Malyesa) on February 19th, 2020 as an act of treason. It was ruled by [Empress Malyesa](Malyesa) throughout most of its lifespan. [Emperor Soverhs](Soverhs) and Doggerland were the CoKings of the nation. The capital of the nation was [Rome](Rome) for most of its existence.
+Italy/Italia/Roman Empire (and many other names later on) was a nation created by [Malyesa](Malyesa) on February 19th, 2020 as an act of treason. It was ruled by [Empress Malyesa](Malyesa) throughout most of its lifespan. [Emperor Soverhs](Soverhs) and Doggerland were the CoKings of the nation. The capital of the nation was [Rome](Rome) for most of its existence.
 After The Great Betrayal, the nation had many troubles. The nation was CoKing deleted by vampZmainANISA in late April, and ILagWithShaders recreated the nation shortly after. Power transitioned twice and, eventually, the failing nation merged with [kamiheartlemon's](kamiheartlemon).
 ***
 **History**
@@ -20,6 +20,6 @@ vampZmainANISA joins the server and creates a town and a nation. They delete the
 [Empress Malyesa](Malyesa) decides to transition power to Pope k0rnel. The nation's new capital becomes Drewsalem and the nation is renamed to the Spanish Empire. The nation keeps the tag of SPQR.
 
 **Mid - Late May**
-After realizing the nation is decreasing in size, and with Eurasia growing rapidly, the nation is disbanded and most towns (including Rome, Drewsalem, Monaco Troyes, and Flueelapass) join [Eurasia](Eurasia). With a sudden spike in population, [Eurasia](Eurasia) comfortably sits as the #1 nation.
+After realizing the nation is decreasing in size, and with Eurasia growing rapidly, the nation is disbanded and most towns (including [Rome](Rome), Drewsalem, Monaco Troyes, and Flueelapass) join [Eurasia](Eurasia). With a sudden spike in population, [Eurasia](Eurasia) comfortably sits as the #1 nation.
 ***
 
