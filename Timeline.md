@@ -319,3 +319,5 @@
 **July 21st** Cuerny publishes his manifesto and founds the Cuernyism Ideology that is a hit in many towns. War breaks out between New Britania (Byzantine Empire) and Vod Krushnov (Grand Siberia). The CSA is founded with its capitol at Miami. Raleigh joins the new nation.
 
 **July 22nd** Xpants64 publishes his manifesto, which seems to be more liked than cuerny's, but it does not sell as well as curney's.
+
+**Late July** CSA quickly crumbles as Miami is deleted as Raleigh secedes and creates it's own nation.
