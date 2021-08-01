@@ -11,7 +11,7 @@ Krushnovian is a rare language/dialect of Vod Krushnov that developed in mid-202
 * Primary official language: One town, one nation 
 * Secondary Official language: Six towns, two nations
 * Language status: Vulnerable
-* Dialects: Standard Krushnovian, Rikretfir Dialect
+* Dialects: Standard High Krushnovian, Rikretfir Dialect
 
 ## History
 
