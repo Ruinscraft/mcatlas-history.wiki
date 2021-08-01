@@ -11,6 +11,7 @@ Krushnovian is a rare language/dialect of Vod Krushnov that developed in mid-202
 * Primary official language: One town, one nation 
 * Secondary Official language: Six towns, two nations
 * Language status: Vulnerable
+* Dialects: Standard Krushnovian, Rikretfir Dialect
 
 ## History
 
@@ -25,7 +26,7 @@ As trade expanded, new trans-Siberian highways connected private or hard-to-reac
 # Great tense reforms of June and July
 
 Dutch and German influence significantly influenced the Past and Future tenses, and the use of agglutination. As more books were acquired, it was at this time the Epic of Ketamine Yoda was started. By the end of June, the language's tenses had completely changed. The perfect and imperfect tenses were formed to be similar to those found in Dutch.
-Into July, the tense changes became standardized, and there were some spelling changes and more vocabulary added- mostly describing diplomacy and shipping. Some Byzantine-Danish influence also came as the alliance with the Empire continued. A perfect and an imperfect tense for the past were slowly introduced by the end of July.
+Into July, the tense changes became standardized, and there were some spelling changes and more vocabulary added- mostly describing diplomacy and shipping. Some Byzantine-Danish influence also came as the alliance with the Empire continued. A perfect and an imperfect tense for the past were slowly introduced by the end of July. Rikretfir Dialect also began to diverge from the standard language.
 
 ## Grammar and vocabulary
 
@@ -43,4 +44,5 @@ An English speaker and a Krushnovian can understand each other a bit better than
 
 Krushnovian is a very minor language, and is at threat of being lost- especially since the Magadan Dark Age. However, the Dutch towns sometimes use it and have a few examples of it in their libraries. After the great grief of Dutch Africa, these texts and speakers of the language moved to Alexandria. There are many examples of the language in the Library of Alexandria.
 It is however the main language of Grand Siberia, the capitol and the Religion of Shrekism. The new source of books means more of it is published each day. Also, to navigate Kolyma, you need knowledge of the language to get around. This is because the Routes use signs in the language.
+There is a secondary dialect used by Regret_4 in his duchy called Reikretfir that only has two native speakers and one secondary speaker. It is an older form of the language and closer to English but is still easily mutually understood between those speakers and the standard Krushnovian speakers.
 The most primary speakers are in Vod Krushnov, while the most secondary speakers are in Alexandria.
