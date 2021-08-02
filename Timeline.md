@@ -316,7 +316,7 @@
 
 **July 1st** To celebrate MCAtlas' 2nd anniversary, the staff organize another powder hunt.
 
-**July 10th** A lack of war causes a literary boom as Arbiter constructs the Library of Alexandria. More books are published in Krushnovian and English.
+**July 10th** A lack of war causes a [Literary Boom](https://github.com/Ruinscraft/mcatlas-history/wiki/The-Literary-Boom) as Arbiter constructs the Library of Alexandria. More books are published in Krushnovian and English.
 
 **July 21st** Cuerny publishes his manifesto and founds the Cuernyism Ideology that is a hit in many towns. War breaks out between New Britania (Byzantine Empire) and Vod Krushnov (Grand Siberia). The CSA is founded with its capitol at Miami. Raleigh joins the new nation.
 
