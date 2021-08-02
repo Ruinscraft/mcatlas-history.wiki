@@ -322,4 +322,4 @@
 
 **July 22nd** Xpants64 publishes his manifesto, which seems to be more liked than cuerny's, but it does not sell as well as curney's.
 
-**Late July** CSA quickly crumbles as Miami is deleted as Raleigh secedes and creates it's own nation.
+**Late July** CSA is given ownership to Xpants64 of Raleigh as Miami is deleted, he changes the name to british empire. 
