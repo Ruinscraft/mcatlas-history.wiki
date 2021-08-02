@@ -38,7 +38,7 @@
 
 **Jul 26th** Abraxis_97 leaves the Server and Vanity becomes ruler of Europa. Europa is then rebranded to France.
 
-**Jul 27th** AkselHolmsted becomes ruler of Europa after an arguement with Vanity.
+**Jul 28th** AkselHolmsted becomes ruler of Europa after an arguement with Vanity.
 
 **Jul 29th** [Samoa](Samoa) is founded by [MellowJelloh](MellowJelloh).
 
@@ -46,13 +46,17 @@
 
 ## August 2019
 
+**Aug 1st** 
+
 **Early August** The first nation of [Canada](Canada) is founded by Hightech_Caveman. The first Europa disolves.
 
 **Aug 2nd** China overtakes United States as the largest nation.
 
-**Aug 3rd** Europa has another change of ownership. As Copenhagen leaves, CreateAlex is assumably made king.
+**Aug 3rd** Europa has another change of ownership. As Copenhagen leaves, CreateAlex is assumably made king. Europa then rebrands to EU.
 
 **Aug 6th** Canada quickly takes towns from United States to become the largest nation, overtaking China.
+
+**Aug 8th** The original Europath project is founded.
 
 **Aug 11th** [Rome](Rome) is founded by bottlecqp.
 
@@ -74,9 +78,7 @@
 
 **Mid September** [Eureka](Eureka), part of California, becomes the largest town. The great raid of MCAtlas happens, the culprit being none other than geographiaxyz. 
 
-**Sep 14th** [Berlin](Berlin) is founded by [moust4che2](moust4che2). 
-
-**Sep 15th** Germania is founded by Victim__, which later becomes the [German Empire](German_Empire).
+**Sep 14th** [Berlin](Berlin) is founded by [moust4che2](moust4che2), Germania is founded by Victim__, which later becomes the [German Empire](German_Empire). 
 
 **The first Golden Age ends with the foundation of the [German Empire](German_Empire). Nations now usually last much longer and grow to previously unimaginable sizes. MCAtlas is now dominated by global superpowers. The Pre-German Age begins.**
 
