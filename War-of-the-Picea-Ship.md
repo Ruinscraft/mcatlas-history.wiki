@@ -29,7 +29,7 @@ On a usual spy mission on his trusty boat on the 2nd of August, HKB Ragnaroem, P
 
 ## Peace and the Entente
 
-The items given turned out to not be Pastelant's, but were in fact far greater than the ones he had before. Hitherto, he had unenchanted armor and a weak sword, but he was given his strongest sword yet- stronger than the one stolen at Seoul. So, he offered peace -which was accepted- and the nation and town allied. Not only that, but King Knugen I and the Chancellor swore protection and guaranteed the town's sovereignty. This marks the beginning the Britannic-Siberian Entente. It is debated whether Grand Siberia was given a sound defeat 
+The items given turned out to not be Pastelant's, but were in fact far greater than the ones he had before. Hitherto, he had unenchanted armor and a weak sword, but he was given his strongest sword yet- stronger than the one stolen at Seoul. So, he offered peace -which was accepted- and the nation and town allied. Not only that, but King Knugen I and the Chancellor swore protection and guaranteed the town's sovereignty. This marks the beginning the Britannic-Siberian Entente. It is debated whether Grand Siberia was given a sound defeat or an allied white-peace. Either way, they were thoroughly defeated at the Canary Islands.
 
 ### Aftermath and cultural influence
 
