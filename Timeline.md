@@ -323,3 +323,6 @@
 **July 22nd** Xpants64 publishes his manifesto, which seems to be more liked than cuerny's, but it does not sell as well as curney's.
 
 **Late July** CSA is given ownership to Xpants64 of Raleigh as Miami is deleted, he changes the name to british empire. 
+## August 2021
+
+**August 2nd** Allied Peace is signed between Grand Siberia and New Britania as the Britannic-Siberian Entente is formed. Grand Siberia forced to pay war reperations.
