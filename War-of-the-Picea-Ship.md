@@ -33,6 +33,6 @@ The items given turned out to not be Pastelant's, but were in fact far greater t
 
 ### Aftermath and cultural influence
 
-Grand Siberia still owes reparation, and Basilica construction was paused. But, the equipment given at peace made the nation far stronger. New Britannia was now stronger with a protector and un-outlawed the Serene Doge and Chancellor (though the town remains non-public). Being the first war of both towns, it became almost a premise for legends and poems as the iconic boat became well known as the start for an entire war. A sport is taking shape in Vod Krushnov called Picea (Latin for Spruce), based on the boats used continually throughout the conflict.
+Grand Siberia still owes reparation, and Basilica construction was paused. But, the equipment given at peace made the nation far stronger. New Britannia was now stronger with a protector and un-outlawed the Serene Doge and Chancellor (though the town remains non-public). Being the first war of both towns, it became almost a premise for legends and poems as the iconic boat became well known as the start for an entire war. A sport is taking shape in Vod Krushnov called Picea (Latin for Spruce), based on the boats used continually throughout the conflict. The towns remain sort of friendly rivals and diplomacy continues to improve.
 
-The towns remain sort of friendly rivals and diplomacy continues to improve.
+Though it was MCAtlas' first war in a while, the war had little influence on the world. Though the town of Stonks is bitter about their rejected involvement and are still missing their chest-plate that was lost to Pastelant when he accidentally picked it up. He has a habit of accidentally stealing things. He offered to give it back, but they gave up.
