@@ -5,7 +5,7 @@ Shrekism (Krushnovian: Shrekizm. Dutch: Shrek Religie) is a popular religion in 
 * Leader: None
 * Town of origin: Vod Krushnov
 
-## Origin
+## Origin and History
 
 Shrek has always been a mythological figure, sometimes called "bolotny korol" by the locals in the Kolyma religion for perhaps centuries. But the modern religion was formed around May 2021 when the settler from Rome, Pastelant, had a vision of him telling him to spread the faith.
 
