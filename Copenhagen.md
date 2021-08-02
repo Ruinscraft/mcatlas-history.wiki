@@ -4,7 +4,7 @@ Copenhagen is as of April 26th, 2021 the second oldest town in Europe behind Por
 ![Spawn area of Copenhagen](https://static.wikia.nocookie.net/mcatlasnations/images/d/de/2021-04-20_11.08.19.png/revision/latest/scale-to-width-down/978?cb=20210426182138)
 
 # Geography
-Copenhagen, the real life capital of Denmark is a town located in northern Europe. It has 2 residents and spans over 270 chunks covering half of Denmark, a piece of Skåne and a large part of northern Germany. It formerly bordered EsbjergHolyCity, Northern Bravaria, Vienna, Hamburg and Stroby which no longer exist. Copenhagen has historically had good relations with towns such as Vienna, Paris, Krete, Faroe Islands, East Berlin and Schwyz, while EsbjergHolyCity was it's former arch-enemy.
+Copenhagen, the real life capital of Denmark is a town located in northern Europe. It has 22 residents and spans over 489 chunks covering half of Denmark, Skåne, Halland and a large part of northern Germany. It formerly bordered EsbjergHolyCity, Northern Bravaria, Vienna, Hamburg and Stroby which no longer exist. Copenhagen has historically had good relations with towns such as Vienna, Paris, Krete, Faroe Islands, East Berlin and Schwyz, while EsbjergHolyCity was it's former arch-enemy.
 
 # History
 ## The First Day
