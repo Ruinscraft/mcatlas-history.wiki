@@ -11,23 +11,23 @@ The War of the Picea Ship (Krushnovian: _Woar dir Coagen Spruss_ ) was a war bet
 * Casus Belli/Type of war: Originally a declared De Jure war for the claim on a Spruce Boat, later became a rivalry war to show supremacy.
 * Outcome: Allied peace, debated sound defeat for Grand Siberia
 
-### The War
+## The War
 
-## The declaration
+### The declaration
 
 During the Serene Duke's/Chancellor's first visit to the Britannic islands, he took a ride in a boat and sailed up to Gibraltar and Lisbon. He ignored calls for the boat to be returned, and soon Chieftain SpoofySharkie formally declared war on the nation. In the early days, the legitimacy of this declaration was questioned but soon the town left the Byzantine Empire and took military control into it's own hands.
 
 Even though the boat was returned, a siege was attempted upon Vod Krushnov but no perms were enabled at the town. It was repelled. The Treaty of Alexandria -white peace and truce- was sent was declined. So ended the first day of the war.
 
-## The Cold Period
+### The Cold Period
 
 During the days after, frequent spying was undertaken by the Siberian government- using their own boats. They remained suspicious of each other, and the players of each town were outlawed by the other. During this time, New Britannia joined Atlantic and eventually became independent without a nation.
 
-## Battle of Canary Islands and the Treaty of Krushnov
+### Battle of Canary Islands
 
 On a usual spy mission on his trusty boat on the 2nd of August, HKB Ragnaroem, Pastelant was led into the main home of the Chieftain where he was killed and made to respawn in a makeshift prison. It was not plotted, and he promptly escaped. With all of his things lost, Pastelant invited the Chieftain over to the senate of Vod Krushnov. 7021 offered militaristic support in a proposed Battle of Shrekenseidz, but this was declined by Pastel over fear of betrayal (it is unknown if 7021 was going to betray and kill the Duke or not). After bartering, half of Pastel's items were returned in exchange for half the treasury (70 gold).
 
-## Peace and the Entente
+### Peace and the Entente
 
 The items given turned out to not be Pastelant's, but were in fact far greater than the ones he had before. Hitherto, he had unenchanted armor and a weak sword, but he was given his strongest sword yet- stronger than the one stolen at Seoul. So, he offered peace -which was accepted- and the nation and town allied. Not only that, but King Knugen I and the Chancellor swore protection and guaranteed the town's sovereignty. This marks the beginning the Britannic-Siberian Entente. It is debated whether Grand Siberia was given a sound defeat or an allied white-peace. Either way, they were thoroughly defeated at the Canary Islands.
 
