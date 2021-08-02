@@ -18,7 +18,9 @@ The Federation of Turkish-Estonia, the first nation that Vod Krushnov was in, wa
 
 MrBlazey's departure from Petrolopsk allowed a lack of competition for Vod Krushnov in July. Expansion slowed as more gold was needed for nation maintenance, but the construction of the Basilica of St Reviewbrah began. This took up most of the resources. It was also at this time that there were more writings in Krushnovian. This era was pretty stagnant, but Vod Krushnov's population grew to four and the town became more established. A railway was also built from Hund, linking the two towns.
 
-On the 21st of July, 2021, New Brittania declared war on Vod Krushnov after Pastelant stole a boat from one of the docks and sailed it up towards Gibraltar and Porto. The boat was returned but New Brittania still attempted to siege the town down. One wall was damaged, but that's about it, and the siege was repelled. The chief, SpoofySharkie, attempted to enforce a surrender -despite Vod Krushnov technically being undamaged and the war being indecisive- and wanted three stacks of diamond blocks, but this was rejected. The Treaty of Alexandria was sent -white peace- but was swiftly declined. It became a cold war of sorts, and remains an ongoing strife. During this time, the Guate-Krushnov canal and Port Brijetdochtor were built.
+On the 21st of July, 2021, New Brittania declared the War of the Picea Ship on Vod Krushnov after Pastelant stole a boat from one of the docks and sailed it up towards Gibraltar and Porto. The boat was returned but New Brittania still attempted to siege the town down. One wall was damaged, but that's about it, and the siege was repelled. The chief, SpoofySharkie, attempted to enforce a surrender -despite Vod Krushnov technically being undamaged and the war being indecisive- and wanted three stacks of diamond blocks, but this was rejected. The Treaty of Alexandria was sent -white peace- but was swiftly declined. It became a cold war of sorts. During this time, the Guate-Krushnov canal and Port Brijetdochtor were built.
+
+After a trap by the Chief of New Brittania on the 2nd of August and an escape of the Serene Doge from the jail, the unarmed leader was prepared to buy half the items back, as long as they were returned first. After some negotiations, better gear for 70 gold was given and an alliance known as the Brittanic-Siberian Entente was formed, and Grand Siberia became a protector. Vod Krushnov was impacted financially because of the reparations and the Basilica's construction was halted. 
 
 ## Geography and Climate
 
@@ -30,10 +32,12 @@ There are several islands controlled by Vod Krushnov, all in the River Shrek's a
 
 ## Government and Politics
 
-Vod Krushnov is a Serene Republic, ruled over by a Serene Duke, or "Serien Doge". There are two other parties: the liberals and the biberals (conservatives), but the biberals are in charge and are the government. The Serene Duke enjoys a good amount of power and can veto at will, but the King has the final say- that is if the hound majesty cares to give a bark or whine of opinion. It is the capitol of Grand Siberia, and also the Royal City of the Dog Monarchy and the Serene Senate (Krushnovian: Serien Senejt). The Senejt is led by the Serien Doge, but is moderated by the Speaker. He makes sure everyone speaks at the right times, and shuts up at the right times too.
+Vod Krushnov is a Serene Republic, ruled over by a Serene Duke, or "Serien Doge". There are two other parties: the liberals and the biberals (conservatives), but the biberals are in charge and are the government. The Serene Duke enjoys a good amount of power and can veto at will, but the King has the final say- that is if the hound majesty cares to give a bark or whine of opinion. It is the capitol of Grand Siberia, and also the Royal City of the Dog Monarchy and the Serene Senate (Krushnovian: Serien Senejt). The Senejt is led by the Serien Doge, but is moderated by the Speaker. He makes sure everyone speaks at the right times, and shuts up at the right times too. There are several duchies: Krushnov, the central duchy operated by the Serene Duke himself, Shrekenseidz across the River Shrek operated by Duke JacktheLegend, and Rikretfir operated by Duke Regret_4.
 The town is on good terms with all the Dutch towns and nations, especially Arbiter404. Though he has publicly criticized the town's architecture to being "rubbish", the alliance goes strong. Pastelant himself also frequents North America and Davisville.
 
-In Lake Krushnov, there are two independent island microstates- Eisland and Stettiner Island. They are ignored and remain on good terms with the Vod Krushnov population.
+After the War of the Picea Ship, the Brittanic-Siberian Entente was signed, creating a strong protector coaltion.
+
+In Lake Krushnov, there are two independent island microstates- Eisland and Stettiner Island. They are ignored and remain on good terms with the Vod Krushnov population. 
 
 
 ## Architecture, Culture and the Arts
