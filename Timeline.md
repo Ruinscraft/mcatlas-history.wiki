@@ -60,7 +60,7 @@
 
 **Aug 11th** [Rome](Rome) is founded by bottlecqp.
 
-**Aug 15th** The Europath is founded.
+**Aug 15th** The Europath north german network is completed. 
 
 **Aug 30th** Sweden becomes Scandinavia after obtaining Copenhagen and Oslo.
 
