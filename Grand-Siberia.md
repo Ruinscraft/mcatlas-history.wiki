@@ -1,6 +1,6 @@
 Grand Siberia (Krushnovian: Krande Seibirie) is a nation located in Kolyma, East Russia.
 
-* Population: 6 (July 2021)
+* Population: 8 (August 2021)
 * Capital: Vod Krushnov
 * Political system: Federal Constitutional Monarchy
 * Ethnicity/Nationality Origin: Dutch, native Kolyma, Roman-German
