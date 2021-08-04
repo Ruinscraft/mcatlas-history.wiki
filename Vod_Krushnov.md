@@ -1,7 +1,7 @@
 Vod Krushnov is a town in Kolyma, East Russia, and is the current capitol of Grand Siberia.
 
 * Location: Kolyma, East Russia
-* Population: 7 (July 2021)
+* Population: 8 (August 2021)
 * Political system: Serene Republic
 * Culture: Krushnovian/Dutch
 * Language: Krushnovian
