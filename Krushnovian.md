@@ -23,10 +23,14 @@ When Pastelant settled around the old buildings, he thought of correcting some o
 
 As trade expanded, new trans-Siberian highways connected private or hard-to-reach towns in the area together. These were constructed crudely, yet complete, and the signs used on them were completely in Krushnovian, that was beginning to bring in Dutch grammar and other forms of spelling from Dutch Africa (now Dutch Empire). As the supply of books increased during this time in  May, and as the need for the Shrekist faith to be noted down into a Great Bible, new vocabulary was introduced. At this time, English and Krushnovian grew further apart. 
 
+Very little of this original language has been preserved, as there is only enough to cover 10 pages in total of a book. The largest texts are the original Bible ov Shrek, parts of the now unused trans-Siberian highways and the preserved Original Constitution of Vod Krushnov in the the Senate hall. The rest of the signs were preserved until early August, when removed during the great town restoration. There are no speakers of it, apart from perhaps Pastelant himself, and the vocabulary only consists of a hundred words because of the lack of written work. 
+
 # Great tense reforms of June and July
 
 Dutch and German influence significantly influenced the Past and Future tenses, and the use of agglutination. As more books were acquired, it was at this time the Epic of Ketamine Yoda was started. By the end of June, the language's tenses had completely changed. The perfect and imperfect tenses were formed to be similar to those found in Dutch.
 Into July, the tense changes became standardized, and there were some spelling changes and more vocabulary added- mostly describing diplomacy and shipping. Some Byzantine-Danish influence also came as the alliance with the Empire continued. A perfect and an imperfect tense for the past were slowly introduced by the end of July. Rikretfir Dialect also began to diverge from the standard language.
+
+There is a substantial amount of texts written during these reforms, and the development of them has been documented well and are in the Library of Pogtopia. A few native scholars study it and are well-learned in it these days.
 
 ## Grammar and vocabulary
 
