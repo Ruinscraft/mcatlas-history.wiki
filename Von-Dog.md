@@ -6,7 +6,7 @@ Originating from the Broentzkib Hill, around the Duchy of Shrekseidz, Knugen I w
 
 ## Members
 
-* **Knugen I** , First King of Grand Siberia (3/06/21-
+* **Knugen I** , First King of Grand Siberia (3/06/21- **[Reign: 21/06/21-]**
 * Kristina of Shrekeseidz, First Queen Consort of Grand Siberia (20/06/21-
 * Knugen II, First Prince, Firstborn son of Knugen I of Grand Siberia and Heir apparent (28/07/21-
 * Kriztoefoer I, Second Prince, Secondborn son of Knugen I of Grand Siberia and second-in-line to the throne (06/07/21 or 07/07/21-
