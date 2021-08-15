@@ -327,3 +327,5 @@
 ## August 2021
 
 **August 2nd** Allied Peace is signed between Grand Siberia and New Britania as the Britannic-Siberian Entente is formed. Grand Siberia is forced to pay war reparations.
+
+**August 14th** GoldenBoy_One, owner of Seoul (renamed to South_Korea), holds an election in his town for the next mayor. _Monkey_Lover wins the election, becomes Co-Mayor of the town, and deletes the it shortly after.
