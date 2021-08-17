@@ -14,3 +14,5 @@ A significant event that brought the literary boom to greater significance was t
 ### August
 
 After Arbiter went into inactivity, the stalled Library of Alexandria was surpassed by the Library of Pogtopia in the amount of readable books. Uranium began collecting every single new manifesto and holy book in Krushnovian and English alike. A new language called Raleigh Creole also developed in Raleigh and signs and books were beginning to be published in it too.
+
+The literacy boom lifted prices of leather to twice as much as they used to be as the need for books where increasing rapidly. Back in Raleigh Xpants64 celebrates as he finds out he sold 50 copies of his manifesto. Many people still travel through europe looking for books that have been lost in time or were never completed. When town raids happen after they are deleted many people search for books in the hundreds of chest. With the start of schools in many places server activity has gone down drastically what it means for book production is unknown.
