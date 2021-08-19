@@ -211,6 +211,7 @@
  * [E-Bruh](E-Bruh)
  * [Abuja City Gate](Abuja-City-Gate)
  * [Museum of Classic Movie Monsters](Museum-of-Classic-Movie-Monsters)
+ * [Church of St Sava](Temple-of-St.-Sava)
  * [Hausa House Discotheque](Hausa-House-Discotheque)
  * [The Great Korean Clock](The-Great-Korean-Clock)
  * [The Ink Server Museum](Ink)
@@ -247,7 +248,7 @@
  * [Melonism (empty)](Melonism)
  * [Pumpkinism (empty)](Pumpkinism)
  * [Pepeism (empty)](Pepeism)
-* [Roman Catholicism](Roman-Catholicism)
+ * [Roman Catholicism](Roman-Catholicism)
 ### Languages
  * [Krushnovian](Krushnovian)
  * [English](English)
@@ -263,7 +264,7 @@
  * [E-Bruh](E-Bruh)
  * [Vastek Industries](Vastek-Industries)
  * [Walterium](Walterium)
- * [Montenegro Soda Co.](Montenegro-Soda-Co.)
+ * [Montenegro Soda](Montenegro-Soda)
  * [Amazon](Amazon)
  * [Stonks](Stonks)
 ### Trans-National Organizations
