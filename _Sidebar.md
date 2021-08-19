@@ -263,7 +263,7 @@
  * [E-Bruh](E-Bruh)
  * [Vastek Industries](Vastek-Industries)
  * [Walterium](Walterium)
- * [Devos Lemmens](Devos-Lemmens)
+ * [Montenegro Soda Co.](Montenegro-Soda-Co.)
  * [Amazon](Amazon)
  * [Stonks](Stonks)
 ### Trans-National Organizations
