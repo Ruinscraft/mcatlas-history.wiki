@@ -1,0 +1,1 @@
+The Temple of St. Sava is the central cathedral of the Serbian Orthodox Patriarchate, in Belgrade, S.R. Serbia, Yugoslavia.
