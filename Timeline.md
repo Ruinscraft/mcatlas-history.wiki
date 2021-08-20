@@ -276,7 +276,7 @@
 
 **Early March** The [Soviet Union](Soviet-Union) falls! Due to increasing inactivity, Daffyhat decides to disband the [Soviet Union](Soviet-Union) and joins the German Empire.
 
-**March 3rd** Pumpkin is created starting the pumpkin mellon war.
+**March 3rd** Pumpkin is created, starting the Pumpkin-Melon war.
 .
 **Mid-March** The German Empire moves their capital to the city of Mecca to reach more land in Asia and Africa. It renames to the Caliphate and many important residents move to Saudi Arabia to be closer to Mecca.
 
