@@ -3,7 +3,7 @@ Terra Australis is the biggest nation in Australia. Founded on the 16 of Decembe
 * Cairn
 * Fiji
 * Gold Rush
-* Lego Land
+* [[Lego|Land]]
 * Lugnica
 * Pogtopia 
 * Port Arthur
