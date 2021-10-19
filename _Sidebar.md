@@ -52,7 +52,7 @@
  * [Rapture](Rapture)
  * [Rome](Rome)
  * [Samoa](Samoa)
- * [Sarawak (empty)](Sarawak)
+ * [Sarawak](Sarawak)
  * [Shamrock](Shamrock)
  * [Shurino](Shurino)
  * [Southfield](Southfield)
