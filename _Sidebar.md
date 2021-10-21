@@ -267,7 +267,7 @@
  * [E-Bruh](E-Bruh)
  * [Vastek Industries](Vastek-Industries)
  * [Walterium](Walterium)
- * [Gdańsk-Syndicate](Montenegro-Soda)
+ * [Gdańsk Syndicate](Gdańsk-Syndicate)
  * [Amazon](Amazon)
  * [Stonks](Stonks)
 ### Trans-National Organizations
