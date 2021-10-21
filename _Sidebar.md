@@ -233,7 +233,7 @@
 ### Dynasties, Houses, and Families
  * [Von Bohema](Von-Bohema)
  * [Von Dog](Von-Dog)
- * [House Progetovič](House-Progetovič)
+ * [House Progetówna](House-Progetówna)
  * [House paleles](House-paleles)
  * [House Perq](House-Perq)
  * [House Auchimonde](House-Auchimonde)
@@ -267,7 +267,7 @@
  * [E-Bruh](E-Bruh)
  * [Vastek Industries](Vastek-Industries)
  * [Walterium](Walterium)
- * [Montenegro Soda](Montenegro-Soda)
+ * [Gdańsk-Syndicate](Montenegro-Soda)
  * [Amazon](Amazon)
  * [Stonks](Stonks)
 ### Trans-National Organizations
