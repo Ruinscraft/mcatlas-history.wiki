@@ -7,11 +7,14 @@ Paris is a world-class imperial city created by ender_dude at the request of Pum
 ***
 ## History
 Paris was a major city of the Soviet Union before breaking off.
+
 Paris joined the British Empire, with rapidly dwindling of a population.
+
 Paris no longer exists.
 ***
 
 ### Quotes from players
 
 > Paris was too great a dream. -Pumfee, Former Mayor, Mayor of Krasnodar
+
 > Paris was a mistake lmao -ender_dude, Founder of Paris
