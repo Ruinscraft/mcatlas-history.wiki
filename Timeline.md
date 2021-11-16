@@ -343,3 +343,9 @@
 **October 11th**  _The 2021 Florennes Square Massacre_ 
 
 Members of the Tre religion, namely Tre, Tree, Arbiter, and Holyanomoly, all gather in the Florennes square to protest the ban on the popular game, Among Us, in the city of Florennes. just_perq responds harshly as paleles comes in to brutally supress the protestors, killing Holyanomoly and wounding Arbiter. The rest escape to the bunker inside Cordoba, and start a counter attack that would fail miserably, leaving Tree dead and the cause abandoned. This has been likened to the 1989 Tienamen Square Massacre, for the use of heavy troops and brutal suppresion of protestors.
+
+## November 2021
+
+**November 15th** The End
+
+The server owner, dukesmart, announces on the forums that the Ruinscraft network will be shut down. This announcement is met with both joy and sadness from the player base. This announcement singlehandedly kickstarted a rush to preserve artifacts, towns, books, and bannersto prevent them from being wiped.
