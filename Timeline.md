@@ -348,4 +348,4 @@ Members of the Tre religion, namely Tre, Tree, Arbiter, and Holyanomoly, all gat
 
 **November 15th** The End
 
-The server owner, dukesmart, announces on the forums that the Ruinscraft network will be shut down. This announcement is met with both joy and sadness from the player base. This announcement singlehandedly kickstarted a rush to preserve artifacts, towns, books, and bannersto prevent them from being wiped.
+The server owner, [dukesmart](https://github.com/Ruinscraft/mcatlas-history/wiki/dukesmart), announces on the forums that the Ruinscraft network will be shut down. This announcement is met with both joy and sadness from the player base. This announcement singlehandedly kickstarted a rush to preserve artifacts, towns, books, and bannersto prevent them from being wiped.
