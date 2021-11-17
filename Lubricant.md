@@ -13,7 +13,7 @@ Lubricant is renowned for its map shop, Anime Zone! (pictured below).
 
 Town Location: -10971.5 / 73.5 / -5602.5 _The North America Realm_
 
-* Message: "Girl Boss Gate Keep Gas Light Gynaecologist"
+* Town Board Message: "Girl Boss Gate Keep Gas Light Gynaecologist"
 * Gold: 120239
 * Safe: Yes
 * Public: Yes
