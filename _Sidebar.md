@@ -124,6 +124,7 @@
  * [death044](death044)
  * [Demadunk (empty)](Demadunk)
  * [Diec0](Diec0)
+ * [Dieco](Dieco)
  * [dogbat (empty)](dogbat)
  * [dukesmart](dukesmart)
  * [EATB](EATB)
