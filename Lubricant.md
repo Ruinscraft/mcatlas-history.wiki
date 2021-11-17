@@ -7,25 +7,22 @@ _Lubricant Spawn_
 Lubricant is renowned for its map shop, Anime Zone! (pictured below).
 ![Anime Zone!](https://i.imgur.com/lhB9f2V.png)
 
-![The Beauty of Lubricant](https://i.imgur.com/zNukFKJ.png)
-
+![The Beauty of Lubricant](https://i.imgur.com/zNukFKJ.png)  
 _Lubricant at Night_
 
-![Lubricant on the Dynamic Map](https://i.imgur.com/V3CEJXt.png)
-
+![Lubricant on the Dynamic Map](https://i.imgur.com/V3CEJXt.png)  
 _Lubricant on the Dynamic Map_
 
 ***
 
 ## Special Information
 
-Town Location: -10971.5 / 73.5 / -5602.5 _The North America Realm_
-
-* Town Board Message: "Girl Boss Gate Keep Gas Light Gynaecologist"
-* Gold: 120239
-* Safe: Yes
-* Public: Yes
-* Mobs: No
+Town Location: -10971.5 / 73.5 / -5602.5 _The North America Realm_  
+Town Board Message: "Girl Boss Gate Keep Gas Light Gynaecologist"  
+Gold: 120239  
+Safe: Yes  
+Public: Yes  
+Mobs: No
 
 
 ***
