@@ -1,4 +1,4 @@
-##ResourceCenter
+## ResourceCenter
 
 ResourceCenter is a successful trading town owned by [Dieco](Dieco) ([NameMC](https://namemc.com/profile/Dieco.12)) and is split between the Arctic and Antarctica.
 ![ResourceCenter](https://i.imgur.com/MkGEnmw.png)
