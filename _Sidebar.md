@@ -139,7 +139,7 @@
  * [k0rnel (empty)](k0rnel)
  * [KrazyKroww](KrazyKroww)
  * [Loxures](Loxures)
- * [LilFuxGiven (empty)](LilFuxGiven)
+ * [LilFuxGiven](LilFuxGiven)
  * [Malyesa​](Malyesa​)
  * [MellowJelloh](MellowJelloh)
  * [mijo6000](mijo6000)
