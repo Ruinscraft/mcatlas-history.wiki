@@ -2,7 +2,7 @@ Royalkingkb is a developer and administrator on Ruinscraft and has worked on the
 
 ## The End of Ruinscraft
 
-On November 15th, 2021, Ruinscaft Owner dukesmart wrote about the end of Ruinscraft and MCAtlas. In his [statement](https://ruinscraft.com/threads/thank-you.12798/) he wrote that Steve Cinema will be shutting down with it, but noted the following:  
+On November 15th, 2021, Ruinscaft Owner dukesmart wrote about the end of Ruinscraft and MCAtlas. In [his statement](https://ruinscraft.com/threads/thank-you.12798/) he wrote that Steve Cinema will be shutting down with it, but noted the following:  
 
 "_@royalkingkb will likely continue development of the Cinema mod on his own time (just the code, not the server)._"
 
