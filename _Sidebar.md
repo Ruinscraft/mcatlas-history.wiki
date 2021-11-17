@@ -35,7 +35,7 @@
  * [Leningrad](Leningrad)
  * [Lithuania](Lithuania)
  * [Lubricant/Liquid](Lubricant)
- * [Lubricant (Disbanded)](Lubricant (Disbanded))
+ * [Lubricant (Disbanded)](Lubricant-(Disbanded))
  * [Manaus](Manaus)
  * [Mecca](Mecca)
  * [Meereen](Meereen)
