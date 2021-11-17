@@ -1,0 +1,1 @@
+Lubricant was a town owned by [LilFuxGiven](LilFuxGiven) ([NameMC](https://namemc.com/profile/LilFuxGiven.2)). LilFuxGiven currently owns another town named [Lubricant](Lubricant), frequently known as Liquid, that is renowned for its map shop, Anime Zone!
