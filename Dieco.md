@@ -1,0 +1,1 @@
+Dieco ([NameMC](https://namemc.com/profile/Dieco.12)) is the owner of a town called [ResourceCenter](ResourceCenter), which, as its name implies, is a successful trading town. He is known for his activity on the [Ruinscraft Discord Server](https://discord.com/invite/srSSSgJ), his trading town, and his interest in collecting heads.
