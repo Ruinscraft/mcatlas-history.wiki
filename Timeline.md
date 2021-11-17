@@ -46,8 +46,6 @@
 
 ## August 2019
 
-**Aug 1st** 
-
 **Early August** The first nation of [Canada](Canada) is founded by Hightech_Caveman. The first Europa disolves.
 
 **Aug 2nd** China overtakes United States as the largest nation.
