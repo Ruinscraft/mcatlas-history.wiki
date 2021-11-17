@@ -1,0 +1,1 @@
+LilFuxGiven ([NameMC](https://namemc.com/profile/LilFuxGiven.2)) is the owner of Lubricant (frequently known as Liquid). She is known for her map shop and frequency on the [Ruinscraft Discord Server](https://discord.com/invite/srSSSgJ).
