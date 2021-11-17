@@ -8,6 +8,7 @@ Rio Paru is obscurely known for its head shop (pictured below).
 ![Rio_Paru Head Shop](https://i.imgur.com/fRFNJxv.png)
 
 ![Rio Paru on the Dynamic Map](https://i.imgur.com/SKROzAx.png)
+
 _Rio Paru on the Dynamic Map_
 
 ***
