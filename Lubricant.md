@@ -7,6 +7,8 @@ _Lubricant Spawn_
 Lubricant is renowned for its map shop, Anime Zone! (pictured below).
 ![Anime Zone!](https://i.imgur.com/lhB9f2V.png)
 
+##Special Information
+
 Town Location: -10971.5 / 73.5 / -5602.5
 
 * Gold: 120239
