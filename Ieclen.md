@@ -1,3 +1,5 @@
 [Name history](https://namemc.com/profile/Ieclen.3)
 
 Ieclen joined MCATLAS with Kiaadi on October 2nd 2019. They would found the town Lima in the ruins of JustInMyFantasy's old mine. Afterwards around February 2020, Kiaadi and Ieclen would move to Tahiti, and Ieclen would take a break from MCATLAS in April, briefly buying the town Pattaya and immediately selling it. Kiaadi would move on to owning Wellington. In June 2020 Ieclen would co-found the town San Antonio with Pearheart, and Chimken_YAy. They would find an interest to starting a nation, and started the Republic of Texas, along with reviving Houston. It's towns included Pearheart's town of San Antonio, Houston, and another town that's name has been forgotten. Houston would exist for a while, eventually the Republic of Texas would dissolve, leaving Houston in GH5T's nation. Ieclen would then join Yunkai_Island after Houston's falling, and has been there since.
+
+Ieclen eventually became a [Helper](https://ruinscraft.com/threads/ieclen-application-3.12414/) on Ruinscraft and is generally well-liked among the Ruinscraft and MCAtlas community.
