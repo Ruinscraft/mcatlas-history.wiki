@@ -9,6 +9,7 @@ Town Location: -10971.5 / 73.5 / -5602.5
 
 CEO:
 * [LilFuxGiven](https://github.com/Ruinscraft/mcatlas-history/wiki/LilFuxGiven) ([NameMC](https://namemc.com/profile/LilFuxGiven.2))
+
 Residents:
 * torttle ([NameMC](https://namemc.com/profile/torttle.1))
 * WilleL09 ([NameMC](https://namemc.com/profile/WilleL09.1))
