@@ -1,0 +1,1 @@
+A_tiny_doggo ([NameMC](https://namemc.com/profile/a_tiny_doggo.1)) is a [retired Staff member](https://ruinscraft.com/threads/a_tiny_doggo-vry_much_silver-staff-application.7475/) who has since mostly disappeared from the Ruinscaft server.
