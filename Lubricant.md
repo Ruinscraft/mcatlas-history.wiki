@@ -10,6 +10,9 @@ Lubricant is renowned for its map shop, Anime Zone! (pictured below).
 ![The Beauty of Lubricant](https://i.imgur.com/zNukFKJ.png)
 _Lubricant at Night_
 
+![Lubricant on the Dynamic Map](https://i.imgur.com/V3CEJXt.png)
+_Lubricant on the Dynamic Map_
+
 ***
 
 ## Special Information
