@@ -19,4 +19,10 @@ Mobs: No
 Residents:
 * [Dieco](Dieco) ([NameMC](https://namemc.com/profile/Dieco.12)) (Ruinscraft)
 * [a_tiny_doggo](a_tiny_doggo) ([NameMC](https://namemc.com/profile/a_tiny_doggo.1))
-, ExtremeHorny, Diec0, Dieco, nigggeerrrrr, Error110, ErrorSlave, fukccing, Sapnapp
+* ExtremeHorny ([NameMC](https://namemc.com/profile/ExtremeHorny.1))
+* [Diec0](Diec0) ([NameMC](https://namemc.com/profile/Diec0.8))
+* nigggeerrrrr ([NameMC](https://namemc.com/profile/nigggeerrrrr.1))
+* Error110 ([NameMC](https://namemc.com/profile/Error110.2))
+* ErrorSlave ([NameMC](https://namemc.com/profile/ErrorSlave.2))
+* fukccing ([NameMC](https://namemc.com/profile/fukccing.1))
+* Sapnapp ([NameMC](https://namemc.com/profile/Sapnapp.1))
