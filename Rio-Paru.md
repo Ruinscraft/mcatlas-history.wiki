@@ -1,6 +1,6 @@
 ## Rio Paru
 
-Rio Paru (Rio_Paru) is a small town owned by [Izer_](Izer_) ([NameMC](https://namemc.com/profile/Izer_.2)).
+Rio Paru (Rio_Paru) is a small town owned by [Izer_](Izer_) ([NameMC](https://namemc.com/profile/Izer_.2)) and allied with [Lubricant](Lubricant).
 ![Rio_Paru Spawn](https://i.imgur.com/Fkwlt2C.png)
 _Rio_Paru Spawn_
 
