@@ -99,7 +99,7 @@
  * [Korea](Korea)
  * [Nigeria](Nigeria)
  * [Nordica](Nordica)
- * [North America (empty)](North-America)
+ * [North America](North-America)
  * [Pan-Asia (empty)](Pan-Asia)
  * [Polynesia](Polynesia)
  * [Portugal](Portugal)
