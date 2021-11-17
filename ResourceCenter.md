@@ -5,7 +5,7 @@ ResourceCenter is a successful trading town owned by [Dieco](Dieco) ([NameMC](ht
 
 ## Special Information
 
-Town Location: -5793.5 / 127 / -8202.5 _Land of North Empire_  
+Town Location: -5793.5 / 127 / -8202.5 _Land of **North Empire**_  
 Town Board Message: "Artifacts is better than Golds. Welcome to ResourceCenter"  
 Gold: 88228  
 Safe: Yes  
