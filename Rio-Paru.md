@@ -5,6 +5,7 @@ Rio Paru (Rio_Paru) is a small town owned by [Izer_](Izer_) ([NameMC](https://na
 _Rio_Paru Spawn_
 
 Rio Paru's second building is ruin repurposed as a store room and mining hut, with shafts leading down to mine below.
+![Rio Paru Ruin](https://i.imgur.com/IogWCli.png)
 ![Rio Paru at Night](https://i.imgur.com/99rBvsP.jpg)
 
 Rio Paru is obscurely known for its head shop (pictured below) which is just outside of the spawn-room building .
