@@ -1,6 +1,6 @@
 ## Lubricant
 
-Lubricant, frequently known Liquid, is a town in [North America](North-America) owned by [LilFuxGiven](LilFuxGiven) ([NameMC](https://namemc.com/profile/LilFuxGiven.2)). LilFuxGiven previously owned another town named [Lubricant](Lubricant-(Disbanded)) that has since been renamed Yamaguchi and transferred to BuzzyPencil ([NameMC]https://namemc.com/profile/BuzzyPencil.1)) and renamed to [Yamaguchi](Yamaguchi).
+Lubricant, frequently known Liquid, is a town in [North America](North-America) owned by [LilFuxGiven](LilFuxGiven) ([NameMC](https://namemc.com/profile/LilFuxGiven.2)). LilFuxGiven previously owned another town named [Lubricant](Lubricant-(Disbanded)) that has since been renamed Yamaguchi and transferred to BuzzyPencil ([NameMC](https://namemc.com/profile/BuzzyPencil.1)) and renamed to [Yamaguchi](Yamaguchi).
 ![Lubricant Spawn](https://i.imgur.com/6on2cIP.png)
 _Lubricant Spawn_
 
