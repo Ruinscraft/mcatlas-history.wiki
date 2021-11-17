@@ -52,6 +52,7 @@
  * [Pyongyang](Pyongyang)
  * [Raleigh](Raleigh)
  * [Rapture](Rapture)
+ * [Rio Paru (Rio_Paru)](Rio-Paru)
  * [Rome](Rome)
  * [Samoa](Samoa)
  * [Sarawak](Sarawak)
