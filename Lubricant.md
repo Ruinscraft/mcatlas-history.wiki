@@ -7,6 +7,9 @@ _Lubricant Spawn_
 Lubricant is renowned for its map shop, Anime Zone! (pictured below).
 ![Anime Zone!](https://i.imgur.com/lhB9f2V.png)
 
+![The Beauty of Lubricant](https://i.imgur.com/6on2cIP.png)
+_Lubricant at Night_
+
 ***
 
 ## Special Information
