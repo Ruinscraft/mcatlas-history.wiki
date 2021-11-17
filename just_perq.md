@@ -1,1 +1,1 @@
-Just_perq, or Perq, jokingly known as "Funny Fishe Monke", is a Ruinscaft Staff member, as of September and is known largely for his activity in the [Ruinscraft Discord Server](https://discord.com/invite/srSSSgJ).
+Just_perq, or Perq, jokingly known as "Funny Fishe Monke", is a Ruinscaft Staff member, as of September, and is known largely for his activity in the [Ruinscraft Discord Server](https://discord.com/invite/srSSSgJ).
