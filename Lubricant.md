@@ -1,6 +1,6 @@
 ## Lubricant
 
-Lubricant, frequently known Liquid, is a town owned by [LilFuxGiven](LilFuxGiven) ([NameMC](https://namemc.com/profile/LilFuxGiven.2)). 
+Lubricant, frequently known Liquid, is a town in North America owned by [LilFuxGiven](LilFuxGiven) ([NameMC](https://namemc.com/profile/LilFuxGiven.2)). 
 ![Lubricant Spawn](https://i.imgur.com/6on2cIP.png)
 _Lubricant Spawn_
 
