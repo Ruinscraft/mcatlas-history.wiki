@@ -1,1 +1,1 @@
-North America is a nation home to towns such as [Lubricant](Lubricant)
+North America is a nation home to towns such as [Lubricant](Lubricant).
