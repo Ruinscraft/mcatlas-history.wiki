@@ -1,6 +1,6 @@
 ## Lubricant
 
-Lubricant, frequently known Liquid, is a town owned by [LilFuxGiven](LilFuxGiven) ([NameMC](https://namemc.com/profile/LilFuxGiven.2)).
+Lubricant, frequently known Liquid, is a town owned by [LilFuxGiven](LilFuxGiven) ([NameMC](https://namemc.com/profile/LilFuxGiven.2)). 
 ![Lubricant Spawn](https://i.imgur.com/6on2cIP.png)
 _Lubricant Spawn_
 
@@ -11,14 +11,12 @@ Lubricant is renowned for its map shop, Anime Zone! (pictured below).
 
 ## Special Information
 
-Town Location: -10971.5 / 73.5 / -5602.5
+Town Location: -10971.5 / 73.5 / -5602.5 _The North America Realm_
 
+* Message: "Girl Boss Gate Keep Gas Light Gynaecologist"
 * Gold: 120239
-
-*  Safe: Yes
-
+* Safe: Yes
 * Public: Yes
-
 * Mobs: No
 
 
