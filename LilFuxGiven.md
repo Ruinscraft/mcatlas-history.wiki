@@ -1,1 +1,1 @@
-LilFuxGiven ([NameMC](https://namemc.com/profile/LilFuxGiven.2)) is the owner of the town [Lubricant](Lubricant) (frequently known as Liquid). She is known for her map shop, Anime Zone! and frequency on the [Ruinscraft Discord Server](https://discord.com/invite/srSSSgJ).
+LilFuxGiven ([NameMC](https://namemc.com/profile/LilFuxGiven.2)) is a Sponsor and the owner of the town [Lubricant](Lubricant) (frequently known as Liquid). She is known for her map shop, Anime Zone! and frequency on the [Ruinscraft Discord Server](https://discord.com/invite/srSSSgJ).
