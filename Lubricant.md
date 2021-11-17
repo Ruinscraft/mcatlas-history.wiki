@@ -2,13 +2,17 @@ Lubricant, frequently known Liquid, is a town owned by [LilFuxGiven](https://git
 
 Town Location: -10971.5 / 73.5 / -5602.5
 
-Gold: 120239
+* Gold: 120239
 
-Safe: Yes
+*  Safe: Yes
 
-Public: Yes
+* Public: Yes
 
-Mobs: No
+* Mobs: No
+
+
+***
+
 
 Residents:
 * CEO [LilFuxGiven](https://github.com/Ruinscraft/mcatlas-history/wiki/LilFuxGiven) ([NameMC](https://namemc.com/profile/LilFuxGiven.2))
