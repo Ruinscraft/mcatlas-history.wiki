@@ -35,7 +35,6 @@
  * [Leningrad](Leningrad)
  * [Lithuania](Lithuania)
  * [Lubricant/Liquid](Lubricant)
- * [Lubricant (Disbanded)](Lubricant-(Disbanded))
  * [Manaus](Manaus)
  * [Mecca](Mecca)
  * [Meereen](Meereen)
@@ -76,6 +75,7 @@
  * [Warszawa](Warszawa)
  * [Winnipeg](Winnipeg)
  * [Yagoua](Yagoua)
+ * [Yamaguchi](Yamaguchi)
  * [Yisrael (empty)](Yisrael)
 ### Nations
  * [Africa](Africa)
