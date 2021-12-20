@@ -309,7 +309,7 @@
 
 **Late May** Many nations start losing players rapidly, some reaching all-time lows. Despite some revival in [Africa](Africa) and [Pan Asia](Pan_Asia) by the towns of [Dutch Africa](Dutch_Africa) and [Tianjing](Tianjing), it seems the decline will not stop.
 
-**21st of May** Grand Siberia is founded.
+**May 21st** Grand Siberia is founded.
 
 **The Gilded Era comes to a close as many nations and towns struggle to grow**
 
@@ -330,8 +330,6 @@
 
 **August 2nd** Allied Peace is signed between Grand Siberia and New Britania as the Britannic-Siberian Entente is formed. Grand Siberia is forced to pay war reparations.
 
-**August 14th** GoldenBoy_One, owner of Seoul (renamed to South_Korea), holds an election for the next mayor of his town. _Monkey_Lover wins the election, becomes Co-Mayor of the town, and deletes it shortly after.
-
 ## September 2021
 
 **Early September** Greater Norway, led by Crowblers, emerges as the largest nation on MCATLAS.
@@ -340,10 +338,16 @@
 
 **October 11th**  _The 2021 Florennes Square Massacre_ 
 
-Members of the Tre religion, namely Tre, Tree, Arbiter, and Holyanomoly, all gather in the Florennes square to protest the ban on the popular game, Among Us, in the city of Florennes. just_perq responds harshly as paleles comes in to brutally supress the protestors, killing Holyanomoly and wounding Arbiter. The rest escape to the bunker inside Cordoba, and start a counter attack that would fail miserably, leaving Tree dead and the cause abandoned. This has been likened to the 1989 Tienamen Square Massacre, for the use of heavy troops and brutal suppresion of protestors.
+Members of the Tre religion, namely Tre, Tree, Arbiter, and Holyanomoly, all gather in the Florennes square to protest the ban on the popular game, Among Us, in the city of Florennes. just_perq responds harshly as paleles comes in to brutally supress the protestors, killing Holyanomoly and wounding Arbiter. The rest escape to the bunker inside Cordoba, and start a counter attack that would fail miserably, leaving Tree dead and the cause abandoned. This has been likened to the 1989 Tiananmen Square Massacre, for the use of heavy troops and brutal suppression of protestors.
 
 ## November 2021
 
+**The Flatline Era abruptly comes to an end. The End begins as dukesmart announces the entire Ruinscraft network will be closing**
+
+
 **November 15th** The server owner, [dukesmart](https://github.com/Ruinscraft/mcatlas-history/wiki/dukesmart), announces on the forums that the Ruinscraft network will be shut down. This [announcement](https://ruinscraft.com/threads/thank-you.12798/) is met with both joy and sadness from the player base. It singlehandedly kickstarted a rush to preserve artifacts, towns, books, and banners to prevent them from being wiped.
 
-**November 17th** The RuinsCraft world download collective server is founded to attempt to save as much of the server as possible using a world download program.
+
+**November 17th** The Ruinscraft world download collective server is founded to attempt to save as much of the server as possible using a world download program.
+
+## December 2021
