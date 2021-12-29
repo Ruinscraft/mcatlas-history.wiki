@@ -351,3 +351,5 @@ Members of the Tre religion, namely Tre, Tree, Arbiter, and Holyanomoly, all gat
 **November 17th** The Ruinscraft world download collective server is founded to attempt to save as much of the server as possible using a world download program.
 
 ## December 2021
+
+**December** The announcement of Ruinscrafts closing has resulted in the death of MCAtlas. Many people have moved on to other servers, including Earthpol, where a city had been founded for refugees from MCAtlas. The clock ticks. Days pass and as christmas passes one final time, the server is pretty much empty. Towns all across the world are nationless, as many larger nations collapse due to lack of management. Taxes are removed from the server on December 19th, and the server then comes to a complete standstill. The last important towns are downloaded and despite the silence on the server, many older players become active on discord to watch the final hours of Ruinscraft.
