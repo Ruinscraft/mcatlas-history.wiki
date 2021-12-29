@@ -160,7 +160,7 @@
 
 **The German Era ends with the fall of Germany**
 
-**The Grande Époque (Great Era) Begins**
+**The Grande Époque (Great Era) begins**
 
 ## March 2020
 
@@ -258,7 +258,7 @@
 
 **Mid-January** kamiheartlemon accidentally deletes Warszawa. Players quickly rush to loot it of its riches and items. Afterwards, kamiheartlemon moves to South America to make the town of Colombia. gamer552233 becomes the new king of [Eurasia](Eurasia) as death044 chooses to join the Soviet Union.
 
-**The Archaic Age comes to end with the longest period of Turmoil and Strife on the server as countries battled for legitimacy left by previous influential leaders from; The Ottoman Empire, The Roman Empire, Eurasia, and more.**
+**The Archaic Age comes to end with the longest period of turmoil and strife on the server as countries battled for legitimacy left by previous influential leaders from The Ottoman Empire, The Roman Empire, Eurasia, and more.**
 
 **The Disillusioned Age begins as Europe, The Middle East, and Northern Africa feel the effects of the Archaic Age and fall into Communist "Utopias"**  
 
@@ -342,7 +342,9 @@ Members of the Tre religion, namely Tre, Tree, Arbiter, and Holyanomoly, all gat
 
 ## November 2021
 
-**The Flatline Era abruptly comes to an end. The End begins as dukesmart announces the entire Ruinscraft network will be closing**
+**The Flatline Era abruptly comes to an end.**
+
+**The End begins as dukesmart announces the entire Ruinscraft network will be closing**
 
 
 **November 15th** The server owner, [dukesmart](https://github.com/Ruinscraft/mcatlas-history/wiki/dukesmart), announces on the forums that the Ruinscraft network will be shut down. This [announcement](https://ruinscraft.com/threads/thank-you.12798/) is met with both joy and sadness from the player base. It singlehandedly kickstarted a rush to preserve artifacts, towns, books, and banners to prevent them from being wiped.
