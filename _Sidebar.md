@@ -61,6 +61,7 @@
  * [Southfield](Southfield)
  * [Stonks](Stonks)
  * [Stafford](Stafford)
+ * [Slovenia](Slovenia)
  * [Tatooine](Tatooine)
  * [Tehran](Tehran)
  * [Tianjing](Tianjing)
