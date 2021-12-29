@@ -352,4 +352,10 @@ Members of the Tre religion, namely Tre, Tree, Arbiter, and Holyanomoly, all gat
 
 ## December 2021
 
-**December** The announcement of Ruinscrafts closing has resulted in the death of MCAtlas. Many people have moved on to other servers, including Earthpol, where a city had been founded for refugees from MCAtlas. The clock ticks. Days pass and as christmas passes one final time, the server is pretty much empty. Towns all across the world are nationless, as many larger nations collapse due to lack of management. Taxes are removed from the server on December 19th, and the server then comes to a complete standstill. The last important towns are downloaded and despite the silence on the server, many older players become active on discord to watch the final hours of Ruinscraft.
+**Early-Mid December** Many people have moved on to other servers, including Earthpol, where a city had been founded for refugees from MCAtlas. Towns all across the world are nationless, as many larger nations collapse due to lack of management. 
+
+**December 19th** All forms of taxes are removed from the server.
+
+**Late December** The server is almost empty. The last major towns are downloaded.
+
+**Final Days** Old players join the discord to witness the final days of Ruinscraft as a whole. Many players login to enjoy the last days of the server.
