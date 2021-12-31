@@ -1,0 +1,1 @@
+Zlepp ([NameMC](https://namemc.com/profile/Zlepp.1)) was an obscure MCAtlas player, sometimes active on the Ruinscraft Discord server. He has an interest in geography and grand strategy games. He made an obsidian house with the hope it wouldn't be raided. Twice.
