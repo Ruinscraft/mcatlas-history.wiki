@@ -362,6 +362,6 @@ Members of the Tre religion, namely Tre, Tree, Arbiter, and Holyanomoly, all gat
 
 **Final Days** Old players join the discord to witness the final days of Ruinscraft as a whole. Many players login to enjoy the last days of the server.
 
-**December 31 Doomsday** Over 170 players rejoin the server to be present in its last moments. As chaos ensues, the community takes one last look over the land they have loved so dearly. They saw that in the end, it was good. As the sky begins to fall and the earth begins to crumble, millions of entities let out one last simultaneous cry into the void. Cries of sadness, joy, gratitude, and a bit of racism. These cries are silenced as the void consumes everything.
+**December 31 | Doomsday** Over 170 players rejoin the server to be present in its last moments. As chaos ensues, the community takes one last look over the land they have loved so dearly. They saw that in the end, it was good. As the sky begins to fall and the earth begins to crumble, millions of entities let out one last simultaneous cry into the void. Cries of sadness, joy, gratitude, and a bit of racism. These cries are silenced as the void consumes everything.
 
 Thank you, Ruinscraft.
