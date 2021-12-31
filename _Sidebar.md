@@ -188,6 +188,7 @@
  * [CalebPlaysGames](CalebPlaysGames)
  * [edgywavyman](edgywavyman)
  * [ender_dude](ender_dude)
+ * [GoldShock](GoldShock)
  * [Kiaadi](Kiaadi)
  * [KonradsCrow](KonradsCrow)
  * [MarszpaceSK143](MarszpaceSK143)
@@ -198,6 +199,7 @@
  * [thattreething (empty)](thattreething)
  * [wolf495](wolf495)
  * [Vigilex (empty)](Vigilex)
+ * [Zlepp](Zlepp)
 ### Events
  * [The Fyn Conflict](The-Fyn-Conflict)
  * [The Duloc Massacre](The-Duloc-Massacre)
