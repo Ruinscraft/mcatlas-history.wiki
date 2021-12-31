@@ -8,7 +8,7 @@ Rio Paru's second building was an ancient ruin with a well leading down to a min
 ![Rio Paru Ruin](https://i.imgur.com/VSVByNH.png)
 ![Rio Paru](https://i.imgur.com/kyco2CS.jpg)
 
-Rio Paru was is obscurely known for its outdoor head shop. It closed and was cleared, replaced by a new underground head shop. The new shop never finished construction and was abandoned as an underground storage for unsold heads.
+Rio Paru was was obscurely known for its outdoor head shop. It closed and was cleared, replaced by a new underground head shop. The new shop never finished construction and was abandoned as an underground storage for unsold heads.
 ![Rio_Paru Head Shop](https://i.imgur.com/EtnTHER.png)
 
 ![Rio Paru on the Dynamic Map](https://i.imgur.com/FH79CqD.png)  
