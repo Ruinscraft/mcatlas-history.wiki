@@ -1,0 +1,1 @@
+Goldshock ([NameMC](https://namemc.com/profile/GoldShock.1)) is an obscure albeit longtime player of Ruinscraft. He owned a town in MCAtlas that was raided after he stopped logging in for maintenance. He is the elder brother of [Izer_](Izer_) ([NameMC](https://namemc.com/profile/Izer_.2)) and helped them design and build a stone masonry in [Rio Paru](Rio-Paru).
