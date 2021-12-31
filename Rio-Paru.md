@@ -8,8 +8,23 @@ Rio Paru's second building was an ancient ruin with a well leading down to a min
 ![Rio Paru Ruin](https://i.imgur.com/VSVByNH.png)
 ![Rio Paru](https://i.imgur.com/kyco2CS.jpg)
 
-Rio Paru was was obscurely known for its outdoor head shop. It closed and was cleared, replaced by a new underground head shop. The new shop never finished construction and was abandoned and left as an underground storage for unsold heads.
+Rio Paru was obscurely known for its outdoor head shop. It closed and was cleared, replaced by a new underground head shop. The new shop never finished construction and was abandoned and left as an underground storage for unsold heads.
 ![Rio_Paru Head Shop](https://i.imgur.com/EtnTHER.png)
+
+The only building in Rio Paru that was a cooperative effort was the stone masonry building. It was designed in MCPlots and then built in MCAtlas by [GoldShock](GoldShock) ([NameMC](https://namemc.com/profile/GoldShock.1)) and Izer_ working together.
+![Rio Paru's Stone Masonry Building](https://i.imgur.com/t7dN6OU.png)
+The Stone Masonry also houses stone storage outside the rear of the building.
+![Rio Paru Stone Masonry Stone Storage](https://i.imgur.com/x8dGaHS.png)
+
+Rio Paru had a shed filled with mob loot. It may have been set up by a mysterious vender.
+![Rio_Paru Mob Loot Shed](https://i.imgur.com/xrzFcDk.png)
+
+A small, open wood shed was set up on the edge of Rio Paru that serves as storage for wood and wood-related items.
+![Rio Paru Wood Shed](https://i.imgur.com/Vd8er4s.png)
+
+The last major building constructed in Rio_Paru was the large variety farm. It included ranches for pigs, sheep, and chickens, as well as farms for wheat, carrots, potatoes, beetroot, pumpkins, melons, cactuses, sugarcane, and sweet berries, as well as storage for anything relating to passive mobs or botany.
+![Rio Paru Variety Farm Entrance](https://i.imgur.com/xv6Wp1X.png)
+![Rio Paru Variety Farm Bird's Eye](https://i.imgur.com/gr8tJtc.png)
 
 ![Rio Paru on the Dynamic Map](https://i.imgur.com/FH79CqD.png)  
 _Rio Paru on the Dynamic Map_
