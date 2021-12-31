@@ -1,4 +1,4 @@
-Royalkingkb is a developer and administrator on Ruinscraft and has worked on the server for over 10 years. He also worked on the creation of Steve Cinema and the Cinema mod, which allows users to watch YouTube videos from within Minecraft.
+royalkingkb was a developer and administrator on Ruinscraft and worked on the server for over 10 years. He also worked on the creation of Steve Cinema and the Cinema mod, which allows users to watch YouTube videos from within Minecraft.
 
 ## The End of Ruinscraft
 
