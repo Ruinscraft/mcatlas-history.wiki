@@ -309,11 +309,14 @@
 
 **Late May** Many nations start losing players rapidly, some reaching all-time lows. Despite some revival in [Africa](Africa) and [Pan Asia](Pan_Asia) by the towns of [Dutch Africa](Dutch_Africa) and [Tianjing](Tianjing), it seems the decline will not stop.
 
+**On  May 18** [Mr_Lego](Mr_Lego) Creates the first [LegoLand](LegoLand) just west of [Sydney](Sydney)
+
 **May 21st** Grand Siberia is founded.
 
 **The Gilded Era comes to a close as many nations and towns struggle to grow**
 
 **The Flatline Era begins as fewer players join the server and tensions cease to exist** 
+
 ## July 2021
 
 **July 1st** To celebrate MCAtlas' 2nd anniversary, the staff organize another powder hunt.
