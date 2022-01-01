@@ -309,8 +309,6 @@
 
 **Late May** Many nations start losing players rapidly, some reaching all-time lows. Despite some revival in [Africa](Africa) and [Pan Asia](Pan_Asia) by the towns of [Dutch Africa](Dutch_Africa) and [Tianjing](Tianjing), it seems the decline will not stop.
 
-**On  May 18** [Mr_Lego](Mr_Lego) Creates the first [LegoLand](LegoLand) just west of [Sydney](Sydney)
-
 **May 21st** Grand Siberia is founded.
 
 **The Gilded Era comes to a close as many nations and towns struggle to grow**
