@@ -11,3 +11,6 @@ Biscay Amazon unfortunately fell after Crowblers forgot to put gold into the nat
 
 
 Crowblers has made a new nation called Francia where he will expand infrastructure and create an empire to sell and produce more products more efficiently. Crowblers did not expect Francia to do so well and now it has over 100 members that will help him build infrastructure.
+
+
+Amazon becomes the biggest company on MCATLAS lead by Crowblers and Cationicgolf385. Amazon still lives on inside world downloads...
