@@ -244,6 +244,8 @@
 
 ## October 2020
 
+**Early October** Crowblers unites all of Southern England under Wessex, becoming the first town to do so. After this Crowblers finishes the legacy of legendary WBC builder bobbydobby16, who had previously created the greatest British Empire seen on MCATLAS.
+
 **Oct 4th** [Soviet Union](Soviet-Union) passes [Eurasia](Eurasia) in total residents.
 
 **Oct 23th**  [Soviet Union](Soviet-Union) is the only nation with 120 claim bonus, as other  nations that used to be huge are in a decline.
@@ -264,6 +266,8 @@
 
 ## February 2021
 
+**Early February** Bavaria is created after Crowblers deletes Chicago and moves to Ingolstadt. Later Bavaria becomes the German Empire.
+
 **Early-Mid February** [Pumfee](Pumfee) agrees to merge with the [Soviet Union](Soviet-Union), ending the French SSR. As a result of this, the [Soviet Union](Soviet-Union) passes 250 members after having dipped below it.
 
 **Feb 21st** Construction of the "Saharan Ocean" begins. Made by several players, like FrenchieCB, Traitorlord, 4014 and PiratedData, it will cover a large portion of the Saharan Desert and will reach the town of "Maghreb" at it's greatest extent. It's rolled back a few days later by royalkingkb.  
@@ -272,7 +276,7 @@
 
 ## March 2021
 
-**Early March** The [Soviet Union](Soviet-Union) falls! Due to increasing inactivity, Daffyhat decides to disband the [Soviet Union](Soviet-Union) and joins the German Empire.
+**March 1st-March 10th** The Soviet Union Falls! The German Empire lead by Crowblers and many other players from 2019 begin to target the Soviet Union after France is separated from the Soviet Union. Crowblers targets many large towns and convinces them to join him and eventually Daffyhat the new leader of the Soviet Union deletes the nation to merge with the German Empire.
 
 **March 3rd** Pumpkin is created, starting the Pumpkin-Melon war.
 .
@@ -281,6 +285,8 @@
 **Mar 17th** The Caliphate and many others bomb Paris. After the bombing, the terrorists gather in Mecca to celebrate the bombing.
 
 **Mar 21st** Stonks crashes the McAtlas economy selling extremely cheap items.
+
+**Late March** The Caliphates four leaders (Crowblers, Eightvolt, Doggerland, Auchimonde) start having disagreements. This ends in Eightvolt and Doggerland and a few others to kick Crowblers out of the nation but Eightvolt allows Crowblers back in right after. Because of this Crowblers and Daffyhat overthrow Eightvolt and Doggerland destroying the nation.
 
 **The Disillusioned Age comes to a close leaving unstable countries, economies, and power struggles in Europe**
 
@@ -325,7 +331,7 @@
 
 **July 22nd** Xpants64 publishes his manifesto, which seems to be more liked than cuerny's, but it does not sell as well as curney's.
 
-**Late July** Xpants64 of Raleigh is given ownership of CSA as Miami is deleted. He changes the name to british empire. Alexandria slips into inactivity and the library in Pogtopia succeeds it in terms of books and relevance in the Literary Boom.
+**Late July** Xpants64 of Raleigh is given ownership of CSA as Miami is deleted. He changes the name to British Empire. Alexandria slips into inactivity and the library in Pogtopia succeeds it in terms of books and relevance in the Literary Boom.
 
 ## August 2021
 
@@ -333,7 +339,7 @@
 
 ## September 2021
 
-**Early September** Greater Norway, led by Crowblers, emerges as the largest nation on MCATLAS.
+**Early September** Greater Norway, led by Crowblers, emerges as the largest nation on MCATLAS right after Crowblers changes the name of the nation from Southern France to Greater Norway because of the capital changing from Bordeaux (Obamaville) to Bergen.
 
 ## October 2021
 
@@ -342,6 +348,8 @@
 Members of the Tre religion, namely Tre, Tree, Arbiter, and Holyanomoly, all gather in the Florennes square to protest the ban on the popular game, Among Us, in the city of Florennes. just_perq responds harshly as paleles comes in to brutally supress the protestors, killing Holyanomoly and wounding Arbiter. The rest escape to the bunker inside Cordoba, and start a counter attack that would fail miserably, leaving Tree dead and the cause abandoned. This has been likened to the 1989 Tiananmen Square Massacre, for the use of heavy troops and brutal suppression of protestors.
 
 ## November 2021
+
+**Early November** Crowblers hands over Greater Norway to just_perq after inactivity due to school, Greater Norway becomes the last super nation on MCATLAS.
 
 **The Flatline Era abruptly comes to an end.**
 
