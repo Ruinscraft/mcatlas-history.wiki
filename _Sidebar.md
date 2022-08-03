@@ -42,7 +42,6 @@
  * [Nurenberg](Nurenberg)
  * [Ook Ook](Ook-Ook)
  * [Palestine](Palestine)
- * [Paris](Paris)
  * [Platano Power](Platano-Power)
  * [Poopy Droopy](Poopy-Droopy)
  * [Polesie](Polesie)
