@@ -90,7 +90,6 @@
  * [Eastern Asia](Eastern-Asia)
  * [Eurasia](Eurasia)
  * [Europa](Europa)
- * [France](France)
  * [German Empire](German-Empire)
  * [Grand Siberia](Grand-Siberia)
  * [Holy Roman Empire](Holy-Roman-Empire)
