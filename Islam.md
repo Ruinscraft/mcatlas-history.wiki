@@ -13,7 +13,7 @@ Most Muslims are of one of two denominations: Sunni (85–90%) or Shia (10–15%
 ## Notable Mosques on MCAtlas
 
 * Tatooine Kaaba (in the Sahara)
-* Big Mosque of Kuwait
+* Golden Mosque of Kuwait
 * Mecca Kaaba
 * Taj Mahal in Mughal
 * Grand Tatar Mosque of Crimea
