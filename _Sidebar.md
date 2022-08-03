@@ -75,6 +75,7 @@
  * [Wabaskang](Wabaskang)
  * [Walterium](Walterium)
  * [Warszawa](Warszawa)
+ * [Wessex](Wessex)
  * [Winnipeg](Winnipeg)
  * [Yagoua](Yagoua)
  * [Yamaguchi](Yamaguchi)
