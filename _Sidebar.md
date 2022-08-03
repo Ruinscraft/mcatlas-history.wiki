@@ -243,38 +243,13 @@
  * [The Institute of Agriculture](The-Institute-of-Agriculture)
  * [The Grand Adygea Mosque](The-Grand-Adygea-Mosque)
  * [Grand Basilica of St. Reviewbrah](Grand-Basilica-of-St.-Reviewbrah)
-### Dynasties, Houses, and Families
- * [Von Bohema](Von-Bohema)
- * [Von Dog](Von-Dog)
- * [House Progetówna](House-Progetówna)
- * [House paleles](House-paleles)
- * [House Perq](House-Perq)
- * [House Auchimonde](House-Auchimonde)
- * [House Grantdrew](House-Grantdrew)
- * [Af Vendsyssel](Af-Vendsyssel)
 ### Religions and Cults
- * [Shrekism](Shrekism)
  * [Islam](Islam)
  * [Tajekism](Tajekism)
- * [Church of The Rose (empty)](Church-of-The-Rose)
  * [The Faith of The Harpy](The-Faith-of-The-Harpy)
  * [fishin'](fishin')
- * [treeism](treeism)
  * [Pufferfishism (empty)](Pufferfishism)
  * [Melonism (empty)](Melonism)
- * [Pumpkinism (empty)](Pumpkinism)
- * [Pepeism (empty)](Pepeism)
- * [Roman Catholicism](Roman-Catholicism)
-### Languages
- * [Krushnovian](Krushnovian)
- * [English](English)
- * [Magadanian](Magadanian)
-
-### Books and Items of Interest
-* [Cuerny's Manifesto](Cuerny's_Manifesto)
-* [Epic of Ketamine Yoda](Epic_of_Ketamine_Yoda)
-* [Bible ov Shrek](Bible_of_Shrek)
-* [XPants' Manifesto](Xpant'_Manifesto)
 ### Companies
  * [Dipshits United](Dipshits-United)
  * [E-Bruh](E-Bruh)
@@ -283,6 +258,3 @@
  * [Gdańsk Syndicate](Gdańsk-Syndicate)
  * [Amazon](Amazon)
  * [Stonks](Stonks)
-### Trans-National Organizations
- * [The Dharma Initiative](The-Dharma-Initiative)
- * [The United Nations](The-United-Nations)
