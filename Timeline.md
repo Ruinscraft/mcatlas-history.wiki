@@ -371,6 +371,6 @@ Members of the Tre religion, namely Tre, Tree, Arbiter, and Holyanomoly, all gat
 
 **Final Days** Old players join the discord to witness the final days of Ruinscraft as a whole. Many players login to enjoy the last days of the server.
 
-**December 31st** Over 170 players login to the server to be present in its last moments. Chaos ensues on the server. Players with lots of gold in their towns withdraw it all in Winnipeg and lag the server down to 1.8 TPS, causing MCAtlas to crash twice and MCPlots to crash once. At 12:03 PM EST, Ruinscraft shuts down all of its servers for good.
+**December 31st** Over 170 players login to the server to be present in its last moments. Chaos ensues on the server. Players with lots of gold in their towns withdraw it all in Winnipeg and lag the server down to 1.8 TPS, causing MCAtlas to crash twice and MCPlots to crash once. In the servers final moments, players from all over the world gather at various towns before MCAtlas closed at 11:59 EST, kicking everyone into the hub. Players spent the last few minutes spamming various expressions of gratitude, as well as "./dab" in reminiscence of the memories made on the server. At 12:03 PM EST, Ruinscraft shut down all of its servers for good.
 
 Thank you, Ruinscraft, for everything.
