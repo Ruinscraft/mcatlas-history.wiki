@@ -225,7 +225,7 @@
  * [The Grand Adygea Mosque](The-Grand-Adygea-Mosque)
  * [Grand Basilica of St. Reviewbrah](Grand-Basilica-of-St.-Reviewbrah)
 ### International Organizations
- * [The Dharma Initiative](The_Dharma_Initiative)
+ * [The Dharma Initiative](The-Dharma-Initiative)
 ### Religions and Cults
  * [Islam](Islam)
  * [Tajekism](Tajekism)
