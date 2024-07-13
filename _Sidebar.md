@@ -224,6 +224,8 @@
  * [The Institute of Agriculture](The-Institute-of-Agriculture)
  * [The Grand Adygea Mosque](The-Grand-Adygea-Mosque)
  * [Grand Basilica of St. Reviewbrah](Grand-Basilica-of-St.-Reviewbrah)
+### International Organizations
+ * [The Dharma Initiative](The_Dharma_Initiative)
 ### Religions and Cults
  * [Islam](Islam)
  * [Tajekism](Tajekism)
